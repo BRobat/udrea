@@ -53,21 +53,6 @@ h1, h2, h3 { text-wrap: balance; }
   white-space: nowrap;
   border: 0;
 }
-.skip-link {
-  position: absolute;
-  left: 12px;
-  top: -60px;
-  z-index: 100;
-  padding: 10px 16px;
-  border-radius: 10px;
-  background: var(--copper-deep);
-  color: #fff7f0;
-  font-weight: 600;
-  text-decoration: none;
-  transition: top .15s ease;
-}
-.skip-link:focus { top: 12px; }
-main:focus { outline: none; }
 body {
   margin: 0;
   font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -92,7 +77,11 @@ a { color: inherit; }
     linear-gradient(180deg, #c9834a 0%, #b87333 35%, #8d5426 75%, #6a3c17 100%);
   border-bottom: 3px solid var(--verdigris);
   box-shadow: 0 4px 18px rgba(61, 34, 12, .35);
+  transition: transform .28s cubic-bezier(.2, .7, .2, 1);
 }
+/* Retractable: common.js slides the bar away while scrolling down and brings it back on scroll up. */
+.topbar.is-retracted { transform: translateY(calc(-100% - 24px)); }
+@media (prefers-reduced-motion: reduce) { .topbar { transition: none; } }
 .topbar-inner {
   max-width: 1200px;
   margin: 0 auto;
@@ -430,8 +419,6 @@ h1 {
 
 /* ---------- Mobile ---------- */
 @media (max-width: 640px) {
-  /* The stacked top bar is too tall to keep pinned on a phone; let it scroll away. */
-  .topbar { position: relative; }
   html { scroll-padding-top: 12px; }
   .topbar-inner { padding: 8px 12px; gap: 8px; }
   .logo { width: 44px; height: 44px; }

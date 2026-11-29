@@ -20,6 +20,30 @@ window.Gazette = (() => {
     }
   });
 
+  // ---------- Retractable top bar ----------
+  // Hide while scrolling down, show again on any scroll up, near the top, or when focus moves into the bar.
+  const topbar = document.querySelector('.topbar');
+  if (topbar) {
+    const THRESHOLD = 6;
+    let lastY = window.scrollY;
+    let ticking = false;
+    const setRetracted = (on) => topbar.classList.toggle('is-retracted', on);
+    const update = () => {
+      ticking = false;
+      const y = Math.max(0, window.scrollY);
+      const dy = y - lastY;
+      const atBottom = y + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      if (y <= topbar.offsetHeight) setRetracted(false);
+      else if (Math.abs(dy) < THRESHOLD || atBottom) return; // ignore jitter and iOS bottom bounce
+      else setRetracted(dy > 0 && !topbar.contains(document.activeElement));
+      lastY = y;
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    topbar.addEventListener('focusin', () => setRetracted(false));
+  }
+
   // ---------- Formatting helpers ----------
   const nf = (d) => new Intl.NumberFormat('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
   const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
