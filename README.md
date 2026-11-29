@@ -28,7 +28,7 @@ The repository ships with **sample** JSON so the layout can be previewed. Real d
 
 `site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers. `site/card.js` renders a news card. It is used both in the browser and at deploy time.
 
-News cards are clickable as a whole: the headline link is stretched over the card (`.card-link::after`), so each card is still a single real link that works with middle-click, keyboard and screen readers. The search and source filter are kept in the URL (`?q=…&source=…`), so filtered views can be shared, and pressing `/` jumps to the search box.
+News cards are clickable as a whole: the headline link is stretched over the card (`.card-link::after`), so each card is still a single real link that works with middle-click, keyboard and screen readers. The search and source filter are kept in the URL (`?q=…&source=…`), so filtered views can be shared, and pressing `/` jumps to the search box. The top bar retracts while you scroll down and comes back as soon as you scroll up (`common.js`).
 
 ## SEO and the build step
 
