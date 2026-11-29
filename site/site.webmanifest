@@ -1,0 +1,14 @@
+{
+  "name": "Ea-nasir's Copper Gazette",
+  "short_name": "Copper Gazette",
+  "description": "Copper news, COMEX copper prices and copper miner charts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf4ee",
+  "theme_color": "#7c4a1e",
+  "icons": [
+    { "src": "assets/ea-nasir.png", "sizes": "817x817", "type": "image/jpeg", "purpose": "any" },
+    { "src": "assets/ea-nasir-placeholder.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

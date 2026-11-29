@@ -26,7 +26,20 @@ The repository ships with **sample** JSON so the layout can be previewed. Real d
 - **News** (`site/index.html`, `site/app.js`): the aggregated headlines.
 - **Charts** (`site/charts.html`, `site/charts.js`): copper in USD/kg and the copper miners, KGHM first. There is a 1M–5Y range picker, a hover or keyboard crosshair, and a table view. To add or reorder companies, edit `scripts/companies.json`, using Yahoo Finance symbols.
 
-`site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers.
+`site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers. `site/card.js` renders a news card. It is used both in the browser and at deploy time.
+
+News cards are clickable as a whole: the headline link is stretched over the card (`.card-link::after`), so each card is still a single real link that works with middle-click, keyboard and screen readers. The search and source filter are kept in the URL (`?q=…&source=…`), so filtered views can be shared, and pressing `/` jumps to the search box.
+
+## SEO and the build step
+
+`.github/workflows/pages.yml` runs `scripts/build-site.mjs` before deploying. It copies `site/` to `dist/` and:
+
+- prerenders the latest 24 headlines into `index.html`, so crawlers and visitors without JavaScript see real stories instead of loading skeletons (the browser then re-renders the full list from `news.json`)
+- adds an `ItemList` of `NewsArticle` JSON-LD for those headlines
+- writes `sitemap.xml` (with `lastmod` from the news update) and `robots.txt`
+- points canonical and Open Graph URLs at the real Pages address (`SITE_URL`, taken from `actions/configure-pages`)
+
+The pages themselves carry the title and description, canonical URL, Open Graph and Twitter card tags, `WebSite` / `BreadcrumbList` structured data and a web app manifest.
 
 ## Setup
 
@@ -52,6 +65,8 @@ npm ci
 npm test          # unit tests (fixtures, no network)
 npm run fetch     # fetch real news + prices into site/data/
 npm run serve     # preview site/ locally
+npm run build     # build dist/ (prerendered headlines, sitemap, robots.txt)
+npm run serve:dist  # build, then preview dist/ as it will be deployed
 ```
 
 To add a news source, add an entry to `scripts/feeds.json`. A story is kept only if its **headline** is about copper: it mentions copper or a copper-only producer or mine (Codelco, Escondida, KGHM…), names no other commodity before copper, and isn't a sports story. See `isCopperHeadline()` in `scripts/lib.mjs`. Publisher spellings are merged in `canonicalSource()` in `scripts/lib.mjs`.

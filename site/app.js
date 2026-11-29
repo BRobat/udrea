@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const { $, el, relTime, safeUrl, getJson } = window.Gazette;
+  const { $, el, relTime, getJson } = window.Gazette;
   const state = { articles: [], source: 'all', query: '', chipsExpanded: false };
 
   // ---------- Complaint tablet banner ----------
@@ -59,48 +59,17 @@
     }
   }
 
-  // Simple string hash so each story keeps the same generated artwork between visits.
-  function hash(str) {
-    let h = 2166136261;
-    for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
-    return h >>> 0;
-  }
+  const { cardHtml, artHtml } = window.GazetteCard;
 
-  // Copper-plate artwork for stories whose feed has no picture.
-  function art(a) {
-    const h = hash(a.link || a.title || '');
-    const node = el('div', { class: `card-art v${h % 6} p${(h >>> 4) % 3}`, 'aria-hidden': 'true' },
-      el('span', { class: 'art-ingot' }),
-      el('span', { class: 'art-ingot art-ingot-2' }),
-      el('span', { class: 'art-source' }, a.source || 'Copper'));
-    node.style.setProperty('--rot', `${(h >>> 3) % 16 - 8}deg`);
-    node.style.setProperty('--rot2', `${(h >>> 9) % 20 - 10}deg`);
-    node.style.setProperty('--size', `${18 + ((h >>> 12) % 14)}%`);
-    node.style.setProperty('--x', `${4 + ((h >>> 16) % 14)}%`);
-    node.style.setProperty('--y', `${35 + ((h >>> 20) % 30)}%`);
-    if ((h >>> 24) % 3 === 0) node.classList.add('two');
-    return node;
+  // A broken article picture is swapped for generated copper-plate art. Error events don't bubble, so capture.
+  function swapBrokenImage(img) {
+    const art = document.createElement('div');
+    art.innerHTML = artHtml({ link: img.closest('.card')?.querySelector('a')?.href, source: img.closest('.card')?.querySelector('.card-source')?.textContent });
+    img.replaceWith(art.firstChild);
   }
-
-  function card(a) {
-    const href = safeUrl(a.link);
-    const imgUrl = a.image ? safeUrl(a.image) : null;
-    const img = imgUrl
-      ? el('img', { class: 'card-img', src: imgUrl, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })
-      : art(a);
-    if (imgUrl) img.addEventListener('error', () => img.replaceWith(art(a)), { once: true });
-    const time = a.published
-      ? el('time', { datetime: a.published, title: new Date(a.published).toLocaleString() }, relTime(a.published))
-      : null;
-    return el('article', { class: 'card' },
-      img,
-      el('div', { class: 'card-body' },
-        el('div', { class: 'card-meta' }, el('span', { class: 'card-source' }, a.source || 'Unknown'), time),
-        el('h2', {}, el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, a.title)),
-        a.summary ? el('p', {}, a.summary) : null,
-      ),
-    );
-  }
+  $('news').addEventListener('error', (e) => {
+    if (e.target instanceof HTMLImageElement && e.target.dataset.art) swapBrokenImage(e.target);
+  }, true);
 
   function renderNews() {
     const q = state.query.trim().toLowerCase();
@@ -108,9 +77,12 @@
       (state.source === 'all' || a.source === state.source) &&
       (!q || `${a.title} ${a.summary || ''} ${a.source}`.toLowerCase().includes(q)));
     const grid = $('news');
-    grid.replaceChildren(...list.map(card));
+    grid.innerHTML = list.map((a, i) => cardHtml(a, { index: i, relTime })).join('');
     grid.setAttribute('aria-busy', 'false');
     $('empty').hidden = list.length > 0;
+    $('result-count').textContent = state.articles.length && (q || state.source !== 'all')
+      ? `${list.length} of ${state.articles.length} stories shown` : '';
+    syncUrl();
     if (!list.length && state.articles.length) {
       $('empty-title').textContent = 'Nothing matches.';
       $('empty-text').textContent = 'Ea-nasir swears he shipped it. Try another search.';
@@ -121,6 +93,7 @@
     try {
       const data = await getJson('data/news.json');
       state.articles = Array.isArray(data.articles) ? data.articles : [];
+      if (!state.articles.some((a) => a.source === state.source)) state.source = 'all';
       const nSources = new Set(state.articles.map((a) => a.source)).size;
       let meta = `${state.articles.length} stories from ${nSources} sources · updated ${relTime(data.generatedAt)}`;
       if (data.sample) meta += ' · SAMPLE DATA: real headlines appear after the first scheduled update';
@@ -135,10 +108,43 @@
     }
   }
 
+  // ---------- Shareable filters: ?q=…&source=… ----------
+  function syncUrl() {
+    const params = new URLSearchParams(location.search);
+    const set = (k, v) => (v ? params.set(k, v) : params.delete(k));
+    set('q', state.query.trim());
+    set('source', state.source === 'all' ? '' : state.source);
+    const qs = params.toString();
+    const next = `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`;
+    if (next !== `${location.pathname}${location.search}${location.hash}`) history.replaceState(null, '', next);
+  }
+  {
+    const params = new URLSearchParams(location.search);
+    state.query = params.get('q') || '';
+    state.source = params.get('source') || 'all';
+    $('search').value = state.query;
+  }
+
   let debounce;
   $('search').addEventListener('input', (e) => {
     clearTimeout(debounce);
     debounce = setTimeout(() => { state.query = e.target.value; renderNews(); }, 120);
+  });
+
+  // Press "/" anywhere to jump to the search box, Escape inside it to clear.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    const t = e.target;
+    if (t instanceof HTMLElement && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    e.preventDefault();
+    $('search').focus();
+  });
+  $('search').addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && e.target.value) {
+      e.target.value = '';
+      state.query = '';
+      renderNews();
+    }
   });
 
   loadNews();
