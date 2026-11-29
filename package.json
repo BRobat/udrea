@@ -12,7 +12,9 @@
     "fetch:prices": "node scripts/fetch-prices.mjs",
     "fetch": "npm run fetch:news && npm run fetch:prices && npm run fetch:charts",
     "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build-site.mjs",
     "serve": "npx --yes serve site",
+    "serve:dist": "npm run build && npx --yes serve dist",
     "fetch:charts": "node scripts/fetch-charts.mjs"
   },
   "dependencies": {

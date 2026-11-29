@@ -2,17 +2,57 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Copper Charts</title>
-  <meta name="description" content="Price charts for copper and the major copper miners, KGHM first. Quality copper, guaranteed.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Copper Price Chart &amp; Copper Mining Stocks | Ea-nasir's Copper Gazette</title>
+  <meta name="description" content="Interactive copper price chart in USD/kg from 1 month to 5 years, alongside share price charts for the major copper miners: KGHM, Freeport-McMoRan, Southern Copper and more.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://brobat.github.io/udrea/charts.html">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#7c4a1e">
   <link rel="icon" id="favicon" href="assets/ea-nasir-placeholder.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/ea-nasir.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ea-nasir's Copper Gazette">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Copper Price Chart &amp; Copper Mining Stocks | Ea-nasir's Copper Gazette">
+  <meta property="og:description" content="Interactive copper price chart in USD/kg from 1 month to 5 years, alongside share price charts for the major copper miners: KGHM, Freeport-McMoRan, Southern Copper and more.">
+  <meta property="og:url" content="https://brobat.github.io/udrea/charts.html">
+  <meta property="og:image" content="https://brobat.github.io/udrea/assets/ea-nasir.png">
+  <meta property="og:image:width" content="817">
+  <meta property="og:image:height" content="817">
+  <meta property="og:image:alt" content="Ea-nasir, the copper merchant of Ur">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Copper Price Chart &amp; Copper Mining Stocks | Ea-nasir's Copper Gazette">
+  <meta name="twitter:description" content="Interactive copper price chart in USD/kg from 1 month to 5 years, alongside share price charts for the major copper miners: KGHM, Freeport-McMoRan, Southern Copper and more.">
+  <meta name="twitter:image" content="https://brobat.github.io/udrea/assets/ea-nasir.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://brobat.github.io/udrea/charts.html#page",
+    "url": "https://brobat.github.io/udrea/charts.html",
+    "name": "Copper price chart and copper miner stocks",
+    "isPartOf": { "@type": "WebSite", "@id": "https://brobat.github.io/udrea/#website", "url": "https://brobat.github.io/udrea/", "name": "Ea-nasir's Copper Gazette" },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "News", "item": "https://brobat.github.io/udrea/" },
+        { "@type": "ListItem", "position": 2, "name": "Charts", "item": "https://brobat.github.io/udrea/charts.html" }
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="ingot-decor" aria-hidden="true">
     <div class="side side-left">
       <span class="oxhide o1"></span><span class="oxhide o2"></span><span class="oxhide o3"></span>
@@ -70,9 +110,12 @@
     </div>
   </header>
 
-  <main class="container charts-page">
+  <main class="container charts-page" id="main" tabindex="-1">
     <div class="toolbar">
-      <h1>Copper &amp; the copper miners</h1>
+      <div class="toolbar-title">
+        <h1>Copper &amp; the copper miners</h1>
+        <p class="lede">The copper price in USD per kilogram and share prices of the major copper miners, from one month to five years.</p>
+      </div>
       <div class="range-picker" role="group" aria-label="Time range" id="range-picker">
         <button type="button" data-range="1M">1M</button>
         <button type="button" data-range="3M">3M</button>
