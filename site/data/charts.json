@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:24:45.409Z",
+  "generatedAt": "2026-11-29T13:33:23.468Z",
   "copper": {
     "symbol": "HG=F",
     "name": "Copper (COMEX futures)",
@@ -7,10 +7,6 @@
     "currency": "USD",
     "last": 12.347,
     "daily": [
-      [
-        1764340200,
-        11.4321
-      ],
       [
         1764565200,
         11.5059
