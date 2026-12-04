@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-04T13:55:10.661Z",
+  "generatedAt": "2026-12-04T23:20:56.435Z",
   "count": 60,
   "sources": [
     "African Mining Market",
-    "Axios",
-    "BNN Bloomberg",
-    "Barchart.com",
+    "BNamericas",
+    "Benchmark Mineral Intelligence",
+    "Blockonomi",
     "Bloomberg.com",
-    "CoinCodex",
+    "Capital FM Africa",
+    "ETF Database",
     "Economies.com",
     "FXEmpire",
     "IDNFinancials",
@@ -15,27 +16,26 @@
     "Industrial Info Resources",
     "Investing News Network",
     "Investing.com India",
-    "Junior Mining Network",
-    "Kalkine Media",
-    "London South East",
+    "Kitco",
     "MINING.COM",
+    "MarketWatch",
     "Mexico Business News",
-    "Mining Magazine Australia",
     "Mining News Net",
     "Mining Technology",
     "Mining Weekly",
+    "Morningstar",
     "Proactive Investors Australia",
     "Reuters",
     "Robinhood",
+    "Seeking Alpha",
     "Shanghai Metals Market",
     "Share Talk",
+    "Supply Chain Digital",
     "TMCnet",
-    "The Daily Scrum News",
-    "The Globe and Mail",
     "The Northern Miner",
     "Traders Union",
     "TradingView",
-    "Wisevoter",
+    "Vietnam.vn",
     "Yahoo Finance",
     "Yahoo Finance UK",
     "Yahoo! Finance Canada",
@@ -46,6 +46,112 @@
   ],
   "articles": [
     {
+      "title": "Barrick Reports Attack at Pakistan’s Reko Diq Copper Mine",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/barrick-b-reports-attack-at-pakistan-s-reko-diq-copper-mine",
+      "source": "Bloomberg.com",
+      "published": "2026-12-04T22:25:46.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM01kbTZfQlhRU05icWhyV3FCSl9fRl9uZkxZYjNVSWQ0WFN4ekZhSy1pYzdPSE1kRzBqNDBHNGRJN0p2ay1QRGRMM2ZKeVByZS0zSU05MmNLNFZ2aFJvQW9SRkxhc0RqVlNMRkxyMXpwYzFLeldKNFJkUlZuZVF6eVk5Vnp0N25SVzAxLVZRX29mWUFFZVNLdHBJZ2Z0aC1QUUw3cTVuMEhmRUdVZDZJ?oc=5"
+    },
+    {
+      "title": "WisdomTree, Inc. (WT) Stock: Climbs 0.14% as Company Launches Copper Miners ETF",
+      "link": "https://blockonomi.com/wisdomtree-inc-wt-stock-climbs-0-14-as-company-launches-copper-miners-etf/",
+      "source": "Blockonomi",
+      "published": "2026-12-04T21:17:41.000Z",
+      "summary": "",
+      "image": "https://blockonomi.com/wp-content/uploads/2024/05/wisdomtree.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakNxdXgyVlNXek5pOUJkbDRaOU91VG5WRmlmbkphY0NoZnp3d3NhWnZ6WGRmQmZST1FmNklVcTk3V1E4WmVwdHFsa2s5Z3lSM2xkN29HWXpWUGF0TDh6MVVXWEtxMWdtSWpqMDlGWlJBYThwcURlRG16TE80TFp1NWFOMTFYYjdDZEpvNkVvQzRQNnJJNlh0LTRCemF3dw?oc=5"
+    },
+    {
+      "title": "Copper price pares losses after US jobs data, set for weekly gain",
+      "link": "https://www.kitco.com/news/off-the-wire/2026-12-04/copper-price-pares-losses-after-us-jobs-data-set-weekly-gain",
+      "source": "Kitco",
+      "published": "2026-12-04T20:43:05.000Z",
+      "summary": "",
+      "image": "https://images.kitco.com/img/extract_0_0_999_563,width_1200,enlarge,format_jpeg/icms/33cc40c7-7ccd-4702-815e-773eca53a24b.gif",
+      "googleLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWVuMGtFMm4tY21JN3N2SmFLbVpXYXhmSk5vMEY5S1o4c1JkdVBVNmJzTnB6RHZpRUN2eG9ZSW9JWUhRc1plZHhKeEFXaWZUVGlBN3ZmWHpXQ2FiSlpJLUdIUXhzOG40Vzd1OWljNmlnenNBdUhhY1Q4RXlnWWt3RWUtbjdRVkZ4RkE3bDB4ZVEwdXQxRGQ1S2tUenAtV0hOV1FEMVNJRXlLRE9YNFRUcA?oc=5"
+    },
+    {
+      "title": "Funds cut copper exposure as prices retreat",
+      "link": "https://www.northernminer.com/news/funds-cut-copper-exposure-as-prices-retreat/1003898672/",
+      "source": "The Northern Miner",
+      "published": "2026-12-04T20:00:00.000Z",
+      "summary": "Investment funds cut the value of their net bullish copper positions by more than two-thirds over eight weeks as prices retreated, according to an analysis... The post Funds cut copper exposure as prices retreat appeared first on The Northern Miner.",
+      "image": "https://www.northernminer.com/wp-content/uploads/2026/12/refined-copper-cathodes-chile.png"
+    },
+    {
+      "title": "Sponsored London Symposium video: FireFly eyes 2029 copper restart at Green Bay",
+      "link": "https://www.northernminer.com/promoted-content/sponsored-london-symposium-video-firefly-eyes-2029-copper-restart-at-green-bay/1003898682/",
+      "source": "The Northern Miner",
+      "published": "2026-12-04T19:40:40.000Z",
+      "summary": "FireFly Metals Chief Corporate Development Officer Jessie Liu-Ernsting in conversation with The Northern Miner Podcast host Adrian Pocobelli. This sponsored video is PROMOTED CONTENT paid... The post Sponsored London Symposium video: FireFly eyes 2029 copper…",
+      "image": "https://www.northernminer.com/wp-content/uploads/2026/12/Firefly.jpg"
+    },
+    {
+      "title": "Capital Efficiency Meets Copper: WisdomTree Debuts Leveraged Miner-&-Futures ETF",
+      "link": "https://etfdb.com/model-portfolio-content-hub/capital-efficiency-copper/",
+      "source": "ETF Database",
+      "published": "2026-12-04T17:09:28.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5saTh2U0pXRmFWYkdFUFNmUC1MT2h5eUlZdkhXUVNKM2VkS1h5bE1UaFFOTDNtWVFxdWFIaG9QY0VwZi1zSmNDRnJfS2FLS1lFSU95Zkx3NXRPUjNoY2xqVzJHamYtWERUQjV3VGJIaXJQb0d4M0tBSGhad1A?oc=5"
+    },
+    {
+      "title": "Why Chile and Argentina's copper and lithium fit the bill for KEXIM and IDB Invest's US$500mn line",
+      "link": "https://www.bnamericas.com/en/features/why-chile-and-argentinas-copper-and-lithium-fit-the-bill-for-kexim-and-idb-invests-us500mn-line",
+      "source": "BNamericas",
+      "published": "2026-12-04T17:01:48.000Z",
+      "summary": "",
+      "image": "https://cdnimg.bnamericas.com/IYcCEyXmDMsZwDFqkSZMdVWHmaDCgeQTOriCbuUZhNDNRleOWbxesteSfHOmfOCK.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUU95ZGlmcG5KaE91amlQLVJONmNQbm5oN2NoNGQ5OU5IaG53T2lSMmJqdnY4NkVFZXRuWi1EeW5PLUdZSjZxbFEyb3NvbUhTUGlFOUgza0xIbllzakhLUVZzRVNjQUNGdTVMa3BGWW85NkhBTVg4MldBMEdqYVZ2U09CSHpLRUJINk0zVUVXdTJkTHNUakw0WDBHcDlzTkVJWmt5TTJhVGdoRWd2SGM0SFhiSmVwZVJvdkZMWFBtRGJha0pZc0o4SXlKMFlTTDg?oc=5"
+    },
+    {
+      "title": "Copper’s Next Chapter: What Lies Ahead for Policy, Prices and AI in 2027?",
+      "link": "https://www.benchmarkminerals.com/events/copper-s-next-chapter-what-lies-ahead-for-policy-prices-and-ai-in-2027-",
+      "source": "Benchmark Mineral Intelligence",
+      "published": "2026-12-04T16:53:51.000Z",
+      "summary": "",
+      "image": "https://a.storyblok.com/f/333611/1920x1080/570b4c4097/webinar-graphics-29.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0lueC1kaWhhcEp0X0hqU0RxTFhjaTV0b2EtWUk2UFJLNTVmeTY5bXVBeVpfRE9lUjVZcGl4aFhQZnpmdTVxOFhjYlBNVmVjdzVMYjc5Nzh5RkZoUUlUSEoyYlAtZllZLVBqVmtpV3B2eTZfN2ZMdjN2LUJhR2s4NTl2M0M4NnJuX3pwUDlLU29ZM3hNUTdhdFFfLVFRTHdZUHZkbzU4U1B5SURpanZDVkh3?oc=5"
+    },
+    {
+      "title": "Copper price falls to one-week low as AI fears return to equities",
+      "link": "https://www.mining.com/web/copper-price-falls-to-one-week-low-as-ai-fears-return-to-equities/",
+      "source": "MINING.COM",
+      "published": "2026-12-04T16:46:21.000Z",
+      "summary": "",
+      "image": "https://www.mining.com/wp-content/uploads/2026/03/AdobeStock_191034317-scaled-e1774539128105.jpeg",
+      "googleLink": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnJ2U2dxcWdGcE5hX2lKamw0cVN2TzhSRU84OGN5N0JmbWxiTXVYMWp4ZnRnRko5U1JuZzA2N0xXVXhTTFBsWEtVMTlLdE9ZVFBCMm1HZkVfNi16Q051RUUySzluemplZHIyeTZDdHpsT3kxelp6NENFX3Zxd0RQQUZVcnZ1MVBUMnZWcXBnalFIS05mN1EtMw?oc=5"
+    },
+    {
+      "title": "Buyer Group International Signs LOI to Acquire 100% Interest in Historic Robinson Copper Mine in Arizona, Expanding Domestic Copper Portfolio",
+      "link": "https://www.morningstar.com/news/globe-newswire/9890168/buyer-group-international-signs-loi-to-acquire-100-interest-in-historic-robinson-copper-mine-in-arizona-expanding-domestic-copper-portfolio",
+      "source": "Morningstar",
+      "published": "2026-12-04T15:57:34.000Z",
+      "summary": "",
+      "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVkd0Q2VrRVpVRGVLZFdKSnZaYklWT3FtX29yeDlFZGJsaGs0R1YyRzlsOGgteHpxNndwR0N4MTExUG9DYjA1cXQzMFdER2ZUTkF2QWlaSTdUWHZvc2tlNHRxdmVvWWdHbUIxTFV4aWloRFRBajBQM0haUUNaNjhQMk1vSEhrRXFIcTl1WFd6MEw0QWxDZ3RtQWR5SXJJSG9FMkRGdE1Vc1d5cDRIOUFGRHN4VUNkd0pFeWR6TkJkbklBQnA1MnZvY0VMalZjOENfYnFHOV9reGJRdVRDOGhvaEplMzIzdXQ3aXJsNWlZVkR0c0tJVmV1MTktWnpHS0gwb3NlVGk4TnFNSHg2aHR2MXh1Z0lSYjJ1dDVkQmFJTkk?oc=5"
+    },
+    {
+      "title": "Global Soft Round Copper Wire Market Report: Trends, Competitive Analysis, and Forecast 2027-2035 | Electrification and EV Demand Propel 6.6% CAGR to $762.5 Million",
+      "link": "https://supplychaindigital.com/globenewswire/3415679",
+      "source": "Supply Chain Digital",
+      "published": "2026-12-04T15:41:44.000Z",
+      "summary": "",
+      "image": "https://supplychaindigital.com/images/globenewswire/globenewswire-pr-fallback.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BNktaTXRrOXNvWXVlVWVmdm9VcmtxejNMU3NCT3d2TzBvUkZWd3ZaYXhtWWF6NERRR2ZfTEdkZ2VWX2JQOHdNdWY4c3pmWkp5SzAzMjQ5ellmcHpfbE5fQmJR?oc=5"
+    },
+    {
+      "title": "Copper Is Quietly Becoming The Most Important Metal In The Economy",
+      "link": "https://seekingalpha.com/article/4974873-copper-quietly-becoming-most-important-metal-in-economy",
+      "source": "Seeking Alpha",
+      "published": "2026-12-04T14:55:00.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFdnSllTTUdVZFdzTHBBM3dTU3J0b19abWl3QXJkaHBJb3JjeUFkOFFURFZ1QzBiUnB4VTNXbkJyX0lOMDV1aGtPWFM4VlBGcjQ5YXY0bEFMdVBoYWRWcGRZMFZuVXZ3SGo1aUpwYlFjYzQ2VXluMWhKSmJ4VDl0OGs2V21vdTU4WktUSkJkdTNzYXdSWXl3Mmo1S00?oc=5"
+    },
+    {
       "title": "Investors slash copper bets by $9.7 billion in eight weeks",
       "link": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/",
       "source": "MINING.COM",
@@ -53,6 +159,14 @@
       "summary": "",
       "image": "https://www.mining.com/wp-content/uploads/2026/12/refined-copper-cathodes-chile.png",
       "googleLink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDI5S19JbEpXd0JXbEFUYU5zT2ptVE5XT0hMcG94aXJlUlkzQ0N2b3gxbTg4eUo4aGItUUpBdnZyOUlHajlBV3ppWVlDeWJsdVNtVkZDRmhJYnBldWlLZXQ2Zmt2R0xENllOYksyQndBZnJxd0lxcmd2UTBzc1h0WVh1Yk44WmRz?oc=5"
+    },
+    {
+      "title": "Chile restores permit for $3.5B Collahuasi expansion",
+      "link": "https://www.northernminer.com/news/chile-restores-permit-for-3-5b-collahuasi-expansion/1003898633/",
+      "source": "The Northern Miner",
+      "published": "2026-12-04T13:15:02.000Z",
+      "summary": "Chile has restored environmental approval for a desalination plant at the $3.5-billion (C$5-billion) Collahuasi copper mine expansion, removing a major hurdle to recovering production at... The post Chile restores permit for $3.5B Collahuasi expansion…",
+      "image": "https://www.northernminer.com/wp-content/uploads/2026/12/collahuasi-mine-chile-1024x683-1.jpg"
     },
     {
       "title": "3 Funds With Metals And Mining Exposure As Copper Rises On AI Momentum",
@@ -80,14 +194,6 @@
       "summary": "",
       "image": "https://photo2.idnfinancials.com/fly/idn/BHP.jpg",
       "googleLink": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbC1HdkZVbUZqNnFSMmxGYmRnWTFqYXB2T3RRQ0p4WFpzdTBNSWZoYkNFNE5wcTlKaU02T3U1NjZQLUI3MlBXSURKWWRWazlyNThJTDdoNFo1cG9ENWVaS2YzMnBjekRZZDN4SnpDRzVjQ2tfUnRveWpxSEVCbDhHOF9EYUFuMzZDYUFzbG5Bb3d4SUxNR2JSYnVUd2FQb3N6c0MweGFqWVVJWUF6Rmc?oc=5"
-    },
-    {
-      "title": "Chile restores permit for $3.5B Collahuasi expansion",
-      "link": "https://www.northernminer.com/news/chile-restores-permit-for-3-5b-collahuasi-expansion/1003898633/",
-      "source": "The Northern Miner",
-      "published": "2026-12-04T12:00:02.000Z",
-      "summary": "Chile has restored environmental approval for a desalination plant at the $3.5-billion (C$5-billion) Collahuasi copper mine expansion, removing a major hurdle to recovering production at... The post Chile restores permit for $3.5B Collahuasi expansion…",
-      "image": "https://www.northernminer.com/wp-content/uploads/2026/12/collahuasi-mine-chile-1024x683-1.jpg"
     },
     {
       "title": "Global Copper Supplies Are in Jeopardy",
@@ -126,6 +232,15 @@
       "googleLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHM5Sk9uZG1LaGdyWGUzUlBJVERoU0lXa2tuSWd2RjZSVzhTVmlYS3lvX0RDSGlLUVM3WEl1VGthODFaTl9wdW04ZGZtWE9RaUdJUnRja3JPeHBPR3ZZMXdmb0FocHB6cFh1eUtfSUJjcjdXR0loUzVhZFpuUnFaMjZBU2ZjS0Z3bFRUYVpDY0stQ2h5SktlQkVSN1JYWkI4?oc=5"
     },
     {
+      "title": "Feature: Second life for a flooded Zambian copper mine",
+      "link": "https://capitalfm.africa/feature-second-life-for-a-flooded-zambian-copper-mine/",
+      "source": "Capital FM Africa",
+      "published": "2026-12-04T10:47:14.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOGdobkpEaVNaanJvZDBndG83dlV3SHBOMElxUFRhay1WQjlzb1NYYlA4ajRhOUdVZ2FfaWgyMm1PUWxLcTBxanJxN0lMY1hFQk5YWE1LaWR3LVBPbUtBYUVGUzlNa2pYTU5BMFNrMENoUHZDVkJaOHlPeHhhMWFVWDR3bVB1Zw?oc=5"
+    },
+    {
       "title": "Copper Price Forecast: Strong Dollar Stalls the Rebound Toward $6",
       "link": "https://www.fxempire.com/forecasts/article/copper-price-forecast-strong-dollar-stalls-the-rebound-toward-6-1649741",
       "source": "FXEmpire",
@@ -142,6 +257,14 @@
       "summary": "",
       "image": "https://static.metal.com/common.metal.com/images/og-logo.png",
       "googleLink": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVWhSd2l4aU5qeHdkbXpPT3dBUVo0TTdyWVRkeUVfVWlqWG9YSDFnOFJQQm1ZVWZnS0RpWVJHWkZSeTExZVY4WlZodFFDZFFRV1ZRZzlhWm5PYnEyT0haUzJxeUxMdFFqRGJOZnZtSHNoQXFnUVhDMnNUV1FWWS1YZV9aYUloa2tCMl9JeXdmSzRCamJ5SmgtOV90NkxQbW5TajVTN205VDRKZVBvM0phUVRuekpvR2MzWTFxNFBsWlcxTnFtbHViVzBzR3BtbHV6dXdNdGFnam5hNU5KZ0VvNmxRVjBtZkNiQndNUmZncTNZSDNkSmR6a0xwQ0p3NEhta1htM0tySTM5ZzVEZVNsRmF0ZHlScUdmekE?oc=5"
+    },
+    {
+      "title": "Copper Quest Announces Results from Annual General Meeting of Shareholders",
+      "link": "https://investingnews.com/copper-quest-announces-results-from-annual-general-meeting-of-shareholders/",
+      "source": "Investing News Network",
+      "published": "2026-12-04T08:33:00.000Z",
+      "summary": "Copper Quest Exploration Inc. (CSE: CQX) (OTCQB: IMIMF) (FSE: 3MX0) (\"Copper Quest\" or the \"Company\") is pleased to announce the voting results from its annual general meeting of shareholders (the \"Meeting\") held on December 2, 2026, in Vancouver, British…",
+      "image": "https://investingnews.com/media-library/image.png?id=65398285&width=980"
     },
     {
       "title": "Copper price losses the positive momentum– Forecast today – 4-12-2026",
@@ -162,15 +285,6 @@
       "googleLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWjFwOWxNVDRCREVPQ3VmamhtNGhkTFFOdHF4T3ZoenhQMGVENzJMQTdqTEVwMTFlLXVxZFBBdFJoMlN3RXhPZ2VTSXpSY2dpZXNhRWgwV1V6T0o2WEdjeW9DeWNPQTVPUlBiRk9KSjVnbWcyNWVXa2VmV3k1Z0R3eWt1YmhjUmF4anFaVF9sNkRTNExRcWNMVnRtMUVrZ3N1SnNlSzd2VjVxVkU?oc=5"
     },
     {
-      "title": "Selkirk Copper Mines Inc. (SCMI.V) Stock Price, News, Quote & History",
-      "link": "https://ca.finance.yahoo.com/quote/SCMI.V/",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-04T08:05:08.000Z",
-      "summary": "",
-      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByVkN5QWhPZl9JRjQyR2hwcEtXTVhYODBtNE1GZEktdDJmVXRhaXgyRHRmN25scXZ6NXIxeWZBclM5Wm51cHVuY0NURTY3ZjkzZHZ6NA?oc=5"
-    },
-    {
       "title": "Marula Mining Begins Preliminary Work at Kinusi Copper Mine as Greenwall Proposes $7.85 Million Financing Package",
       "link": "https://uk.finance.yahoo.com/news/marula-mining-begins-preliminary-kinusi-080151513.html",
       "source": "Yahoo Finance UK",
@@ -187,15 +301,6 @@
       "summary": "",
       "image": "https://media.industrialinfo.com/news/img/webp/iir_industry_news_metals_minerals_article_thumbnail_08.webp",
       "googleLink": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dwelRjM0pjS3JudHVIUHpRR3lyd0tWcHp4WEJUbW1ON2pqTV85SHJtQ2FrcFlxd2JJUjlaNU9saUJaQmZzRDBTZ0Fxd1V1NDRpNEg0aS1DeVJ3dmtmSUVPM0kxVDQzU3Y3T05VOVM5VnVUZS1FT0tvN3UxVGl2ZjV4Rm9kUXlPcHM3YlZoSFdseDBUZzc0STlTU3Fta3Jqc0ZQRnR0Um1HQ18yUlE?oc=5"
-    },
-    {
-      "title": "IN BRIEF: Great Southern Copper raises more funds for Chile drilling",
-      "link": "https://www.lse.co.uk/news/in-brief-great-southern-copper-raises-more-funds-for-chile-drilling-5ptz5im3w5miugl.html",
-      "source": "London South East",
-      "published": "2026-12-04T06:54:00.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXBtZ241MnJFT0dYdWtWbDhkR1MyUjJGZ3ZqSVlhSmZiejNhYVIxSVg1Xzhnc2lsdXhJYWw3dDQtdnd2ajFHa2JCWk85X0hZWjB3eS1GSEpIYVZiRDJHbjVEV2E2ZVN4WmJDa2lBWThLWDNYVksxZFpLZkZTUHJFeklZdUVTWUNCN1A3Y2Fzc2tGR0RZNWNFR3FLNkg4Q1hyTzlYREJxLUJGWXR5ZzhjYjBRM29TUQ?oc=5"
     },
     {
       "title": "Copper's 15% November Slide Leaves 352,375 Tonnes Sitting in LME Warehouses",
@@ -270,6 +375,33 @@
       "googleLink": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQ2luYlI5TEItdVJJV1A4cGRsNlhEaWNwdHJ1TEhCaTBFbzZMbldCdEVZS1VlMWRab2V3SmNqVzJkM2xQbmJHa2NZWFpmZ3V0YTdBTkZvc1Z3SmdvSWVwVlpJbjVhd28wNVpZa1RNTXBDSzlDX3RzcDBPSmxjRVZLUGpjY0FVOFZZeVQ4OG9Ca0pvR0NSdmtsbGhmTlB3QzJxTk9LSE1BaHNzNUd5S3JuTkpxWnhGQ3Fpdnh3SXc2bDliUWFjMmVTTWxJREVSdHZLZ25IOW8tMEFoSHFzR3RuRm4wSVM2aTlJOWJoajlRcEZTT0FBZ3FDYVNjWU10Q0FfS29OUmVfdjJYWkdvNFpVQWhSd3U1NF9heGpoY256Rk01ZzlmN3J1Tm9XaTVRLVhzUEVTRVJSbHJObzhyOXFmN3dhMl9HZDNDc1ZQLXJtemE?oc=5"
     },
     {
+      "title": "Illegal Mining Holds Up Los Chancas as Southern Copper Seeks to Regain Site Access",
+      "link": "https://news.metal.com/newscontent/TR5WVQXGW7XJOWLT55IA4ZO4NSV2EZUOHS2B2IA-illegal-mining-holds-up-los-chancas-as-southern-copper-seeks-to-regain-site-access",
+      "source": "Shanghai Metals Market",
+      "published": "2026-12-04T02:15:00.000Z",
+      "summary": "",
+      "image": "https://static.metal.com/common.metal.com/images/og-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNajRCV3BNaUFNaUNTazVNTnJnWVpWS0k1VjVKYVRCYnl6ektRRWd3eW1FSndfMmZFYVktY3VYaWNucDlDTFdwZnBKRUFsVTNDWEJKaVd1cTZQYkdpTjZCUW9DNVIxek9POVRPbmMyNVdPV2RDVF9yMVhnWGlVU0R6ejdxS3Yxb2FnTU03dkJBZjVOTHRNN21KWGRaZ3VwZmdBM21DN0NhZ2lRR0doX0taUWY5dWhPNXdzVTQ2TlZla2x4R2F2LVlhQ3JmOWhKdTVMcnFaaGhEczEyMGJWdFpENmdHVnVOdUxhSVlyNVdR?oc=5"
+    },
+    {
+      "title": "German industry faces pressure to secure supplies of copper, lithium, and rare earth elements.",
+      "link": "https://www.vietnam.vn/en/cong-nghiep-duc-doi-mat-suc-ep-bao-dam-nguon-cung-dong-lithium-va-dat-hiem",
+      "source": "Vietnam.vn",
+      "published": "2026-12-04T01:51:33.000Z",
+      "summary": "",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/09/04/1788529079916_dat-hiem-png.webp",
+      "googleLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3Zjb2NDV3FEN2F6MjNkQnVIMk1MNFN3cVZzUFo1dlJMeUJpVC1reGdDRU90R2FLRV9KSU1uN1h5dTNLRWhFNVhmeThpZ2VucGRScjI2d0xnNUs5WlZrXzA0dGtBNFFFM1V2SHpHOEctUFdjYzhZUWZrbHNvR1hCbC1qTEpFa09NaGhyR3dTbWtBSGFyYm1iSFotQXZFSVd4WEE?oc=5"
+    },
+    {
+      "title": "Copper Mar 27 (HG=F) stock price, news, quote and history",
+      "link": "https://uk.finance.yahoo.com/quote/HG%3DF/",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-04T00:31:00.000Z",
+      "summary": "",
+      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QWDhNcVNLY1E4MnVmdE53ekpWV016REFqbjlFZ1NZYmtvOEdhSXRxT1lmLVZzWFRUZzJ6WEQyTDNZWFN1QXF5eFY1OHd1TUlWUGpxWA?oc=5"
+    },
+    {
       "title": "Metals show mixed performance, LME copper leads base metal gains, gold and silver continue to rebound, SHFE gold surges above 800 yuan [Overnight Market]",
       "link": "https://news.metal.com/newscontent/OTBQCJCIPJ2GSJPNME4OW545QRM2TOH62YLB7WY-metals-show-mixed-performance-lme-copper-leads-base-metal-gains-gold-and-silver-continue-to-rebound-shfe-gold-surges-above-800-yuan-overnight-market",
       "source": "Shanghai Metals Market",
@@ -296,33 +428,6 @@
       "image": "https://www.mining.com/wp-content/uploads/2015/08/bhp-billiton-axing-380-jobs-at-its-olympic-dam.jpg"
     },
     {
-      "title": "Freeport-McMoRan (NYSE:FCX) Brings Production Recovery Into Focus",
-      "link": "https://kalkinemedia.com/us/stocks/metal-and-mining/freeport-mcmoran-nysefcx-brings-production-recovery-into-focus",
-      "source": "Kalkine Media",
-      "published": "2026-12-03T23:06:00.000Z",
-      "summary": "",
-      "image": "https://kalkinemedia.com/storage/uploads/original/Cooperminingn_06_20_2025_01_18_44_889622.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXF0VmpOMnU3eDNTd08yY3UyWnZNNEdZTkduSmhqZXNIOXYwT3F0bGdVbkZKdG9reS04VXdEZjlHdlJOVGc2Y3lMZVNjbFJrME5DSHdmSUhrSmJFRnVucDdwT2lYZGc3UDVHdER2UkNPZ1BQMVRmVlVqSnpnNTNkYlZlYlEwSTNNa3BnS0tqXzdlLUltamsyMDFoei1lSDVWNWttd3A4NVY3eDJZeGJDTkVfX3U?oc=5"
-    },
-    {
-      "title": "Southern Copper says Peru’s Los Chancas start hinges on removal of illegal miners",
-      "link": "https://www.mining.com/web/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners/",
-      "source": "MINING.COM",
-      "published": "2026-12-03T23:01:15.000Z",
-      "summary": "",
-      "image": "https://www.mining.com/wp-content/uploads/2023/09/toquepala.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMlBjWUdWd3haUVNhcloxOWQ3dV90SjM2RTY5YnBtY0VtWTluNWFjUzUzQkR1TDJNaHJGN3kzendOWkpIb0hmaGVVRS1xRlFSRnU5RWlYX2UydVEwSjBTbDRGdmppYWpWLVoyaEliQUkzQnNoR1h3a2owdUlpejEzN0xLV1RQZUtuQkVRRy1lVE0yNnAtZm0wTU91ZE9HZVVhNE13eWtFNW5DcFds?oc=5"
-    },
-    {
-      "title": "BHP and Lundin back $US8.7 billion Vicuña copper build",
-      "link": "https://miningmagazine.com.au/bhp-and-lundin-back-us8-7-billion-vicuna-copper-build/",
-      "source": "Mining Magazine Australia",
-      "published": "2026-12-03T22:44:23.000Z",
-      "summary": "",
-      "image": "https://miningmagazine.com.au/wp-content/uploads/2026/12/AdobeStock_487906955_Editorial_Use_Only-1.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXhYM2RfU1JieGNPT3pwTm1jUW5RUjhNTTB2Yy1fMUUyUV9rdG5MMXNlRE9UcFI1VUF6QUUxQ2FxY1pyN2piVFBYNkUzVFFCV05LQ3pXZ3RNcWxWcUZHaGxHczFwWGN4cENOc1JMVkNlOXBBVlFNbnJCR2F3UFF5V3RmR0NlZWR1eW1iag?oc=5"
-    },
-    {
       "title": "BHP targets South Australia copper-smelting expansion as Western capacity retreats",
       "link": "https://tradersunion.com/news/companies/show/4536557-bhp-south-australia-copper-expansion/",
       "source": "Traders Union",
@@ -330,6 +435,24 @@
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTNaWDBuTlBYVkdTVE9ranJqdjVMZmMzZGJMQUFIcWZuUFdQdjZRSnNYSnlWSkpFMkNuRGRGNHJmQ3RBU2dKRk9zMXdtc0hhSHpfOWdNUXdHNFM0emI0eEM3c0REUmp6QklWcjNUM1NKY1N1V2VISk5YQjRFUl9PT0twTk1VWHVTZ1J1R3lrdllXVjJq?oc=5"
+    },
+    {
+      "title": "Southern Copper says Peru's Los Chancas start hinges on removal of illegal miners",
+      "link": "https://www.miningweekly.com/article/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners-2026-12-04",
+      "source": "Mining Weekly",
+      "published": "2026-12-03T22:13:00.000Z",
+      "summary": "",
+      "image": "https://cdn.creamermedia.com/assets/articles/images/resized/0001316328_resized_perupresidentkeikofujimori202607reuters1022.jpeg",
+      "googleLink": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmN3aW40ZWRjV1JNUjJ4NVlQR0ZGemNyVFltaVNyaWFVXy11MVVPZGpieE5XRWxzMy1TYTQ4UGN3ZlJITm11amZwX2gxSjJRNzRnTWNMN044MFhrVWhNamp0ejQwSGVGV2pZTEN1VmhHbHdHSDBoVmVHWHlQNzlqcndWdkxoMjMyTmVNbnhRcXpzSHJ1cWw1akk3SG9YNGRwaURaSzdfS2ZUZ29UcFRMZFV3UHdwcVlEWFFMSHRUY1c3M0F0TkRj?oc=5"
+    },
+    {
+      "title": "Copper smelters encouraged to deal directly with miners at rare meeting",
+      "link": "https://www.miningweekly.com/article/copper-smelters-encouraged-to-deal-directly-with-miners-at-rare-meeting-2026-12-04",
+      "source": "Mining Weekly",
+      "published": "2026-12-03T22:10:00.000Z",
+      "summary": "",
+      "image": "https://cdn.creamermedia.com/assets/articles/images/resized/0001316325_resized_smeltingcopper00110221.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEdtZGxhUXdLWGlaSGdkWWRPM2JDVUFVT2hicXJtSkptYkoydU16YW9nUjlkc1UxREl5akI1clMxTGlGMTZhdnBqVGdPTTRMMG1tVEVwQzBZREE4QW5UUXhQOTgyclZ0bm5UbnVBZVRfQmdhTElfa2ViWlRzbzNCQUtrWnl2Q3l2YktRUlhrYU5wVFJnbUdmbG1GREM2TEZ1ckhNVGFWVldwbV9HMVZoUE9MTEh2SV9QOG9V?oc=5"
     },
     {
       "title": "South Africa’s Rietberg copper mine revival reaches main ore zone",
@@ -350,12 +473,13 @@
       "googleLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVY2LUhyZnFrMFZ0d3V0SjVmLTEtTG1OakZIdUVhbGxHQ1BSVWRVMWxOSzVEamF1YnlrS1hkNS1Rb24yLUdBa2VfMVBhNDlFXzZNVGpjNWx0MktlTGZFMkxILW1DQXJNUVo1OElfMmxhdFBIbWZxa0RPRVhYaHlzbVFBTnh0b01CekQwYWJCLTR1OGNKNGRic2Vvb0RoVV8zdFZFNUg5NVA?oc=5"
     },
     {
-      "title": "Copper smelters encouraged to deal directly with miners at rare meeting",
-      "link": "https://www.mining.com/web/copper-smelters-encouraged-to-deal-directly-with-miners-at-rare-meeting/",
-      "source": "MINING.COM",
-      "published": "2026-12-03T21:21:45.000Z",
-      "summary": "Some smelters have only managed to break even this year thanks to soaring prices for their byproducts.",
-      "image": "https://www.mining.com/wp-content/uploads/2026/10/el-teniente-mine-smelter.png"
+      "title": "Freeport-McMoRan Inc. stock underperforms Thursday when compared to competitors despite daily gains",
+      "link": "https://www.marketwatch.com/data-news/freeport-mcmoran-inc-stock-underperforms-thursday-when-compared-to-competitors-despite-daily-gains-ab1da891-9392c82338e1?mod=mw_quote_news",
+      "source": "MarketWatch",
+      "published": "2026-12-03T21:44:00.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUTZKZUJ3OVo5V3FJYTNLTzlBRVZsZncweEFqNFRMVW5POUhoSFR1Q2daTEtZWUhfUkZkdUdNcXEtYi1OdzhOTkU2LUFYOGFqQVRUQWV4Y0cwRFFqZUFJRGtXNmFDUWFsbDZSTFBZcDFXa0phVmlfWERBc1VBQWZObmJ6LTZSYngtVzZ5eVJnMTMybTZnU0FidnJHS05EWHF4R2dDTXVmZTRjTUZNdUJheHl6d2ppWGtpRjJxQlF1ejgtbFJfZFE2MEVMRkFaaTVrS0IwTzRVbHdGNE9DZGkxaUFxdXJYeFU4Ml9qSG5DRE53YXRoYlNFcjd3MW1jUktoZ1ZXZWo5UQ?oc=5"
     },
     {
       "title": "Positioning Copper, Critical Minerals for USMCA Nearshoring",
@@ -384,24 +508,6 @@
       "image": "https://investingnews.com/media-library/image.gif?id=29647852&width=980"
     },
     {
-      "title": "Southern Copper (NYSE:SCCO) Keeps Expansion Strategy In Focus",
-      "link": "https://kalkinemedia.com/us/stocks/metal-and-mining/southern-copper-nysescco-keeps-expansion-strategy-in-focus",
-      "source": "Kalkine Media",
-      "published": "2026-12-03T19:25:00.000Z",
-      "summary": "",
-      "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2470330651_12_03_2026_19_25_51_264046.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGhWdHNTVnlGNXlvREE3RkMwZS1KNkRMQjc0UThvdlpINU5uRVg2WnBHdndMWVRSbk05N3RaR2dXUE1JajNoRGktcUdtajdLaS1DYkUtTjNIX09pdUJEbE9TU1BUOG5LQ3JUOVVIRnNrNWI0azNrLVZkV2NxcVJMNThPdHRVdWFSbnBKRldiaFFZQU1Cb2pLTmw0bHpXVGMxdFlQMXFiNi1yQkhITHFF?oc=5"
-    },
-    {
-      "title": "What Dr. Copper is telling us now",
-      "link": "https://www.axios.com/2026/12/03/copper-ai-economy-china",
-      "source": "Axios",
-      "published": "2026-12-03T19:24:30.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zXzdOYlVHcXd6VGJ6LUsweC1hQVRlNl9XdHBxdmdDdXRHZjBqYmEyZ3ZfZXVXUlRyUG5kTDJTOEJUY25yNERlbkhQZGpFQ0FYR3c4czNVMGZCUUZiSDBjV0dvbzdSbGM?oc=5"
-    },
-    {
       "title": "EXCLUSIVE: Copper smelters encouraged to deal directly with miners at rare meeting",
       "link": "https://www.reuters.com/markets/commodities/copper-smelters-encouraged-deal-directly-with-miners-rare-meeting-2026-12-03/",
       "source": "Reuters",
@@ -409,6 +515,15 @@
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckNNdVo4eXZmdERPUUhSNGZBV01DRTFjQk03cG1KRUx6R1hKMy1MMm5Fbm5wQ0lvT1JoTDVmcDU2TTJzTVV0VHFqdi15Rlpsel9jbVlDdTEzSVhPVnNBejE0ZUU0R0pLaXlXeXJzdnRsMkxESnZrOGl4Y0hHQ0dUemRLbndpUTh3UExwTVk4bUI5WXJVZ0Z4ZTk1NDNtemlHZlJqME90SVJBMzVYT21vSHdoY1VSNHctY1dvZFJ3?oc=5"
+    },
+    {
+      "title": "Selkirk Copper Mines Inc. (SCMI.V) Stock Price, News, Quote & History",
+      "link": "https://ca.finance.yahoo.com/quote/SCMI.V/",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-03T17:56:33.000Z",
+      "summary": "",
+      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByVkN5QWhPZl9JRjQyR2hwcEtXTVhYODBtNE1GZEktdDJmVXRhaXgyRHRmN25scXZ6NXIxeWZBclM5Wm51cHVuY0NURTY3ZjkzZHZ6NA?oc=5"
     },
     {
       "title": "ACG Metals Gains Norwegian Copper Mine in US$220 Million Deal",
@@ -426,6 +541,15 @@
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3lqSklHQWlRS3JfVnhyUXltSHBjYU9DVmRwR2hieUx5Ym5leE9TVm1pc1lhV3dKZENxNXNCZnVab3BtUXA0TFNrNmlZcjZ4ZEhXUzRTYkFINkN5Rkx1UXJBUkJMQTRWejc0cFBGV0FtbjFjeG44TWF4alhwdWNlTnF2ekRQSklyYkdfUTJlN25zVzlwakM5cGVOSWdfOHI4UjkxeXROYURlcG1CYmRiaXhtQnp1NVVYa2d0MFNiWFFLVTkybllvbQ?oc=5"
+    },
+    {
+      "title": "Freeport-McMoRan Inc. (FCX) stock price, news, quote and history",
+      "link": "https://uk.finance.yahoo.com/quote/FCX/",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-03T17:16:23.000Z",
+      "summary": "",
+      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DRHV5THRqUDVHT3I2THdTUHN0MjZCVWc5cDFDclZIa3VNZGVvUjdydnNEaEZjTWtwNGtOOEtLblo5V0JpcmRCVHVYWmhuZi04?oc=5"
     },
     {
       "title": "Markforged Introduces Copper Material for FX10 3D Printing Platform - News and Statistics",
@@ -453,131 +577,6 @@
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVUzajFPWVBiYkFqRFB0aDRVUHFRTnFHUHdwZ0RNVjV1bGFfSFNXV1lPZ1puZHN3Wk4wM2dXN05GR0lSa2IyejByUzNJNFQtZl9sX1BKbVVxX3JvdUhSQVh4a0F0TEhuemxWQ002N1g1M012OTRZZ2RqQnVxU0pQSzVjbWV1dmViaVlxdHFocEl1RFl2SjVEdTQzM3RpMVI4Y2xPOXZ1TndFZEJ3ZzZZT3JLMTM2ZE9MWUE?oc=5"
-    },
-    {
-      "title": "Copper at the Centre of the Global Growth Trade as LME Inventories, Supply and Electrification Drive Focus",
-      "link": "https://kalkine.ca/news/general-news/copper-at-the-centre-of-the-global-growth-trade-as-lme-inventories-supply-and-electrification-drive-focus",
-      "source": "kalkine.ca",
-      "published": "2026-12-03T16:33:00.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1FXcHJHZ2RRel9SWm93Wi00ejlXbEczMXFpbnlJNlhzbk1UTnpzNFNpTzhaZTluRURyMXVCODl3SThMSmRpRklDRGZWcGlEbTdvV1JZNU1TWVRINVZFMTZHS2I1Nzg4SXJld3UxN0NKMTliX3B1cmhWRzkyRVZuVUJFcTJpZ2JsMnI4MUlHakYzdVpTbHdtbHAzMFE0MnQxdE9vcnZxWUdRQ2pIS2hxbEZxdXgwc3lJZFlpNlBhckg4RWd3bmpWRmtSd2g3N0NsSkVHUWVQb0ZsZw?oc=5"
-    },
-    {
-      "title": "Copper Supply Crunch: Why Mine Constraints and Electrification Keep the Metal in Focus",
-      "link": "https://kalkine.ca/news/general-news/copper-supply-crunch-why-mine-constraints-and-electrification-keep-the-metal-in-focus",
-      "source": "kalkine.ca",
-      "published": "2026-12-03T16:33:00.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS3JScTU5U1JoQVg1dWZFT2dJRE95RWNpMTNrWDRSc0R1RjdiYndQbkg1aGpmb2wtRTBJOGRub1kzSFJYb1JrY2VPTXB0RXRwb0NVRmN1bC1wMDZvZkJNZlVUa0h0MWhBbGpqVVNjWGtORjl6ajU3Ri0yYTRDYWRudWktR1dLOWRaUmxOY1M4RldqRy14N0xKMEtrT3ZEYmhOTExMektIeTZDWjFBNktSb0VsM28wNk55Xzc4VlNBOA?oc=5"
-    },
-    {
-      "title": "Oroco Copper Drill, Fresnillo Buyback, Luca 3Q26: Week in Mining",
-      "link": "https://mexicobusiness.news/mining/news/oroco-copper-drill-fresnillo-buyback-luca-3q26-week-mining",
-      "source": "Mexico Business News",
-      "published": "2026-12-03T16:03:25.000Z",
-      "summary": "",
-      "image": "https://mexicobusiness.news/sites/default/files/styles/crop_16_9/public/2026-12/MBN-2025-Thumbnails-TheWeekIn-Mining%20%281%29%20%282%29.jpg?h=df3c6bf4&itok=BzE26yd6",
-      "googleLink": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2o2a3NHTXJfS05Ba1VBS21WWXpvdzNNanhsWjhiWXQ0aDFXal9CaFZ1eGFZcEMtZ05oU0VKTU5zM1ZMUmV1VXNBTnZjNkU3bXdkLWlDclBWekdNMHZrMEhWdExrRFdTVk5SaW1sdnlXNU1CcUdIQVhsNVo1dVNTallObF9LY0UwaHljcXNBRlNtcHhWdkZXMWUtbGs2ZXc?oc=5"
-    },
-    {
-      "title": "Freeport-McMoRan (NYSE:FCX) Draws Attention for Its Improving Margins",
-      "link": "https://kalkinemedia.com/us/stocks/metal-and-mining/freeport-mcmoran-nysefcx-draws-attention-for-its-improving-margins",
-      "source": "Kalkine Media",
-      "published": "2026-12-03T15:52:00.000Z",
-      "summary": "",
-      "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2470802589_12_03_2026_15_52_12_680036.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmVWRm1ieWpxSVVORExJRGExX09GdkJYbzFCN3hvcnFZMXZHNUlLMWpBQWhhZWFNUmp3NDZBUGJIRHRxRGQyRGlBS2oycm9MSm5HbC1ZMGx1WXBuZ0VabUJlanRndFhfSkhtOFh6b3ZPaUVwa21yTHEyc0hCcDFkSHBPT1BURzExYXRxYTdqRFFiaDcwaFdyVFNwZEJSTW90b0tfc2ctZjlXWm1WMjQ4Tk9HUmo1WGlXVWc?oc=5"
-    },
-    {
-      "title": "Freeport Approves 4.5 Billion Dollar Expansion Of Bagdad Copper Operation In Arizona",
-      "link": "https://www.thedailyscrumnews.com/freeport-approves-4-5-billion-dollar-expansion-of-bagdad-copper-operation-in-arizona/",
-      "source": "The Daily Scrum News",
-      "published": "2026-12-03T15:37:45.000Z",
-      "summary": "",
-      "image": "https://www.thedailyscrumnews.com/wp-content/uploads/2026/12/western-usa-2.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTklEQmdCQ1FrRUtUN3ctZ0lfQWdYdDdHS3pFWGQ1S0lyeVcyc2I4TmlsOWd1V3VMbHdsWEV5bXhiUHA3WnF0NE1LNWFQVkRacnNhcDZiVllydGY1bFJtSFNnTTBNSkZGd1ZkSGVBNDVQcU14QU5xMjJCakRwXzR0SHFOc3ZsbGJYVjZJbENISjYwWk84c01HVmRzNDdkeC1EWDJRODJ3dWNTNlJVU3d1akN1NnBuTDNGVVhz?oc=5"
-    },
-    {
-      "title": "Is Freeport-McMoRan Stock Outperforming the S&P 500?",
-      "link": "https://www.barchart.com/story/news/9122171/is-freeport-mcmoran-stock-outperforming-the-s-p-500",
-      "source": "Barchart.com",
-      "published": "2026-12-03T15:07:17.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeE9LS0NJRU9GRnZEX2VUUndnRTdTTW1hT05aZk80YTF6eGZrcVI3eFNob2ZXZTVyTG92X1RWXzJyR1FtSVZDU1NFbG1iT19UcEd6NGxtWHZiMWVtem43Rm9BZ2ZidFJGeGlPRWRfSzRIdmpWLXdLZjJpQk4zU3M4cW96MnJxRV9iUnRTNHNwWHQ3MkxEMVJUb016SQ?oc=5"
-    },
-    {
-      "title": "How much will AI drive future copper demand?",
-      "link": "https://www.bnnbloomberg.ca/video/shows/the-street/2026/12/03/how-much-will-ai-drive-future-copper-demand/",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-03T14:36:41.000Z",
-      "summary": "",
-      "image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-03-2026%2Ft_d5cb92d7e7d448458143498d34a437e1_name_image.jpg?smart=true&auth=7e96e3058bf23f959f85dae0e20f065381e4eaf2bb9f9f859aae7a4cb0dd13c5&width=1200&height=630",
-      "googleLink": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUTk2YTBKWm5jdmxRN3BVWVpCaDVBcWhkeTRlejlkYm0wcmtoQlM3cHhQYklIaGxVY3ZRcXVBWElHSXZwb2ZNTENnajEzM1RJMUZMY1NpU1lURi1uRXZtWEcwVkpldUpZdi1PLXc0MmVGM2dTbkZtZGJTUlFQc0dFWTNhWFhVMXVOLWVnVGluNDhUSG90d3hLWUVjaC1VeEI0U1RMZ1pnWmdhQQ?oc=5"
-    },
-    {
-      "title": "The Smartest Copper Stocks to Buy With $2,000 Right Now",
-      "link": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9120874/the-smartest-copper-stocks-to-buy-with-2-000-right-now/",
-      "source": "The Globe and Mail",
-      "published": "2026-12-03T14:18:16.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUldlc0hsSVloUTRVNTMzM3lmQ1YtSkZWZUtaTVNla1dtQnJ1SE9SRWdERHY3Z2VvTWVNeWRmVktVaVBUT25CMUxRU0hWYVhzRk9wTWpZQXU3TEZCaU1pZjBKS3ZxZjJIb3hkekVpdVY4aV9zM1JVSVRoVjBoZHBPR0pxcnJDWHZoMzd3d3VFTGNFVjlVcHpqN3dMS3Utc2liX05rekRwbno0c2JSVUtBVUZKcXdxcjI2ZnU4QkYtaUZJcWRDU3ktX2ZXOFE2eEpMa0Iwb0trWFA?oc=5"
-    },
-    {
-      "title": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
-      "link": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
-      "source": "Mining Technology",
-      "published": "2026-12-03T14:03:49.000Z",
-      "summary": "",
-      "image": "https://www.mining-technology.com/wp-content/uploads/sites/19/2026/12/BHP-Lundin.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGlXclFGMlZUMnh6RFVhcm5idXpDT0lidFhFLWlyT1JMV0ZGOTlUUTVUdE9nTmlLS0dlUGtZaFNGT19lMG5aTi16TmVNb0JNQWExQjNjSjMwVWZjRTMycEstcDVXOTFUNU5qdkI4VHFCY2Q1MjlTVFRlaTFSc2tUWGVDOGZpUQ?oc=5"
-    },
-    {
-      "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
-      "link": "https://coincodex.com/commodity/copper/price-prediction/",
-      "source": "CoinCodex",
-      "published": "2026-12-03T13:49:38.000Z",
-      "summary": "",
-      "image": "https://imagecodex.com/v1/media/417bb76f-e4ee-401d-9344-6da32767d18c.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5"
-    },
-    {
-      "title": "Morocco Strategic Minerals Reports 8.57% Copper over 3.10 Metres at Ijoukak and Advances Preparations for Underground Drilling",
-      "link": "https://investingnews.com/morocco-strategic-minerals-reports-8-57-copper-over-3-10-metres-at-ijoukak-and-advances-preparations-for-underground-drilling/",
-      "source": "Investing News Network",
-      "published": "2026-12-03T13:47:18.000Z",
-      "summary": "NOT FOR DISSEMINATION IN THE UNITED STATES OR FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES Morocco Strategic Minerals Corp. (TSXV: MCC) (\"Morocco Strategic Minerals\" or the \"Company\") is pleased to report results from systematic underground channel sampling in…",
-      "image": "https://investingnews.com/media-library/image.jpg?id=68822984&width=788"
-    },
-    {
-      "title": "BHP and Lundin Approve $8.7 Billion Copper Mine in Argentina",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/bhp-lundin-mining-approve-8-7-billion-copper-mine-in-argentina",
-      "source": "Bloomberg.com",
-      "published": "2026-12-03T13:44:59.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXpZd0hOcDk4Z3JwSHZVTzFsMlQzaEh1WGZHTE4yeEFIYVVxS0hlVmcxVmdiVjRlbkdqQ1RHX2NlZ2t4cDc2Y1ZNbC1ZeS02aXdHdDNpZWVlWmNPal9vZHVZZkUtVUFselJ1ajdrOE9YVFJmUjFtdlR3YWNQUi1VaUQtM2dDVHRFc0hackl5RFhURVVFd1F0TmVfaXQ3OExYSTVfcWZJUXhvNHBMQzJ1b2hjQQ?oc=5"
-    },
-    {
-      "title": "KGHM Secures $1 Billion Financing for Sierra Gorda",
-      "link": "https://wisevoter.com/world/2026/12/03/kghm-secures-1-billion-sierra-gorda-financing",
-      "source": "Wisevoter",
-      "published": "2026-12-03T13:09:53.000Z",
-      "summary": "",
-      "image": "https://images.highwise.com/stories/482264-1796303656137.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2dMcVQtUTZuM1I2WEpaSHphMGtKOHBjaUNOQ2VKamREb1piTmZPOHRJWTQyekNHTzhONURYWEozMERKQXhxVjlxdVlEMnVFeEtnbjE3NGpjVjRKNlFQbk43Vm4xZFJJWGJVZ2RNS2QxeldLUXdDMVN4dzR4RnhDaUNjQWwySEdNYU55ZA?oc=5"
-    },
-    {
-      "title": "Amarc Resources and Freeport-McMoRan Continue to Identify Important Porphyry Copper-Gold Potential Along the AuRORA Trend in the Joy Copper-Gold District",
-      "link": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1746-tsx-venture/ahr/215930-amarc-and-freeport-continue-to-identify-important-porphyry-copper-gold-potential-along-the-aurora-trend-in-the-joy-copper-gold-district.html",
-      "source": "Junior Mining Network",
-      "published": "2026-12-03T12:52:03.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNSDk3LXdIODlSY0NJZFMtM0VFdnFlXzFtaEJMS3lhYWIxOHFDNlZDN1BCcjAtYm1yWHkwSDR3M1FHbXVBdXAwdWxwY2dVSW4wSEUzWjBmVGxEZTRRWDdCZUVWZUFucHYtR3dMNU40SUF2RlIydHVwWExaT0JnQkFoZVY5Q29GUGtIRkZuazFLX1c4dVdNTVVoWkFZRWVDU0kyMi1iUFlvS1pfLXoxMVhDRUdQeDMyOUhqMGF2bllvQ29vcWlrRWxLSGJla0VZenRTX1dId3dLMmFpdEdXY3FsVlBTdnl1VUpIbmtmSkYwTkQxTzBvcTZqNVpQU1dsd1AtWVpPWWR1YnRPenh3SGtEVUNic1hmaE1Vb1JLSFdZS0pkY0NpcUhRM1ptMW1jYU5Demk3OEJqUlBPVlRIV2NwTm1fVE5qMWQza2t6ZF9jMHJJUktqUHZDTQ?oc=5"
     }
   ]
 }
