@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { prerenderIndex, sitemap } from '../scripts/build-site.mjs';
+import { readFileSync } from 'node:fs';
+import { prerenderIndex, sitemap, addVerification } from '../scripts/build-site.mjs';
 
 const { cardHtml } = globalThis.GazetteCard;
 
@@ -51,4 +52,36 @@ test('sitemap lists every page', () => {
   assert.match(xml, /<loc>https:\/\/x.test\/<\/loc>/);
   assert.match(xml, /<loc>https:\/\/x.test\/charts.html<\/loc>/);
   assert.match(xml, /<loc>https:\/\/x.test\/game\/copper-please.html<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/x.test\/ea-nasir.html<\/loc>/);
+});
+
+test('addVerification adds the Search Console tag only when a token is given', () => {
+  const html = '<html><head><title>x</title></head></html>';
+  assert.equal(addVerification(html, ''), html);
+  assert.equal(addVerification(html, undefined), html);
+  const out = addVerification(html, 'abc"123');
+  assert.match(out, /<head>\n  <meta name="google-site-verification" content="abc&quot;123">/);
+});
+
+const page = (p) => readFileSync(new URL(`../site/${p}`, import.meta.url), 'utf8');
+const jsonLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+
+test('the Ea-nasir page targets "Ea-nasir copper" and has valid structured data', () => {
+  const html = page('ea-nasir.html');
+  const title = html.match(/<title>(.*?)<\/title>/)[1];
+  assert.match(title, /Ea-nasir/);
+  assert.match(title, /Copper/);
+  assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, 'exactly one h1');
+  assert.match(html, /<link rel="canonical" href="https:\/\/brobat.github.io\/udrea\/ea-nasir.html">/);
+  assert.match(html, /Ea nasir/, 'unhyphenated spelling appears in the text');
+  const types = jsonLd(html).flatMap((d) => d['@graph'] || [d]).map((d) => d['@type']);
+  assert.deepEqual(types.sort(), ['Article', 'BreadcrumbList', 'FAQPage']);
+});
+
+test('every page links to the Ea-nasir page and has valid JSON-LD', () => {
+  for (const p of ['index.html', 'charts.html', 'game/copper-please.html']) {
+    const html = page(p);
+    assert.match(html, /href="(\.\.\/)?ea-nasir.html"/, `${p} links to ea-nasir.html`);
+    assert.ok(jsonLd(html).length > 0, `${p} has JSON-LD`);
+  }
 });

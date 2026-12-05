@@ -1,7 +1,7 @@
 {
   "name": "Ea-nasir's Copper Gazette",
   "short_name": "Copper Gazette",
-  "description": "Copper news, COMEX copper prices and copper miner charts.",
+  "description": "Ea-nasir's Copper Gazette: copper news, COMEX copper prices, copper miner charts and the story of Ea-nasir's copper.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,6 +1,7 @@
 // Builds the deployable site into dist/: a copy of site/ with the latest headlines prerendered into
 // index.html (so search engines and first paint see real stories, not loading skeletons), an ItemList
 // JSON-LD block for those stories, and a fresh sitemap.xml + robots.txt.
+// GOOGLE_SITE_VERIFICATION, if set, adds the Search Console verification tag to index.html.
 //
 //   SITE_URL=https://example.github.io/udrea/ node scripts/build-site.mjs
 //
@@ -67,12 +68,27 @@ export function prerenderIndex(html, news, siteUrl = SITE_URL) {
   return html;
 }
 
+// Every indexable page: [path relative to the site root, changefreq, priority].
+export const PAGES = [
+  ['', 'hourly', '1.0'],
+  ['ea-nasir.html', 'monthly', '0.9'],
+  ['charts.html', 'daily', '0.8'],
+  ['game/copper-please.html', 'monthly', '0.5'],
+];
+
 export function sitemap(siteUrl, lastmod) {
-  const url = (loc, freq, prio) => `  <url>\n    <loc>${esc(loc)}</loc>\n`
-    + (lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : '')
+  const url = ([loc, freq, prio]) => `  <url>\n    <loc>${esc(siteUrl + loc)}</loc>\n`
+    + (lastmod && freq !== 'monthly' ? `    <lastmod>${lastmod}</lastmod>\n` : '')
     + `    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`;
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + `${url(siteUrl, 'hourly', '1.0')}\n${url(`${siteUrl}charts.html`, 'daily', '0.8')}\n${url(`${siteUrl}game/copper-please.html`, 'monthly', '0.5')}\n</urlset>\n`;
+    + PAGES.map(url).join('\n') + '\n</urlset>\n';
+}
+
+// Google Search Console ownership check: <meta name="google-site-verification">, only when a token is given.
+export function addVerification(html, token) {
+  const t = String(token || '').trim();
+  if (!t) return html;
+  return html.replace(/<head>/i, `<head>\n  <meta name="google-site-verification" content="${esc(t)}">`);
 }
 
 const rewriteOrigin = (html) => (SITE_URL === DEFAULT_URL ? html : html.split(DEFAULT_URL).join(SITE_URL));
@@ -83,10 +99,13 @@ async function main() {
   await cp(SRC, OUT, { recursive: true });
 
   const news = JSON.parse(await readFile(path.join(SRC, 'data/news.json'), 'utf8'));
+  const verify = (html) => addVerification(html, process.env.GOOGLE_SITE_VERIFICATION);
   const index = await readFile(path.join(SRC, 'index.html'), 'utf8');
-  await writeFile(path.join(OUT, 'index.html'), prerenderIndex(rewriteOrigin(index), news));
-  const charts = await readFile(path.join(SRC, 'charts.html'), 'utf8');
-  await writeFile(path.join(OUT, 'charts.html'), rewriteOrigin(charts));
+  await writeFile(path.join(OUT, 'index.html'), prerenderIndex(verify(rewriteOrigin(index)), news));
+  for (const page of PAGES.map(([p]) => p).filter((p) => p.endsWith('.html'))) {
+    const html = await readFile(path.join(SRC, page), 'utf8');
+    await writeFile(path.join(OUT, page), rewriteOrigin(html));
+  }
 
   await writeFile(path.join(OUT, 'sitemap.xml'), sitemap(SITE_URL, news.generatedAt));
   await writeFile(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}sitemap.xml\n`);
