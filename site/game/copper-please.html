@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Copper, Please</title>
+<style>html, body { margin: 0; padding: 0; } img { max-width: 100%; } [hidden] { display: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Cuneiform&family=VT323&display=swap">
+<style>
+/* Layout concept: one lamp-lit market stall at night. A single column walks the player from buyer, to decision, to consequence. Clay tablets are the only warm paper on a lapis ground, so every complaint stands out. */
+:root {
+  --night: #101827;
+  --night-2: #172236;
+  --night-3: #1f2e48;
+  --line: #2e4062;
+  --ink: #f0e6d2;
+  --ink-dim: #aab5c8;
+  --copper: #e08a48;
+  --copper-deep: #9c5224;
+  --verdigris: #5cc0a8;
+  --clay: #cfb58b;
+  --clay-dark: #a98f63;
+  --clay-ink: #2b2113;
+  --alarm: #e5654a;
+  --font-display: "VT323", "Courier New", monospace;
+  --font-body: "VT323", "Courier New", monospace;
+  --font-cune: "Noto Sans Cuneiform", "Segoe UI Historic", serif;
+  --font-pixel: "VT323", "Courier New", monospace;
+  --fs-xs: 16px;
+  --fs-sm: 20px;
+  --fs-md: 24px;
+  --fs-lg: 32px;
+  --fs-xl: 44px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--night);
+  background-image: radial-gradient(60rem 28rem at 50% -8rem, #1d2c4a 0%, rgba(16, 24, 39, 0) 70%);
+  background-repeat: no-repeat;
+  color: var(--ink);
+  font: 400 var(--fs-md)/1.2 var(--font-body);
+  font-synthesis: none;
+}
+.wrap {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding-block: 1.25rem 3rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+button { font: inherit; color: inherit; }
+button:focus-visible { outline: 3px solid var(--verdigris); outline-offset: 2px; }
+
+/* top bar */
+.top { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-items: flex-end; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: .9rem; }
+.brand { font: 400 var(--fs-xl)/1 var(--font-pixel); letter-spacing: .02em; }
+.brand small { display: block; font: 400 var(--fs-xs) var(--font-body); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-dim); margin-top: .4rem; }
+.stats { display: grid; grid-template-columns: repeat(4, auto); gap: .25rem 1.5rem; margin: 0; }
+.stat { min-width: 0; }
+.stat dt { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-dim); }
+.stat dd { margin: 0; font-weight: 700; font-size: var(--fs-md); font-variant-numeric: tabular-nums; }
+.pips { display: inline-flex; gap: 5px; align-items: center; height: 1.5rem; }
+.pip { width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--line); }
+.pip.on { background: var(--alarm); border-color: var(--alarm); }
+.stat.warn dd { color: var(--alarm); }
+
+/* stage */
+.stage { margin-top: 1.4rem; display: grid; gap: 1rem; }
+.panel { background: var(--night-2); border: 1px solid var(--line); border-radius: 6px; padding: 1.1rem 1.2rem; min-width: 0; }
+.panel h2 { font-size: var(--fs-lg); }
+.lede { color: var(--ink-dim); margin-top: .35rem; }
+.rules { margin: 1rem 0 1.2rem; padding-left: 1.2rem; display: grid; gap: .5rem; }
+.rules li::marker { color: var(--copper); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .55rem 1.3rem; border-radius: 4px; border: 1px solid var(--copper); background: var(--copper); color: #231306; font-weight: 700; cursor: pointer; letter-spacing: .02em; }
+.btn:hover { background: #eb9a5b; }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--copper); }
+
+.rumor { font-size: var(--fs-sm); color: var(--ink-dim); border-left: 3px solid var(--verdigris); padding: .15rem 0 .15rem .8rem; }
+.rumor b { color: var(--verdigris); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; display: block; font-weight: 700; }
+
+.buyer-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; flex-wrap: wrap; }
+.count { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-dim); }
+.dots { display: flex; gap: 6px; margin-top: .6rem; }
+.dots i { width: 22px; height: 4px; border-radius: 2px; background: var(--line); }
+.dots i.done { background: var(--copper); }
+.dots i.now { background: var(--ink); }
+.clues { display: grid; grid-template-columns: minmax(4.8rem, 7rem) 1fr; gap: .55rem 1rem; margin: 1.1rem 0 1rem; }
+.clues dt { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-dim); padding-top: .25rem; }
+.clues dd { margin: 0; min-width: 0; }
+.order { border-top: 1px dashed var(--line); padding-top: .8rem; color: var(--ink-dim); }
+.order b { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+.choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.choice { display: grid; grid-template-columns: auto 1fr; column-gap: .8rem; row-gap: .1rem; align-items: center; text-align: left; background: var(--night-3); border: 1px solid var(--line); border-radius: 6px; padding: .8rem .9rem; cursor: pointer; min-height: 5rem; transition: transform .12s ease, border-color .12s ease; }
+.choice:hover { border-color: var(--copper); transform: translateY(-1px); }
+.choice svg { grid-row: span 3; width: 3.3rem; height: 2.1rem; }
+.choice strong { font: 400 var(--fs-md) var(--font-display); }
+.choice .sub { font-size: var(--fs-sm); color: var(--ink-dim); font-variant-numeric: tabular-nums; }
+.choice .gain { font-weight: 700; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.choice.good .gain { color: var(--copper); }
+.choice.mix .gain { color: var(--clay); }
+.choice.bad .gain { color: var(--verdigris); }
+kbd { font: 400 var(--fs-xs) var(--font-body); border: 1px solid var(--line); border-radius: 3px; padding: 0 .3rem; margin-left: .35rem; color: var(--ink-dim); vertical-align: middle; }
+@media (hover: none) { kbd { display: none; } }
+@media (max-width: 620px) { .choices { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; } }
+
+.ingot { fill: #e8914d; stroke: #5a2d10; stroke-width: 1.5; stroke-linejoin: round; }
+.ingot .shine { stroke: rgba(255, 255, 255, .38); stroke-width: 2; fill: none; stroke-linecap: round; }
+.ingot.mix { fill: #b8774a; stroke: #3f6f61; }
+.ingot.bad { fill: #5aa896; stroke: #1f4a3f; }
+
+/* result + ledger */
+.verdict { display: flex; gap: 1rem; align-items: flex-start; }
+.verdict svg { flex: none; width: 4rem; height: 2.5rem; margin-top: .2rem; }
+.verdict .lines { display: grid; gap: .55rem; min-width: 0; }
+.tell { color: var(--alarm); }
+.who { color: var(--ink-dim); }
+.who b { color: var(--ink); font-weight: 500; }
+.ledger { width: 100%; border-collapse: collapse; margin: 1rem 0 1.2rem; font-variant-numeric: tabular-nums; }
+.ledger td { padding: .4rem 0; border-bottom: 1px solid var(--line); }
+.ledger td:last-child { text-align: right; }
+.ledger tr.total td { font-weight: 700; border-bottom: 0; padding-top: .8rem; }
+.neg { color: var(--alarm); }
+.pos { color: var(--verdigris); }
+
+/* clay tablets */
+.tablet { position: relative; color: var(--clay-ink); padding: 1.3rem 1.4rem 1.2rem; border-radius: 16px 11px 18px 9px / 11px 18px 9px 15px; background: repeating-linear-gradient(180deg, rgba(60, 40, 10, .0) 0 27px, rgba(60, 40, 10, .1) 27px 28px), linear-gradient(145deg, #d8c096, #bfa479); box-shadow: inset 0 0 0 2px rgba(60, 40, 10, .22), inset 0 -14px 24px rgba(80, 55, 20, .25), 0 14px 30px rgba(0, 0, 0, .5); }
+.tablet .from { display: flex; justify-content: space-between; gap: .6rem; align-items: baseline; font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+.tablet .cune { font-family: var(--font-cune); letter-spacing: .2em; font-size: 1rem; opacity: .65; }
+.tablet blockquote { margin: .8rem 0 1rem; font-size: var(--fs-md); line-height: 1.5; }
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chip { font-size: var(--fs-sm); font-weight: 700; padding: .15rem .6rem; border-radius: 999px; background: rgba(43, 33, 19, .13); border: 1px solid rgba(43, 33, 19, .3); }
+.chip.hot { color: #7a1f0e; border-color: #7a1f0e; }
+.tablet-wrap { display: grid; gap: .9rem; }
+.mail-note { color: var(--ink-dim); }
+
+/* wall */
+.wall { margin-top: 1.8rem; border-top: 1px dashed var(--line); padding-top: .9rem; }
+.wall-label { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-dim); margin-bottom: .6rem; }
+.wall-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.mini { width: 20px; height: 28px; background: var(--clay); border-radius: 3px 6px 4px 7px; border-top: 4px solid var(--clay-dark); }
+.mini.t3 { border-top-color: var(--copper-deep); }
+.mini.t4 { border-top-color: var(--alarm); }
+
+/* ending */
+.ending h2 { font-size: var(--fs-xl); }
+.ending .sum { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .8rem; margin: 1.1rem 0 1.3rem; }
+.ending .sum div { border: 1px solid var(--line); border-radius: 6px; padding: .6rem .8rem; }
+.ending .sum span { display: block; font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-dim); }
+.ending .sum b { font-size: var(--fs-lg); font-variant-numeric: tabular-nums; }
+.kicker { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--copper); font-weight: 700; margin-bottom: .4rem; }
+
+/* pixel scene */
+.bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; object-fit: cover; image-rendering: pixelated; filter: brightness(.5) saturate(.9); background: var(--night); }
+.scene { position: relative; margin-bottom: 1rem; }
+.scene canvas { display: block; width: 100%; aspect-ratio: 3 / 1; image-rendering: pixelated; border: 1px solid var(--line); border-radius: 6px; background: var(--night-2); }
+.tag { position: absolute; display: flex; align-items: baseline; gap: .5rem; max-width: 48%; overflow: hidden; background: rgba(16, 24, 39, .78); padding: .25rem .6rem; border-radius: 4px; font: 400 var(--fs-xs) var(--font-pixel); color: var(--ink-dim); }
+.tag .cune { font-family: var(--font-cune); font-size: 1.15rem; color: var(--ink); letter-spacing: .12em; }
+.tag.left { left: .6rem; bottom: .6rem; }
+.tag.right { right: .6rem; bottom: .6rem; }
+@media (max-width: 460px) { .tag { padding: .2rem .45rem; } .tag .cune { font-size: .95rem; } }
+
+/* pixel type and hard-edged controls */
+button, h1, h2, h3, .choice strong, .stat dt, .stat dd, .count, .clues dt, kbd, .chip, .kicker, .wall-label, .tablet .from, .rumor b, .ledger td { font-family: var(--font-pixel); }
+h1, h2, h3, .choice strong { font-weight: 500; }
+.panel, .choice, .btn, .tag, .scene canvas { border-radius: 0; }
+.panel { border-width: 2px; }
+.btn, .choice { border-width: 2px; box-shadow: 0 4px 0 rgba(0, 0, 0, .55); }
+.btn { font-weight: 700; letter-spacing: .04em; }
+.choice:hover { transform: translateY(-1px); box-shadow: 0 5px 0 rgba(0, 0, 0, .55); }
+.btn:active, .choice:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0, 0, 0, .55); }
+
+/* clay menus: panels, choices, the stats bar, tags and rumors are fired clay with incised edges; text turns to dark brown ink */
+:root { --clay-1: #d6bf94; --clay-2: #c7aa7a; --clay-edge: #7a5a34; }
+.panel, .choice, .top, .tag, .rumor, .mail-note {
+  --ink: #2b2113; --ink-dim: #5e4a2e; --line: rgba(74, 52, 24, .38);
+  --alarm: #8c2410; --verdigris: #165242; --copper: #7a3608; --clay: #5e4a2e;
+  color: var(--ink);
+  border: 2px solid transparent;
+  background-color: var(--clay-1);
+  background-image: var(--crack), radial-gradient(rgba(74, 52, 24, .22) 1px, transparent 1.6px), radial-gradient(rgba(255, 240, 205, .28) 1px, transparent 1.6px), linear-gradient(160deg, rgba(255, 240, 205, .18), rgba(74, 52, 24, .14));
+  background-size: 72px 48px, 7px 7px, 11px 11px, 100% 100%;
+  background-position: var(--crack-pos), 0 0, 3px 5px, 0 0;
+  background-repeat: no-repeat, repeat, repeat, no-repeat;
+  box-shadow: inset 2px 2px 0 rgba(255, 238, 200, .4), inset -2px -2px 0 rgba(74, 52, 24, .35);
+}
+.top { padding: .85rem 1rem; }
+.rumor { padding: .6rem .8rem; border-left: 6px solid var(--verdigris); }
+.choice { background-color: var(--clay-2); }
+.choice:hover { background-color: #d0b283; }
+.choice:active { box-shadow: inset 2px 2px 0 rgba(74, 52, 24, .35); }
+.btn { background: #9a4f26; border: 2px solid transparent; color: #f8ecd2; box-shadow: inset 2px 2px 0 rgba(255, 220, 170, .28), inset -2px -2px 0 rgba(0, 0, 0, .28); }
+.btn:active { box-shadow: inset 2px 2px 0 rgba(0, 0, 0, .28); }
+.btn:hover { background: #b0602f; }
+/* the complaint tablets are redder, fired clay so they stand apart from the menus */
+.tablet { background: repeating-linear-gradient(180deg, rgba(60, 40, 10, 0) 0 27px, rgba(60, 40, 10, .12) 27px 28px), linear-gradient(145deg, #d99e72, #b87a50); }
+
+/* uneven clay: stepped chips along the edges and hairline cracks. The wrapper outlines and drops every shape in one pass. */
+:root {
+  --chip-a: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, 58% 0, 58% 3px, 61% 3px, 61% 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% calc(100% - 12px), calc(100% - 4px) calc(100% - 12px), calc(100% - 4px) calc(100% - 8px), calc(100% - 8px) calc(100% - 8px), calc(100% - 8px) calc(100% - 4px), calc(100% - 12px) calc(100% - 4px), calc(100% - 12px) 100%, 4px 100%, 4px calc(100% - 4px), 0 calc(100% - 4px));
+  --chip-b: polygon(0 4px, 4px 4px, 4px 0, calc(100% - 12px) 0, calc(100% - 12px) 4px, calc(100% - 8px) 4px, calc(100% - 8px) 8px, calc(100% - 4px) 8px, calc(100% - 4px) 12px, 100% 12px, 100% calc(100% - 4px), calc(100% - 4px) calc(100% - 4px), calc(100% - 4px) 100%, 34% 100%, 34% calc(100% - 3px), 30% calc(100% - 3px), 30% 100%, 8px 100%, 8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px));
+  --chip-c: polygon(0 4px, 4px 4px, 4px 0, 40% 0, 40% 3px, 44% 3px, 44% 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px, 100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px), calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%, 6px 100%, 6px calc(100% - 3px), 0 calc(100% - 3px));
+  --chip-d: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) calc(100% - 4px), calc(100% - 4px) 100%, 70% 100%, 70% calc(100% - 4px), 66% calc(100% - 4px), 66% 100%, 4px 100%, 4px calc(100% - 4px), 0 calc(100% - 4px));
+  --crack: none; --crack-pos: 0 0;
+  --crack-a: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16' shape-rendering='crispEdges'%3E%3Cg fill='%23fff0cd' fill-opacity='.4'%3E%3Crect x='24' y='9' width='1' height='1'/%3E%3Crect x='23' y='9' width='1' height='1'/%3E%3Crect x='23' y='8' width='1' height='1'/%3E%3Crect x='22' y='9' width='1' height='1'/%3E%3Crect x='21' y='8' width='1' height='1'/%3E%3Crect x='20' y='8' width='1' height='1'/%3E%3Crect x='19' y='8' width='1' height='1'/%3E%3Crect x='18' y='8' width='1' height='1'/%3E%3Crect x='17' y='8' width='1' height='1'/%3E%3Crect x='16' y='7' width='1' height='1'/%3E%3Crect x='16' y='6' width='1' height='1'/%3E%3Crect x='15' y='6' width='1' height='1'/%3E%3Crect x='15' y='5' width='1' height='1'/%3E%3Crect x='14' y='5' width='1' height='1'/%3E%3Crect x='13' y='5' width='1' height='1'/%3E%3Crect x='12' y='4' width='1' height='1'/%3E%3Crect x='11' y='3' width='1' height='1'/%3E%3Crect x='10' y='2' width='1' height='1'/%3E%3Crect x='9' y='1' width='1' height='1'/%3E%3Crect x='16' y='7' width='1' height='1'/%3E%3Crect x='15' y='8' width='1' height='1'/%3E%3Crect x='14' y='8' width='1' height='1'/%3E%3Crect x='13' y='8' width='1' height='1'/%3E%3Crect x='12' y='8' width='1' height='1'/%3E%3C/g%3E%3Cg fill='%234a3418' fill-opacity='.55'%3E%3Crect x='23' y='9' width='1' height='1'/%3E%3Crect x='22' y='9' width='1' height='1'/%3E%3Crect x='22' y='8' width='1' height='1'/%3E%3Crect x='21' y='9' width='1' height='1'/%3E%3Crect x='20' y='8' width='1' height='1'/%3E%3Crect x='19' y='8' width='1' height='1'/%3E%3Crect x='18' y='8' width='1' height='1'/%3E%3Crect x='17' y='8' width='1' height='1'/%3E%3Crect x='16' y='8' width='1' height='1'/%3E%3Crect x='15' y='7' width='1' height='1'/%3E%3Crect x='15' y='6' width='1' height='1'/%3E%3Crect x='14' y='6' width='1' height='1'/%3E%3Crect x='14' y='5' width='1' height='1'/%3E%3Crect x='13' y='5' width='1' height='1'/%3E%3Crect x='12' y='5' width='1' height='1'/%3E%3Crect x='11' y='4' width='1' height='1'/%3E%3Crect x='10' y='3' width='1' height='1'/%3E%3Crect x='9' y='2' width='1' height='1'/%3E%3Crect x='8' y='1' width='1' height='1'/%3E%3Crect x='15' y='7' width='1' height='1'/%3E%3Crect x='14' y='8' width='1' height='1'/%3E%3Crect x='13' y='8' width='1' height='1'/%3E%3Crect x='12' y='8' width='1' height='1'/%3E%3Crect x='11' y='8' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  --crack-b: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16' shape-rendering='crispEdges'%3E%3Cg fill='%23fff0cd' fill-opacity='.4'%3E%3Crect x='1' y='4' width='1' height='1'/%3E%3Crect x='2' y='5' width='1' height='1'/%3E%3Crect x='3' y='5' width='1' height='1'/%3E%3Crect x='4' y='5' width='1' height='1'/%3E%3Crect x='5' y='5' width='1' height='1'/%3E%3Crect x='6' y='5' width='1' height='1'/%3E%3Crect x='7' y='5' width='1' height='1'/%3E%3Crect x='8' y='6' width='1' height='1'/%3E%3Crect x='8' y='7' width='1' height='1'/%3E%3Crect x='9' y='7' width='1' height='1'/%3E%3Crect x='9' y='8' width='1' height='1'/%3E%3Crect x='10' y='8' width='1' height='1'/%3E%3Crect x='11' y='8' width='1' height='1'/%3E%3Crect x='11' y='9' width='1' height='1'/%3E%3Crect x='12' y='9' width='1' height='1'/%3E%3Crect x='13' y='9' width='1' height='1'/%3E%3Crect x='14' y='8' width='1' height='1'/%3E%3Crect x='15' y='8' width='1' height='1'/%3E%3Crect x='16' y='8' width='1' height='1'/%3E%3Crect x='9' y='7' width='1' height='1'/%3E%3Crect x='10' y='6' width='1' height='1'/%3E%3Crect x='11' y='5' width='1' height='1'/%3E%3Crect x='12' y='4' width='1' height='1'/%3E%3Crect x='13' y='3' width='1' height='1'/%3E%3Crect x='14' y='3' width='1' height='1'/%3E%3C/g%3E%3Cg fill='%234a3418' fill-opacity='.55'%3E%3Crect x='0' y='4' width='1' height='1'/%3E%3Crect x='1' y='5' width='1' height='1'/%3E%3Crect x='2' y='5' width='1' height='1'/%3E%3Crect x='3' y='5' width='1' height='1'/%3E%3Crect x='4' y='5' width='1' height='1'/%3E%3Crect x='5' y='5' width='1' height='1'/%3E%3Crect x='6' y='5' width='1' height='1'/%3E%3Crect x='7' y='6' width='1' height='1'/%3E%3Crect x='7' y='7' width='1' height='1'/%3E%3Crect x='8' y='7' width='1' height='1'/%3E%3Crect x='8' y='8' width='1' height='1'/%3E%3Crect x='9' y='8' width='1' height='1'/%3E%3Crect x='10' y='8' width='1' height='1'/%3E%3Crect x='10' y='9' width='1' height='1'/%3E%3Crect x='11' y='9' width='1' height='1'/%3E%3Crect x='12' y='9' width='1' height='1'/%3E%3Crect x='13' y='8' width='1' height='1'/%3E%3Crect x='14' y='8' width='1' height='1'/%3E%3Crect x='15' y='8' width='1' height='1'/%3E%3Crect x='8' y='7' width='1' height='1'/%3E%3Crect x='9' y='6' width='1' height='1'/%3E%3Crect x='10' y='5' width='1' height='1'/%3E%3Crect x='11' y='4' width='1' height='1'/%3E%3Crect x='12' y='3' width='1' height='1'/%3E%3Crect x='13' y='3' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  --crack-c: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16' shape-rendering='crispEdges'%3E%3Cg fill='%23fff0cd' fill-opacity='.4'%3E%3Crect x='24' y='3' width='1' height='1'/%3E%3Crect x='24' y='4' width='1' height='1'/%3E%3Crect x='23' y='5' width='1' height='1'/%3E%3Crect x='22' y='5' width='1' height='1'/%3E%3Crect x='21' y='5' width='1' height='1'/%3E%3Crect x='21' y='6' width='1' height='1'/%3E%3Crect x='20' y='6' width='1' height='1'/%3E%3Crect x='19' y='6' width='1' height='1'/%3E%3Crect x='19' y='6' width='1' height='1'/%3E%3Crect x='18' y='6' width='1' height='1'/%3E%3Crect x='17' y='7' width='1' height='1'/%3E%3Crect x='16' y='7' width='1' height='1'/%3E%3Crect x='15' y='7' width='1' height='1'/%3E%3Crect x='14' y='6' width='1' height='1'/%3E%3Crect x='13' y='7' width='1' height='1'/%3E%3Crect x='12' y='7' width='1' height='1'/%3E%3Crect x='11' y='8' width='1' height='1'/%3E%3Crect x='19' y='6' width='1' height='1'/%3E%3Crect x='18' y='5' width='1' height='1'/%3E%3Crect x='17' y='5' width='1' height='1'/%3E%3Crect x='16' y='4' width='1' height='1'/%3E%3Crect x='15' y='4' width='1' height='1'/%3E%3C/g%3E%3Cg fill='%234a3418' fill-opacity='.55'%3E%3Crect x='23' y='3' width='1' height='1'/%3E%3Crect x='23' y='4' width='1' height='1'/%3E%3Crect x='22' y='5' width='1' height='1'/%3E%3Crect x='21' y='5' width='1' height='1'/%3E%3Crect x='20' y='5' width='1' height='1'/%3E%3Crect x='20' y='6' width='1' height='1'/%3E%3Crect x='19' y='6' width='1' height='1'/%3E%3Crect x='18' y='6' width='1' height='1'/%3E%3Crect x='18' y='6' width='1' height='1'/%3E%3Crect x='17' y='6' width='1' height='1'/%3E%3Crect x='16' y='7' width='1' height='1'/%3E%3Crect x='15' y='7' width='1' height='1'/%3E%3Crect x='14' y='7' width='1' height='1'/%3E%3Crect x='13' y='6' width='1' height='1'/%3E%3Crect x='12' y='7' width='1' height='1'/%3E%3Crect x='11' y='7' width='1' height='1'/%3E%3Crect x='10' y='8' width='1' height='1'/%3E%3Crect x='18' y='6' width='1' height='1'/%3E%3Crect x='17' y='5' width='1' height='1'/%3E%3Crect x='16' y='5' width='1' height='1'/%3E%3Crect x='15' y='4' width='1' height='1'/%3E%3Crect x='14' y='4' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  --crack-d: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16' shape-rendering='crispEdges'%3E%3Cg fill='%23fff0cd' fill-opacity='.4'%3E%3Crect x='1' y='9' width='1' height='1'/%3E%3Crect x='2' y='9' width='1' height='1'/%3E%3Crect x='2' y='9' width='1' height='1'/%3E%3Crect x='3' y='9' width='1' height='1'/%3E%3Crect x='4' y='9' width='1' height='1'/%3E%3Crect x='5' y='9' width='1' height='1'/%3E%3Crect x='6' y='9' width='1' height='1'/%3E%3Crect x='7' y='9' width='1' height='1'/%3E%3Crect x='8' y='10' width='1' height='1'/%3E%3Crect x='9' y='10' width='1' height='1'/%3E%3Crect x='10' y='9' width='1' height='1'/%3E%3Crect x='11' y='9' width='1' height='1'/%3E%3Crect x='12' y='9' width='1' height='1'/%3E%3Crect x='12' y='8' width='1' height='1'/%3E%3Crect x='12' y='7' width='1' height='1'/%3E%3Crect x='12' y='6' width='1' height='1'/%3E%3Crect x='12' y='5' width='1' height='1'/%3E%3Crect x='8' y='10' width='1' height='1'/%3E%3Crect x='9' y='11' width='1' height='1'/%3E%3Crect x='10' y='12' width='1' height='1'/%3E%3Crect x='11' y='12' width='1' height='1'/%3E%3C/g%3E%3Cg fill='%234a3418' fill-opacity='.55'%3E%3Crect x='0' y='9' width='1' height='1'/%3E%3Crect x='1' y='9' width='1' height='1'/%3E%3Crect x='1' y='9' width='1' height='1'/%3E%3Crect x='2' y='9' width='1' height='1'/%3E%3Crect x='3' y='9' width='1' height='1'/%3E%3Crect x='4' y='9' width='1' height='1'/%3E%3Crect x='5' y='9' width='1' height='1'/%3E%3Crect x='6' y='9' width='1' height='1'/%3E%3Crect x='7' y='10' width='1' height='1'/%3E%3Crect x='8' y='10' width='1' height='1'/%3E%3Crect x='9' y='9' width='1' height='1'/%3E%3Crect x='10' y='9' width='1' height='1'/%3E%3Crect x='11' y='9' width='1' height='1'/%3E%3Crect x='11' y='8' width='1' height='1'/%3E%3Crect x='11' y='7' width='1' height='1'/%3E%3Crect x='11' y='6' width='1' height='1'/%3E%3Crect x='11' y='5' width='1' height='1'/%3E%3Crect x='7' y='10' width='1' height='1'/%3E%3Crect x='8' y='11' width='1' height='1'/%3E%3Crect x='9' y='12' width='1' height='1'/%3E%3Crect x='10' y='12' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+}
+.lit, .scene { filter: drop-shadow(2px 0 0 #4a3418) drop-shadow(-2px 0 0 #4a3418) drop-shadow(0 2px 0 #4a3418) drop-shadow(0 -2px 0 #4a3418) drop-shadow(0 4px 0 rgba(0, 0, 0, .5)); }
+.scene canvas { border: 0; }
+.panel { clip-path: var(--chip-a); --crack: var(--crack-a); --crack-pos: right -6px bottom -6px; }
+.panel:nth-child(even) { clip-path: var(--chip-b); --crack: var(--crack-b); --crack-pos: left -6px top -6px; }
+.top { clip-path: var(--chip-d); }
+.rumor, .mail-note, .btn, .tag.left { clip-path: var(--chip-c); }
+.tag.right { clip-path: var(--chip-d); }
+.choice:nth-child(1) { clip-path: var(--chip-c); --crack: var(--crack-c); --crack-pos: right -6px top -6px; }
+.choice:nth-child(2) { clip-path: var(--chip-d); --crack: var(--crack-d); --crack-pos: left -6px bottom -6px; }
+.choice:nth-child(3) { clip-path: var(--chip-b); --crack: var(--crack-a); --crack-pos: right -6px bottom -6px; }
+.mail-note { padding: .5rem .8rem; }
+.choice:focus-visible, .btn:focus-visible { outline-offset: -6px; }
+.tablet { box-shadow: inset 0 0 0 2px rgba(60, 40, 10, .22), inset 0 -14px 24px rgba(80, 55, 20, .25); }
+
+@media (prefers-reduced-motion: reduce) { .choice { transition: none; } .choice:hover { transform: none; } }
+
+/* ---------- Phones: one-thumb layout ----------
+   Shorter screens so the three choices sit close to the clues, full-width buttons, and labels moved off the small banner. */
+.choice .gain .short { display: none; }
+@media (max-width: 560px) { .choice .gain .short { display: inline; } }
+button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+@media (hover: none) { .choice:hover, .choice:active { transform: none; } }
+@media (max-width: 560px) {
+  :root { --fs-xs: 15px; --fs-sm: 18px; --fs-md: 21px; --fs-lg: 28px; --fs-xl: 34px; }
+  .wrap { padding-block: .6rem 1.5rem; padding-left: max(10px, env(safe-area-inset-left, 0px)); padding-right: max(10px, env(safe-area-inset-right, 0px)); }
+
+  /* banner: a strip of sky, with its two labels underneath instead of on top */
+  .scene { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px; margin-bottom: .6rem; }
+  .scene canvas { grid-column: 1 / -1; aspect-ratio: 4 / 1; object-fit: cover; }
+  .tag { position: static; max-width: none; padding: .2rem .5rem; white-space: nowrap; text-overflow: ellipsis; }
+  .tag .cune { font-size: .9rem; }
+  .tag.right { justify-content: flex-end; }
+
+  /* status bar: title on one line, then Day / Shekels / Seals, then your name */
+  .top { padding: .6rem .75rem; gap: .4rem; }
+  .brand small { display: inline; margin: 0 0 0 .5rem; }
+  .stats { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .1rem .8rem; }
+  .stats .stat:nth-child(3) { order: 4; grid-column: 1 / -1; display: flex; gap: .6rem; align-items: baseline; }
+  .stats .stat:nth-child(4) { order: 3; }
+  .pips { height: 1.3rem; }
+
+  .stage { margin-top: .8rem; gap: .7rem; }
+  .panel { padding: .85rem .9rem; }
+  .rumor { padding: .45rem .7rem; font-size: var(--fs-sm); }
+
+  /* clues: label above value, so values get the full width */
+  .clues { grid-template-columns: 1fr; gap: 0; margin: .7rem 0 .6rem; }
+  .clues dt { padding-top: .45rem; font-size: 14px; }
+  .clues dd { line-height: 1.1; }
+  .order { padding-top: .55rem; }
+
+  /* choices: slim full-width bars, gain on the right */
+  .choices { gap: .5rem; }
+  .choice kbd { display: none; }
+  .choice:nth-child(n) { --crack: none; }
+  .choice { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: .7rem; row-gap: 0; min-height: 0; padding: .55rem .8rem; }
+  .choice svg { grid-row: span 2; width: 2.6rem; height: 1.7rem; }
+  .choice strong { grid-column: 2; }
+  .choice .sub { grid-column: 2; font-size: 16px; }
+  .choice .gain .long { display: none; }
+  .choice .gain { grid-column: 3; grid-row: 1 / span 2; text-align: right; font-size: var(--fs-md); line-height: 1; }
+
+  .verdict { gap: .7rem; }
+  .verdict svg { width: 2.8rem; height: 1.8rem; }
+  .btn { width: 100%; min-height: 52px; }
+  .tablet { padding: 1rem 1rem .9rem; }
+  .tablet blockquote { line-height: 1.35; margin: .6rem 0 .8rem; }
+  .ledger { margin: .6rem 0 .9rem; }
+  .ending .sum { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wall { margin-top: 1.1rem; }
+}
+</style>
+
+</head>
+<body>
+<canvas class="bg" id="bg" width="256" height="144" aria-hidden="true"></canvas>
+<div class="wrap">
+  <div class="scene">
+    <canvas id="banner" width="192" height="64" role="img" aria-label="Pixel art of the ziggurat of Ur at dusk, with a crescent moon over the river"></canvas>
+    <div class="tag left"><span class="cune" aria-hidden="true">&#x122C0;&#x12015;&#x121A0;</span><span>Urim, Ur</span></div>
+    <div class="tag right" id="word"></div>
+  </div>
+  <div id="app"></div>
+</div>
+
+<script>
+/*LOGIC*/
+let rng = Math.random;
+const TOTAL_DAYS = 14;
+const PRICE = 10;
+const COST = { good: 7, mix: 4, bad: 2 };
+const RICH = 150;
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const pick = (arr) => arr[Math.floor(rng() * arr.length)];
+function wpick(items) {
+  let r = rng() * items.reduce((s, i) => s + i.w, 0);
+  for (const i of items) { r -= i.w; if (r < 0) return i; }
+  return items[items.length - 1];
+}
+const dayCost = (day) => 28 + 3 * (day - 1);
+
+const NAMES = ['Nanni', 'Sin-iddinam', 'Ishtar-ummi', 'Shamash-rabi', 'Abum-waqar', 'Beltani', 'Gimil-Marduk', 'Warad-Sin', 'Kuri', 'Ilushu-bani', 'Ahati', 'Lipit-Enlil', 'Arwia', 'Imgur-Sin', 'Zimri', 'Enlil-nadin', 'Taribatum', 'Ku-Aya', 'Iddin-Dagan', 'Nabi-ilishu', 'Ribatum', 'Sumu-abum'];
+
+const ARCH = [
+  { id: 'farmer', tier: 1, e: .15, w: 18, title: 'a barley farmer', hands: ['Cracked, sun-dark hands', 'Dirt under every nail'] },
+  { id: 'shepherd', tier: 1, e: .15, w: 14, title: 'a shepherd', hands: ['Rope-burned palms', 'Wool grease on both hands'] },
+  { id: 'laborer', tier: 1, e: .2, w: 13, title: 'a canal laborer', hands: ['Mud to the elbows', 'Blistered knuckles'] },
+  { id: 'smith', tier: 2, e: .9, w: 12, title: 'a coppersmith', hands: ['Soot-black fingers, small burn scars', 'Fingertips scarred and shiny from the forge'] },
+  { id: 'potter', tier: 2, e: .3, w: 9, title: 'a potter', hands: ['Clay-grey fingers', 'Grey slip dried in the creases'] },
+  { id: 'boatman', tier: 2, e: .25, w: 9, title: 'a river boatman', hands: ['Tar-black palms', 'Rope scars and tar stains'] },
+  { id: 'scribe', tier: 3, e: .4, w: 7, title: 'a temple scribe', hands: ['Ink-stained fingers', 'A reed stylus tucked behind one ear'] },
+  { id: 'overseer', tier: 3, e: .35, w: 5, title: 'a canal overseer', hands: ['Clean hands, a counting cord', 'Hands folded over a belt of tally knots'] },
+  { id: 'assayer', tier: 3, e: .85, w: 5, title: 'a temple assayer', hands: ['A touchstone hangs from a cord at the belt', 'Rubs a thumb along a streaked black stone'] },
+  { id: 'noble', tier: 4, e: .3, w: 3, title: 'a nobleman', hands: ['Soft hands, a ring on every finger', 'Perfumed hands that have never lifted anything'] },
+  { id: 'envoy', tier: 4, e: .4, w: 3, title: 'a palace envoy', hands: ['Soft hands, a wax seal ring', 'Clean nails, a sealing cylinder on a cord'] },
+  { id: 'steward', tier: 4, e: .5, w: 2, title: "the king's steward", hands: ['Hands folded, nails spotless', 'Holds a staff of office, does not touch anything'] }
+];
+
+const CLOAK = {
+  1: ['Patched wool, bare feet', 'Undyed linen kilt, thick with dust', 'Reed sandals and a sun-faded tunic'],
+  2: ['Clean wool and a bronze pin', 'Leather apron over a fresh tunic', 'Dyed hem, sturdy sandals'],
+  3: ['Fringed robe, a silver ring', 'Fine linen and carnelian beads', 'Embroidered shawl, a cylinder seal at the neck'],
+  4: ['Purple wool, gold bracelets', 'Lapis collar, gold-threaded fringe', 'A robe stitched with gold, a lion-head ring']
+};
+const COMPANY = {
+  1: ['Alone, leading a donkey', 'A child carries the basket', 'Alone, counting coins twice'],
+  2: ['One apprentice trailing behind', 'A hired porter', 'Two workmen with a cart'],
+  3: ['Two attendants and a scribe', 'A porter, and a scribe with fresh tablets', 'A servant holding a palm fan'],
+  4: ['Armed guards at his back', 'Six attendants and a standard bearer', 'A chariot waits at the end of the lane']
+};
+const SPEECH = {
+  1: ['Mumbles and haggles over every grain', 'Speaks plainly, counts on his fingers', 'Shy, asks the price three times'],
+  2: ['Brisk, knows the market price', 'Practical, asks about the weight first', "Talks about 'the next batch'"],
+  3: ['Measured, mentions the temple twice', 'Polite, but expects fair weight', 'Quotes tablet law without effort'],
+  4: ["Does not bother to haggle", 'Speaks like a man who is never refused', "Mentions the king's overseer in passing"]
+};
+
+function signal(tier) {
+  const r = rng();
+  let t = tier;
+  if (r < .12) t -= 2; else if (r < .30) t -= 1; else if (r < .40) t += 1;
+  return clamp(t, 1, 4);
+}
+function makeBuyer(arch, used) {
+  const range = { 1: [1, 2], 2: [2, 3], 3: [3, 4], 4: [4, 5] }[arch.tier];
+  const qty = range[0] + Math.floor(rng() * (range[1] - range[0] + 1));
+  let name = pick(NAMES), guard = 0;
+  while (used.has(name) && guard++ < 40) name = pick(NAMES);
+  used.add(name);
+  const sig = { cloak: signal(arch.tier), company: signal(arch.tier), speech: signal(arch.tier) };
+  return {
+    name, arch: arch.id, title: arch.title, tier: arch.tier, e: arch.e, qty, sig,
+    clues: { cloak: pick(CLOAK[sig.cloak]), company: pick(COMPANY[sig.company]), speech: pick(SPEECH[sig.speech]), hands: pick(arch.hands) }
+  };
+}
+
+function makeRumor() {
+  const r = rng();
+  if (r < .25) return { kind: 'envoy', real: rng() < .7, text: 'The fish sellers whisper that a man from the palace is buying copper today.' };
+  if (r < .50) return { kind: 'assay', real: rng() < .7, text: 'A boatman says the temple is sending its assayer through the market with a touchstone.' };
+  if (r < .70) return { kind: 'quiet', real: rng() < .8, text: 'The caravans are late. Only locals will come to your stall today.' };
+  return null;
+}
+
+function detectP(b, choice, honor) {
+  if (choice === 'good') return 0;
+  const base = clamp(.12 + b.e * .8 + (100 - honor) * .003, 0, .97);
+  return choice === 'mix' ? base * .5 : base;
+}
+function consequence(tier, qty) {
+  const paid = qty * PRICE;
+  if (tier === 1) return { loss: 0, honor: -1.5, strike: 0 };
+  if (tier === 2) return { loss: paid, honor: -3, strike: 0 };
+  if (tier === 3) return { loss: paid + Math.round(paid * .5), honor: -6, strike: 0 };
+  return { loss: paid * 2, honor: -9, strike: 1 };
+}
+const TABLETS = {
+  1: [
+    'To Ea-nasir. The copper you sold me is green and my goat does not like it. {name}',
+    'To Ea-nasir. I asked for good ingots and you gave me {n} sad ones. My wife has seen them. {name}',
+    'To Ea-nasir. I am a simple man, and even I can tell this is not good copper. {name}',
+    'Ea-nasir! The ingots crumble in my hand like old bread. Think about what you have done. {name}'
+  ],
+  2: [
+    'To Ea-nasir. Return my {paid} shekels or I will tell every stall in the market. {name}',
+    'To Ea-nasir. I work metal for a living. Do not treat me like a fool. The ingots are going back. Send my silver. {name}',
+    'To Ea-nasir. What you promised and what you delivered are two different things. Pay me back {paid} shekels. {name}',
+    'To Ea-nasir. I have stood at your door twice. Your servant says you are "out". Pay. {name}'
+  ],
+  3: [
+    'Your {n} ingots failed the test before witnesses. The temple has recorded it. {loss} shekels are owed. The scribes remember everything.',
+    'To Ea-nasir, merchant. A man of my rank does not argue. He has it written down. {loss} shekels are due.',
+    'To Ea-nasir. The tablet is filed, the touchstone is clean, and your copper is not. Pay {loss} shekels.'
+  ],
+  4: [
+    'From the palace. The king’s house does not take bad copper. {loss} shekels are due. Guards will visit if you are late.',
+    'Ea-nasir. Do you know whose copper you sold? Pay {loss} shekels. One more complaint and the king will hear your name.',
+    'By order of the steward: you insulted the palace with {n} bad ingots. The fine is {loss} shekels. We know where your stall is.'
+  ]
+};
+const HONOR_CHIP = { 1: 'Name dented', 2: 'Name stained', 3: 'Name stained badly', 4: 'Name blackened' };
+function makeTablet(b) {
+  const c = consequence(b.tier, b.qty);
+  const text = pick(TABLETS[b.tier]).replace('{name}', b.name).replace('{n}', b.qty).replace('{paid}', b.qty * PRICE).replace('{loss}', c.loss);
+  const from = b.tier === 4 ? 'The Palace' : b.tier === 3 ? b.name + ', for the Temple' : b.name;
+  return { tier: b.tier, from, text, loss: c.loss, honor: c.honor, strike: c.strike };
+}
+
+function newGame() {
+  return { phase: 'title', day: 1, silver: 30, honor: 60, strikes: 0, wall: [], pending: [], mail: [], mailIdx: 0, queue: [], idx: 0, rumor: null, today: { profit: 0 }, result: null, ledger: null, ending: null, stats: { good: 0, mix: 0, bad: 0 } };
+}
+function begin(S) { startMorning(S); }
+function startMorning(S) {
+  S.mail = S.pending; S.pending = []; S.mailIdx = 0;
+  if (S.mail.length) S.phase = 'mail'; else afterMail(S);
+}
+function afterMail(S) {
+  if (S.day > TOTAL_DAYS) return finish(S);
+  if (S.honor <= 0) return endGame(S, 'shunned');
+  beginDay(S);
+}
+function readTablet(S) {
+  const t = S.mail[S.mailIdx];
+  S.silver -= t.loss; S.honor = clamp(S.honor + t.honor, 0, 100); S.strikes += t.strike; S.wall.push(t.tier);
+  S.mailIdx++;
+  if (S.strikes >= 3) return endGame(S, 'king');
+  if (S.mailIdx >= S.mail.length) afterMail(S);
+}
+function beginDay(S) {
+  const n = 5 + Math.floor((S.day - 1) / 4);
+  const rumor = makeRumor();
+  const m = clamp(1 + (S.honor - 50) / 100, .5, 1.4);
+  let pool = ARCH.map((a) => ({ ...a, w: a.w * (a.tier >= 3 ? m : 1) }));
+  if (rumor && rumor.kind === 'quiet' && rumor.real) pool = pool.filter((a) => a.tier <= 2);
+  const used = new Set();
+  const q = [];
+  for (let i = 0; i < n; i++) q.push(makeBuyer(wpick(pool), used));
+  if (rumor && rumor.real) {
+    const forced = rumor.kind === 'envoy' ? wpick(ARCH.filter((a) => a.tier === 4)) : rumor.kind === 'assay' ? ARCH.find((a) => a.id === 'assayer') : null;
+    if (forced) q[Math.floor(rng() * n)] = makeBuyer(forced, used);
+  }
+  S.queue = q; S.idx = 0; S.rumor = rumor; S.today = { profit: 0 }; S.result = null; S.phase = 'market';
+}
+function sell(S, choice) {
+  const b = S.queue[S.idx];
+  const revenue = b.qty * PRICE, cost = b.qty * COST[choice], profit = revenue - cost;
+  const p = detectP(b, choice, S.honor);
+  S.silver += profit; S.today.profit += profit; S.stats[choice]++;
+  S.honor = clamp(S.honor + { good: 1, mix: -.25, bad: -1 }[choice], 0, 100);
+  let tablet = null;
+  if (rng() < p) { tablet = makeTablet(b); S.pending.push(tablet); }
+  S.result = { choice, revenue, cost, profit, name: b.name, title: b.title, qty: b.qty, tell: !!tablet && b.e >= .8 };
+  S.phase = 'result';
+}
+function nextBuyer(S) {
+  S.idx++;
+  if (S.idx >= S.queue.length) return closeDay(S);
+  S.phase = 'market'; S.result = null;
+}
+function closeDay(S) {
+  const total = dayCost(S.day), rent = Math.round(total * .45), food = Math.round(total * .35), tax = total - rent - food;
+  S.silver -= total;
+  S.ledger = { profit: S.today.profit, rent, food, tax, total, left: S.silver };
+  S.phase = 'ledger';
+}
+function nextDay(S) {
+  if (S.silver < 0) return endGame(S, 'debt');
+  S.day++; startMorning(S);
+}
+function finish(S) {
+  if (S.silver < 0) return endGame(S, 'debt');
+  if (S.honor <= 0) return endGame(S, 'shunned');
+  const rich = S.silver >= RICH, clean = S.honor >= 55;
+  endGame(S, rich ? (clean ? 'guild' : 'infamous') : (clean ? 'honest' : 'scraped'));
+}
+function endGame(S, id) { S.ending = id; S.phase = 'end'; }
+/*END LOGIC*/
+
+const ENDINGS = {
+  debt: ['Sold for Debt', 'You could not cover the rent, the barley and the temple tax. In Ur, a man who owes silver can be sold to pay it. You spend the rest of your days weighing someone else’s copper.'],
+  king: ['Before the King', 'A third royal seal lands beside your name. Guards come at dawn. The king has your tablets read aloud in court, and nobody coughs. Your stall is closed, your ingots are melted down, and you are sent away from Ur.'],
+  shunned: ['The Empty Stall', 'Nobody comes to your stall. Mothers steer their children to the other side of the lane. Even the donkeys take the long way round. The market has decided, and the market does not forgive.'],
+  guild: ['Master of the Copper Quay', 'Your fine copper rings across the whole river. The merchants’ guild gives you a seat and a cup. People say you can be trusted, and sometimes they say it to strangers.'],
+  infamous: ['Rich and Complained About', 'You got rich. You also have a wall of clay complaints. In 3,700 years someone will dig one up and call it the oldest customer complaint in the world.'],
+  honest: ['Honest and Poor', 'Your copper is the best in Ur and your purse is the thinnest. Your name is clean and your stall is warm. The rent is due tomorrow.'],
+  scraped: ['Still Standing', 'You made it through. Nobody loves you, and nobody has beaten you either.']
+};
+
+const el = document.getElementById('app');
+let S = newGame();
+
+const honorWord = (h) => h >= 80 ? 'Trusted' : h >= 60 ? 'Respected' : h >= 40 ? 'Questioned' : h >= 20 ? 'Whispered about' : 'Notorious';
+const ingot = (k) => `<svg class="ingot ${k}" viewBox="0 0 64 40" aria-hidden="true"><path d="M10 6 22 10h20l12-4 6 8-4 6 4 6-6 8-12-4H22l-12 4-6-8 4-6-4-6z"/><path class="shine" d="M24 16h16"/></svg>`;
+
+function topbar() {
+  const seals = [0, 1, 2].map((i) => `<span class="pip ${i < S.strikes ? 'on' : ''}"></span>`).join('');
+  const day = S.phase === 'title' ? '—' : Math.min(S.day, TOTAL_DAYS) + ' / ' + TOTAL_DAYS;
+  return `<header class="top">
+    <h1 class="brand">Copper, Please<small>Ur, about 1750 BCE</small></h1>
+    <dl class="stats">
+      <div class="stat"><dt>Day</dt><dd>${day}</dd></div>
+      <div class="stat ${S.silver < 0 ? 'warn' : ''}"><dt>Shekels</dt><dd>${S.silver}</dd></div>
+      <div class="stat"><dt>Your name</dt><dd>${honorWord(S.honor)}</dd></div>
+      <div class="stat"><dt>Royal seals</dt><dd><span class="pips" aria-label="${S.strikes} of 3">${seals}</span></dd></div>
+    </dl>
+  </header>`;
+}
+
+function viewTitle() {
+  return `<article class="panel">
+    <h2>Open the stall</h2>
+    <p class="lede">You are Ea-nasir, a copper merchant with a stall, a family and rent to pay.</p>
+    <ul class="rules">
+      <li>Buyers pay ${PRICE} shekels an ingot. Fine copper costs you ${COST.good}, a mixed batch ${COST.mix}, bad copper ${COST.bad}.</li>
+      <li>Read their dress, company and manner to guess how much trouble they can cause. The signs can lie, and so can rumors.</li>
+      <li>Cheated buyers send a clay tablet the next morning. The more powerful the buyer, the worse the tablet.</li>
+      <li>Rent, food and temple tax are due every night, and they rise. Last ${TOTAL_DAYS} days.</li>
+    </ul>
+    <button class="btn" data-act="start" data-focus>Open the stall</button>
+  </article>`;
+}
+
+function viewMail() {
+  const t = S.mail[S.mailIdx];
+  const chips = [];
+  if (t.loss > 0) chips.push(`<span class="chip hot">−${t.loss} shekels</span>`);
+  chips.push(`<span class="chip">${HONOR_CHIP[t.tier]}</span>`);
+  if (t.strike) chips.push(`<span class="chip hot">Royal seal pressed</span>`);
+  if (!t.loss && !t.strike) chips.push(`<span class="chip">Nothing to pay</span>`);
+  const last = S.day > TOTAL_DAYS;
+  return `<p class="mail-note">${last ? 'The last runner arrives, after your final day.' : 'Dawn, day ' + S.day + '. A runner is at your door.'} Tablet ${S.mailIdx + 1} of ${S.mail.length}.</p>
+  <div class="tablet-wrap">
+    <article class="tablet">
+      <div class="from"><span>From ${t.from}</span><span class="cune" aria-hidden="true">\u{1202D}\u{12337}\u{12217}</span></div>
+      <blockquote>${t.text}</blockquote>
+      <div class="chips">${chips.join('')}</div>
+    </article>
+    <div><button class="btn" data-act="tablet" data-focus>Pin it to the wall</button></div>
+  </div>`;
+}
+
+function viewMarket() {
+  const b = S.queue[S.idx];
+  const dots = S.queue.map((_, i) => `<i class="${i < S.idx ? 'done' : i === S.idx ? 'now' : ''}"></i>`).join('');
+  const rumor = S.rumor ? `<p class="rumor"><b>Market rumor, could be wrong</b>${S.rumor.text}</p>` : '';
+  const opt = (k, label, sub) => {
+    const cost = b.qty * COST[k], keep = b.qty * PRICE - cost;
+    return `<button class="choice ${k}" data-act="sell" data-c="${k}">${ingot(k)}<strong>${label}<kbd>${{ good: 1, mix: 2, bad: 3 }[k]}</kbd></strong><span class="sub">${sub} · costs you ${cost}</span><span class="gain"><span class="long">You keep </span><span class="short">+</span>${keep}</span></button>`;
+  };
+  return `${rumor}
+  <article class="panel">
+    <div class="buyer-head"><h2>${b.name}</h2><span class="count">Buyer ${S.idx + 1} of ${S.queue.length}</span></div>
+    <div class="dots" aria-hidden="true">${dots}</div>
+    <dl class="clues">
+      <dt>Dress</dt><dd>${b.clues.cloak}</dd>
+      <dt>Company</dt><dd>${b.clues.company}</dd>
+      <dt>Manner</dt><dd>${b.clues.speech}</dd>
+      <dt>Hands</dt><dd>${b.clues.hands}</dd>
+    </dl>
+    <p class="order">Wants <b>${b.qty} ingot${b.qty > 1 ? 's' : ''}</b> and will pay <b>${b.qty * PRICE} shekels</b>.</p>
+  </article>
+  <div class="choices">
+    ${opt('good', 'Fine copper', 'Rings true')}
+    ${opt('mix', 'Mixed batch', 'Some cracked')}
+    ${opt('bad', 'Bad copper', 'Green and brittle')}
+  </div>`;
+}
+
+function viewResult() {
+  const r = S.result;
+  const lines = {
+    good: `${r.name} turns an ingot over, nods, and pays ${r.revenue} shekels.`,
+    mix: `You tuck the weaker ingots into the middle of the basket. ${r.name} pays ${r.revenue} shekels without counting twice.`,
+    bad: `You hand over the greenish ingots with a warm smile. ${r.name} pays ${r.revenue} shekels.`
+  }[r.choice];
+  const tell = r.tell ? `<p class="tell">${r.name} taps an ingot against a stone and listens. They say nothing. Nothing is not a good sign.</p>` : '';
+  const last = S.idx + 1 >= S.queue.length;
+  return `<article class="panel">
+    <div class="verdict">${ingot(r.choice)}<div class="lines">
+      <p>${lines} You keep <b class="pos">${r.profit}</b>.</p>
+      ${tell}
+      <p class="who">That was <b>${r.title}</b>.</p>
+    </div></div>
+  </article>
+  <div><button class="btn" data-act="next" data-focus>${last ? 'Close the stall' : 'Next buyer'}</button></div>`;
+}
+
+function viewLedger() {
+  const L = S.ledger;
+  const broke = L.left < 0;
+  return `<article class="panel">
+    <h2>Day ${S.day} closes</h2>
+    <table class="ledger">
+      <tr><td>Profit from sales</td><td class="pos">+${L.profit}</td></tr>
+      <tr><td>Rent</td><td class="neg">−${L.rent}</td></tr>
+      <tr><td>Food for the family</td><td class="neg">−${L.food}</td></tr>
+      <tr><td>Temple tax</td><td class="neg">−${L.tax}</td></tr>
+      <tr class="total"><td>Left in your purse</td><td class="${broke ? 'neg' : ''}">${L.left}</td></tr>
+    </table>
+    <button class="btn" data-act="tomorrow" data-focus>${broke ? 'Face your creditors' : S.day >= TOTAL_DAYS ? 'See what the runners bring' : 'Sleep, and wait for dawn'}</button>
+  </article>`;
+}
+
+function viewEnd() {
+  const [title, text] = ENDINGS[S.ending];
+  return `<article class="panel ending">
+    <p class="kicker">Day ${Math.min(S.day, TOTAL_DAYS)} of ${TOTAL_DAYS}</p>
+    <h2>${title}</h2>
+    <p class="lede">${text}</p>
+    <div class="sum">
+      <div><span>Shekels</span><b>${S.silver}</b></div>
+      <div><span>Your name</span><b>${honorWord(S.honor)}</b></div>
+      <div><span>Tablets</span><b>${S.wall.length}</b></div>
+      <div><span>Bad batches</span><b>${S.stats.bad + S.stats.mix}</b></div>
+    </div>
+    <button class="btn" data-act="restart" data-focus>Open the stall again</button>
+  </article>`;
+}
+
+function viewWall() {
+  if (!S.wall.length) return '';
+  const minis = S.wall.map((t) => `<span class="mini t${t}"></span>`).join('');
+  return `<footer class="wall"><p class="wall-label">Wall of complaints · ${S.wall.length}</p><div class="wall-row">${minis}</div></footer>`;
+}
+
+function stage() {
+  switch (S.phase) {
+    case 'title': return viewTitle();
+    case 'mail': return viewMail();
+    case 'market': return viewMarket();
+    case 'result': return viewResult();
+    case 'ledger': return viewLedger();
+    case 'end': return viewEnd();
+  }
+  return '';
+}
+
+let booted = false;
+function render() {
+  renderWord();
+  el.innerHTML = `<div class="lit">${topbar()}<section class="stage">${stage()}</section></div>` + viewWall();
+  const f = booted && el.querySelector('[data-focus]');
+  if (f) f.focus({ preventScroll: true });
+  if (booted) revealTop();
+  booted = true;
+}
+
+/* On a phone the player taps at the bottom of a long screen; the next screen starts at the status bar.
+   Standalone we scroll ourselves; embedded we ask the host page, which owns the scrolling. */
+function revealTop() {
+  const top = document.querySelector('.top');
+  if (!top) return;
+  const y = top.getBoundingClientRect().top + window.scrollY;
+  if (window.parent !== window) window.parent.postMessage({ type: 'copper-please:reveal', top: y }, '*');
+  else if (top.getBoundingClientRect().top < 0) window.scrollTo({ top: Math.max(0, y - 8), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+
+el.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-act]');
+  if (!b) return;
+  const a = b.dataset.act;
+  if (a === 'start') begin(S);
+  else if (a === 'sell') sell(S, b.dataset.c);
+  else if (a === 'next') nextBuyer(S);
+  else if (a === 'tablet') readTablet(S);
+  else if (a === 'tomorrow') nextDay(S);
+  else if (a === 'restart') S = newGame();
+  render();
+});
+document.addEventListener('keydown', (e) => {
+  if (S.phase !== 'market' || e.ctrlKey || e.metaKey || e.altKey) return;
+  const c = { '1': 'good', '2': 'mix', '3': 'bad' }[e.key];
+  if (c) { sell(S, c); render(); }
+});
+
+/* Sumerian word of the day: sign, transliteration, meaning */
+const WORDS = [
+  ['\u{12350}', 'urudu', 'copper'], ['\u{121AC}\u{12313}', 'kug-babbar', 'silver'], ['\u{1208D}', 'é', 'house'],
+  ['\u{12337}', 'uru', 'city'], ['\u{12217}', 'lugal', 'king'], ['\u{12309}', 'dumu', 'child'], ['\u{122BA}', 'še', 'barley'],
+  ['\u{12000}', 'a', 'water'], ['\u{1222C}', 'mu', 'name, year'], ['\u{1238F}', 'nin', 'lady'], ['\u{121A0}', 'ki', 'place, earth'],
+  ['\u{1211E}', 'gu₄', 'ox'], ['\u{1202D}', 'an', 'sky'], ['\u{1202D}\u{122C0}\u{121A0}', 'Nanna', 'the moon god']
+];
+function renderWord() {
+  const w = WORDS[clamp(S.day - 1, 0, WORDS.length - 1)];
+  const t = document.getElementById('word');
+  if (t) t.innerHTML = `<span class="cune" aria-hidden="true">${w[0]}</span><span>${w[1]} · ${w[2]}</span>`;
+}
+
+/* Pixel art Ur at dusk, drawn once onto a low-resolution canvas and scaled up without smoothing */
+function drawScene(cv, seed) {
+  const ctx = cv.getContext && cv.getContext('2d');
+  if (!ctx) return;
+  ctx.imageSmoothingEnabled = false;
+  const w = cv.width, h = cv.height, u = h / 64;
+  let a = seed;
+  const r = () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const rect = (x, y, ww, hh, c) => { ctx.fillStyle = c; ctx.fillRect(Math.round(x), Math.round(y), Math.max(1, Math.round(ww)), Math.max(1, Math.round(hh))); };
+  const BAYER = [[.125, .625], [.875, .375]];
+  const gradient = (y0, y1, cols) => {
+    const n = cols.length, span = (y1 - y0) / n;
+    for (let y = y0; y < y1; y++) {
+      const t = (y - y0) / span, i = Math.min(n - 1, Math.floor(t)), fr = t - i;
+      for (let x = 0; x < w; x++) rect(x, y, 1, 1, (i < n - 1 && fr > BAYER[y & 1][x & 1]) ? cols[i + 1] : cols[i]);
+    }
+  };
+  const hz = Math.round(h * .66), yr = Math.round(h * .82);
+
+  gradient(0, hz, ['#0d1530', '#111b3a', '#16234a', '#1d2d5c', '#2a3a6e', '#3e4a7c', '#5c5882', '#85648a', '#b2707a', '#d98c5c', '#eaa95f']);
+  for (let i = 0; i < w * h / 90; i++) rect(Math.floor(r() * w), Math.floor(r() * hz * .6), 1, 1, r() < .3 ? '#f2e8cf' : '#8fa0cf');
+  for (let i = 0; i < 5; i++) {
+    const x = Math.floor(8 + r() * (w - 16)), y = Math.floor(3 + r() * hz * .4);
+    rect(x, y, 1, 1, '#fff6dc');
+    [[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(([dx, dy]) => rect(x + dx, y + dy, 1, 1, '#b9c4e6'));
+  }
+  /* crescent moon, Nanna's sign over Ur */
+  const mx = Math.round(w * .8), my = Math.round(hz * .3), R = Math.round(5 * u);
+  for (let dy = -R - 3; dy <= R + 3; dy++) for (let dx = -R - 3; dx <= R + 3; dx++) {
+    const d = Math.hypot(dx, dy), d2 = Math.hypot(dx - R * .55, dy + R * .15);
+    if (d <= R && d2 > R * .9) rect(mx + dx, my + dy, 1, 1, '#f2e8cf');
+    else if (d <= R + 2.5 && d > R && ((dx + dy) & 1) === 0) { ctx.globalAlpha = .2; rect(mx + dx, my + dy, 1, 1, '#f2e8cf'); ctx.globalAlpha = 1; }
+  }
+  for (let x = 0; x < w; x++) {
+    const y = hz - Math.round(1.5 * u * (1 + Math.sin(x * .07) * .5 + Math.sin(x * .19) * .3));
+    rect(x, y, 1, hz - y, '#2a2f50');
+  }
+  gradient(hz, yr, ['#5a4333', '#4a3a2c', '#3a3024', '#2e261c', '#251f17']);
+
+  const houses = (x0, x1, yBase, hMin, hMax, cols, lit) => {
+    let x = x0;
+    while (x < x1) {
+      const ww = Math.round((6 + r() * 6) * u), hh = Math.round((hMin + r() * (hMax - hMin)) * u);
+      const c = cols[Math.floor(r() * cols.length)];
+      rect(x, yBase - hh, ww, hh, c);
+      rect(x, yBase - hh, ww, 1, '#b88e62');
+      if (r() < .5) rect(x + 1, yBase - hh - 1, Math.max(1, Math.round(2 * u)), 1, c);
+      const nw = r() < .5 ? 1 : 2;
+      for (let k = 0; k < nw; k++) rect(x + Math.round((1.5 + k * 3.5) * u), yBase - hh + Math.round(2.5 * u), Math.max(1, Math.round(1.4 * u)), Math.max(1, Math.round(1.8 * u)), r() < lit ? '#f0b060' : '#1d140e');
+      x += ww + Math.round((1 + r() * 2) * u);
+    }
+  };
+  const zx = Math.round(w * .5), yb = hz + Math.round((yr - hz) * .55);
+  const gapL = zx - Math.round(28 * u), gapR = zx + Math.round(28 * u);
+  const backY = hz + Math.round((yr - hz) * .38), frontY = hz + Math.round((yr - hz) * .78);
+  houses(0, gapL, backY, 7, 11, ['#4a3b3a', '#54433d', '#433638'], .2);
+  houses(gapR, w, backY, 7, 11, ['#4a3b3a', '#54433d', '#433638'], .2);
+
+  /* the ziggurat: three sloped tiers of mudbrick, a central stair and a shrine */
+  const tiers = [[50, 9], [34, 8], [20, 7]];
+  let ybase = yb;
+  tiers.forEach(([tw, th]) => {
+    const W0 = Math.round(tw * u), Hh = Math.round(th * u);
+    for (let j = 0; j < Hh; j++) {
+      const k = Math.floor(j * .25 * u), x0 = zx - Math.round(W0 / 2) + k, x1 = zx + Math.round(W0 / 2) - k, y = ybase - 1 - j;
+      const xs = x1 - Math.round((x1 - x0) * .3), joint = j % Math.max(2, Math.round(2.5 * u)) === 0;
+      rect(x0, y, xs - x0, 1, j === Hh - 1 ? '#cf9a5f' : joint ? '#8d5f3a' : '#a8764a');
+      rect(xs, y, x1 - xs, 1, j === Hh - 1 ? '#a97a4a' : joint ? '#573b26' : '#6c4a30');
+      for (let x = x0; x < x1; x++) if (r() < .06) rect(x, y, 1, 1, x < xs ? '#94673f' : '#5c3e28');
+    }
+    ybase -= Hh;
+  });
+  const h1 = Math.round(9 * u);
+  for (let y = yb - h1; y < yb; y++) rect(zx - 3.5 * u, y, 7 * u, 1, y % 2 ? '#d3a872' : '#b58a58');
+  for (let j = 0; j < h1; j++) {
+    const off = 18 * u * (1 - j / h1);
+    rect(zx - 6 * u - off, yb - 1 - j, 3 * u, 1, '#c49a62');
+    rect(zx + 3 * u + off, yb - 1 - j, 3 * u, 1, '#8f6a42');
+  }
+  rect(zx - 1.5 * u, yb - h1 - 2 * u, 3 * u, 2 * u, '#2a1a10');
+  rect(zx - 4 * u, ybase - 6 * u, 8 * u, 6 * u, '#b98650');
+  rect(zx - 4 * u, ybase - 6 * u, 8 * u, 1, '#d9ad72');
+  rect(zx - 1 * u, ybase - 4 * u, 2 * u, 4 * u, '#2a1a10');
+  rect(zx - .5 * u, ybase - 3 * u, Math.max(1, u), 3 * u, '#f0b060');
+
+  houses(0, gapL + 4 * u, frontY, 9, 15, ['#7a5a3d', '#8a6844', '#6b4e35', '#94724a'], .35);
+  houses(gapR - 4 * u, w, frontY, 9, 15, ['#7a5a3d', '#8a6844', '#6b4e35', '#94724a'], .35);
+
+  /* date palms along the bank */
+  const palm = (px, base, ht) => {
+    let tx = px;
+    for (let j = 0; j < ht; j++) { tx = px + Math.round(Math.sin(j * .3 / u) * 1.4 * u); rect(tx, base - j, Math.max(1, Math.round(u)), 1, '#3a2a1e'); }
+    for (let k = 0; k < 7; k++) {
+      const ang = -Math.PI * 0.95 + k * (Math.PI * 0.9 / 6), L = Math.round(7 * u);
+      for (let t = 0; t < L; t++) rect(tx + Math.cos(ang) * t, base - ht + Math.sin(ang) * t + t * t * .06 / u, 1, 1, k % 2 ? '#2f6a50' : '#3f8561');
+    }
+  };
+  palm(Math.round(w * .13), yr - 1, Math.round(17 * u));
+  palm(Math.round(w * .21), yr - 1, Math.round(13 * u));
+  palm(Math.round(w * .88), yr - 1, Math.round(16 * u));
+  palm(Math.round(w * .74), yr - 1, Math.round(12 * u));
+
+  /* the Euphrates, with reflections and a reed boat */
+  gradient(yr, h, ['#1a2f5a', '#19305e', '#1d3a6c', '#17294f']);
+  ctx.globalAlpha = .45;
+  for (let y = yr + 1; y < h; y += 2) { const wob = Math.round(Math.sin(y * 1.3) * u); rect(mx + wob - R * .5, y, R * (.4 + r() * .8), 1, '#e8dcc0'); }
+  ctx.globalAlpha = .3;
+  for (let y = yr + 1; y < h; y += 2) rect(zx - u * 3 + Math.round(Math.sin(y * 1.1) * u), y, Math.round(u * (1 + r() * 4)), 1, '#f0b060');
+  ctx.globalAlpha = 1;
+  const bx = Math.round(w * .34), by = yr + Math.round((h - yr) * .5);
+  rect(bx, by, 10 * u, Math.max(1, u), '#20140c');
+  rect(bx - 1, by - 1, 1, 1, '#20140c'); rect(bx + 10 * u, by - 1, 1, 1, '#20140c');
+  rect(bx + 5 * u, by - 4 * u, 1, 4 * u, '#20140c');
+  rect(bx + 5 * u - 1, by - 6 * u, 3, 2 * u, '#20140c');
+}
+
+function initScene() {
+  drawScene(document.getElementById('bg'), 7);
+  drawScene(document.getElementById('banner'), 7);
+}
+
+/* When embedded, tell the host page how tall the game is so the iframe can fit it without scrolling */
+function reportHeight() {
+  if (window.parent === window) return;
+  const h = Math.ceil(document.querySelector('.wrap').getBoundingClientRect().height);
+  window.parent.postMessage({ type: 'copper-please:height', height: h }, '*');
+}
+
+initScene();
+render();
+if ('ResizeObserver' in window) new ResizeObserver(reportHeight).observe(document.querySelector('.wrap'));
+else window.addEventListener('load', reportHeight);
+</script>
+
+</body>
+</html>
