@@ -61,10 +61,15 @@ test('addVerification adds the Search Console tag only when a token is given', (
   assert.equal(addVerification(html, undefined), html);
   const out = addVerification(html, 'abc"123');
   assert.match(out, /<head>\n  <meta name="google-site-verification" content="abc&quot;123">/);
+  assert.equal(addVerification(out, 'other'), out, 'never adds a second tag');
 });
 
 const page = (p) => readFileSync(new URL(`../site/${p}`, import.meta.url), 'utf8');
 const jsonLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+
+test('index.html carries the Search Console verification tag', () => {
+  assert.equal((page('index.html').match(/name="google-site-verification"/g) || []).length, 1);
+});
 
 test('the Ea-nasir page targets "Ea-nasir copper" and has valid structured data', () => {
   const html = page('ea-nasir.html');

@@ -47,6 +47,7 @@ The pages themselves carry the title and description, canonical URL, Open Graph 
 
 ### Getting found for "Ea-nasir copper"
 
+1. The site's verification code is already in `site/index.html` (`google-site-verification`), so after a deploy you can just click **Verify** in Search Console and skip to step 3. The steps below are only for replacing it with a different code without editing the page (delete the tag from `index.html` first).
 1. In [Google Search Console](https://search.google.com/search-console), add the site as a URL-prefix property, choose the **HTML tag** method and copy only the `content` value.
 2. Save it as a repository variable: **Settings → Secrets and variables → Actions → Variables → `GOOGLE_SITE_VERIFICATION`**, then re-run **Deploy to GitHub Pages** and click **Verify**.
 3. Submit `sitemap.xml`, and use **URL inspection → Request indexing** on `ea-nasir.html` and the home page. Do the same in Bing Webmaster Tools (it can import from Search Console).
