@@ -28,6 +28,8 @@ The repository ships with **sample** JSON so the layout can be previewed. Real d
 - **Ea-nasir** (`site/ea-nasir.html`): the story of Ea-nasir, Nanni and the copper complaint tablet (UET V 81). It is the landing page for searches like *ea-nasir copper* / *ea nasir copper*, with `Article`, `BreadcrumbList` and `FAQPage` structured data. Every page links to it from the top bar and footer.
 - **Play** (`site/game/copper-please.html`): *Copper, Please*, a small self-contained game where you run Ea-nasir's stall. It opens in a new tab from the **Play** button in the top bar, and from a dismissible pixel-art banner on the News page (`assets/copper-please-banner.png`, plus `-mobile.png` for narrow screens, rendered from the game's own scene). Below 560px the game switches to a phone layout.
 
+**Tip jar**: every page's footer has a *Buy Ea-nasir a copper ingot* button that links to Ko-fi. It stays hidden until `TIP_URL` at the top of `site/common.js` is set to the Ko-fi page (e.g. `https://ko-fi.com/yourname`).
+
 `site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers. `site/card.js` renders a news card. It is used both in the browser and at deploy time.
 
 News cards are clickable as a whole: the headline link is stretched over the card (`.card-link::after`), so each card is still a single real link that works with middle-click, keyboard and screen readers. The search and source filter are kept in the URL (`?q=…&source=…`), so filtered views can be shared, and pressing `/` jumps to the search box. The top bar retracts while you scroll down and comes back as soon as you scroll up (`common.js`).

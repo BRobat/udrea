@@ -4,6 +4,16 @@ window.Gazette = (() => {
 
   const $ = (id) => document.getElementById(id);
 
+  // ---------- Tip jar ----------
+  // Ko-fi page behind the footer's "Buy Ea-nasir a copper ingot" button. The button stays hidden while this is empty.
+  const TIP_URL = '';
+  if (TIP_URL) {
+    for (const tip of document.querySelectorAll('.tip')) {
+      tip.querySelector('.tip-btn').href = TIP_URL;
+      tip.hidden = false;
+    }
+  }
+
   // ---------- Logo with graceful fallback ----------
   const logo = $('logo');
   const useLogoFallback = () => {

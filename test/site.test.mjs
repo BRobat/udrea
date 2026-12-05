@@ -90,3 +90,14 @@ test('every page links to the Ea-nasir page and has valid JSON-LD', () => {
     assert.ok(jsonLd(html).length > 0, `${p} has JSON-LD`);
   }
 });
+
+test('every page has the tip button, hidden until common.js sets the Ko-fi link', () => {
+  for (const page of ['index.html', 'charts.html', 'ea-nasir.html']) {
+    const html = readFileSync(new URL(`../site/${page}`, import.meta.url), 'utf8');
+    assert.match(html, /<p class="tip" hidden>\s*<a class="tip-btn" href="#" target="_blank" rel="noopener">/, page);
+  }
+  const common = readFileSync(new URL('../site/common.js', import.meta.url), 'utf8');
+  const url = common.match(/const TIP_URL = '([^']*)';/);
+  assert.ok(url, 'common.js defines TIP_URL');
+  if (url[1]) assert.match(url[1], /^https:\/\//, 'TIP_URL must be an https link');
+});
