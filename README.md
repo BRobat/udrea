@@ -25,6 +25,7 @@ The repository ships with **sample** JSON so the layout can be previewed. Real d
 
 - **News** (`site/index.html`, `site/app.js`): the aggregated headlines.
 - **Charts** (`site/charts.html`, `site/charts.js`): copper in USD/kg and the copper miners, KGHM first. There is a 1M–5Y range picker, a hover or keyboard crosshair, and a table view. To add or reorder companies, edit `scripts/companies.json`, using Yahoo Finance symbols.
+- **Ea-nasir** (`site/ea-nasir.html`): the story of Ea-nasir, Nanni and the copper complaint tablet (UET V 81). It is the landing page for searches like *ea-nasir copper* / *ea nasir copper*, with `Article`, `BreadcrumbList` and `FAQPage` structured data. Every page links to it from the top bar and footer.
 - **Play** (`site/game/copper-please.html`): *Copper, Please*, a small self-contained game where you run Ea-nasir's stall. It opens in a new tab from the **Play** button in the top bar, and from a dismissible pixel-art banner on the News page (`assets/copper-please-banner.png`, plus `-mobile.png` for narrow screens, rendered from the game's own scene). Below 560px the game switches to a phone layout.
 
 `site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers. `site/card.js` renders a news card. It is used both in the browser and at deploy time.
@@ -37,10 +38,19 @@ News cards are clickable as a whole: the headline link is stretched over the car
 
 - prerenders the latest 24 headlines into `index.html`, so crawlers and visitors without JavaScript see real stories instead of loading skeletons (the browser then re-renders the full list from `news.json`)
 - adds an `ItemList` of `NewsArticle` JSON-LD for those headlines
-- writes `sitemap.xml` (News, Charts and Play) (with `lastmod` from the news update) and `robots.txt`
+- writes `sitemap.xml` (every page in `PAGES`) (with `lastmod` from the news update) and `robots.txt`
 - points canonical and Open Graph URLs at the real Pages address (`SITE_URL`, taken from `actions/configure-pages`)
 
+- adds the Google Search Console `google-site-verification` tag to `index.html` when the repository variable `GOOGLE_SITE_VERIFICATION` is set
+
 The pages themselves carry the title and description, canonical URL, Open Graph and Twitter card tags, `WebSite` / `BreadcrumbList` structured data and a web app manifest.
+
+### Getting found for "Ea-nasir copper"
+
+1. In [Google Search Console](https://search.google.com/search-console), add the site as a URL-prefix property, choose the **HTML tag** method and copy only the `content` value.
+2. Save it as a repository variable: **Settings → Secrets and variables → Actions → Variables → `GOOGLE_SITE_VERIFICATION`**, then re-run **Deploy to GitHub Pages** and click **Verify**.
+3. Submit `sitemap.xml`, and use **URL inspection → Request indexing** on `ea-nasir.html` and the home page. Do the same in Bing Webmaster Tools (it can import from Search Console).
+4. Links from elsewhere matter most for a query that Wikipedia and history sites already rank for: share the Ea-nasir page and the game where the meme lives.
 
 ## Setup
 
