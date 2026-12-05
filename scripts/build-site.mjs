@@ -87,7 +87,7 @@ export function sitemap(siteUrl, lastmod) {
 // Google Search Console ownership check: <meta name="google-site-verification">, only when a token is given.
 export function addVerification(html, token) {
   const t = String(token || '').trim();
-  if (!t) return html;
+  if (!t || html.includes('google-site-verification')) return html; // already in the page
   return html.replace(/<head>/i, `<head>\n  <meta name="google-site-verification" content="${esc(t)}">`);
 }
 
