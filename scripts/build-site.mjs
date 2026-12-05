@@ -72,7 +72,7 @@ export function sitemap(siteUrl, lastmod) {
     + (lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : '')
     + `    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`;
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + `${url(siteUrl, 'hourly', '1.0')}\n${url(`${siteUrl}charts.html`, 'daily', '0.8')}\n</urlset>\n`;
+    + `${url(siteUrl, 'hourly', '1.0')}\n${url(`${siteUrl}charts.html`, 'daily', '0.8')}\n${url(`${siteUrl}play.html`, 'monthly', '0.5')}\n</urlset>\n`;
 }
 
 const rewriteOrigin = (html) => (SITE_URL === DEFAULT_URL ? html : html.split(DEFAULT_URL).join(SITE_URL));
@@ -85,8 +85,9 @@ async function main() {
   const news = JSON.parse(await readFile(path.join(SRC, 'data/news.json'), 'utf8'));
   const index = await readFile(path.join(SRC, 'index.html'), 'utf8');
   await writeFile(path.join(OUT, 'index.html'), prerenderIndex(rewriteOrigin(index), news));
-  const charts = await readFile(path.join(SRC, 'charts.html'), 'utf8');
-  await writeFile(path.join(OUT, 'charts.html'), rewriteOrigin(charts));
+  for (const page of ['charts.html', 'play.html']) {
+    await writeFile(path.join(OUT, page), rewriteOrigin(await readFile(path.join(SRC, page), 'utf8')));
+  }
 
   await writeFile(path.join(OUT, 'sitemap.xml'), sitemap(SITE_URL, news.generatedAt));
   await writeFile(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}sitemap.xml\n`);
