@@ -730,10 +730,8 @@ body::before {
 }
 
 /* ---------- Game: Copper, Please (embedded) ---------- */
-.game-section { padding-top: 8px; }
-.game-section .section-title { margin: 0; }
 .game-frame {
-  margin-top: 14px;
+  margin-top: 4px;
   border: 3px solid var(--copper);
   border-radius: 12px;
   overflow: hidden;
@@ -746,7 +744,8 @@ body::before {
   height: 900px; /* until the game reports its real height */
   border: 0;
 }
-.game-section .meta-line a { color: var(--copper); }
+#main.game-page { max-width: 900px; }
+.game-page .meta-line a { color: var(--copper); }
 /* On phones the game runs edge to edge; it has its own side padding. */
 @media (max-width: 640px) {
   .game-frame { margin-inline: -16px; border-radius: 0; border-left: 0; border-right: 0; }

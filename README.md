@@ -25,7 +25,7 @@ The repository ships with **sample** JSON so the layout can be previewed. Real d
 
 - **News** (`site/index.html`, `site/app.js`): the aggregated headlines.
 - **Charts** (`site/charts.html`, `site/charts.js`): copper in USD/kg and the copper miners, KGHM first. There is a 1M–5Y range picker, a hover or keyboard crosshair, and a table view. To add or reorder companies, edit `scripts/companies.json`, using Yahoo Finance symbols.
-- **Game** (`site/game/copper-please.html`): *Copper, Please*, a small game where you run Ea-nasir's stall. It is a self-contained page embedded in an iframe at the bottom of the News page (`#game`, also linked as **Play** in the top bar). It posts its height to the parent (`copper-please:height`), and `app.js` resizes the iframe so it never scrolls on its own.
+- **Play** (`site/play.html`, `site/play.js`): *Copper, Please*, a small game where you run Ea-nasir's stall. The game itself is a self-contained page, `site/game/copper-please.html`, shown in an iframe. It posts its height (`copper-please:height`) so `play.js` can size the iframe without an inner scrollbar, and after each move it asks the page to scroll its status bar back into view (`copper-please:reveal`). Below 560px it switches to a phone layout.
 
 `site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers. `site/card.js` renders a news card. It is used both in the browser and at deploy time.
 
@@ -37,7 +37,7 @@ News cards are clickable as a whole: the headline link is stretched over the car
 
 - prerenders the latest 24 headlines into `index.html`, so crawlers and visitors without JavaScript see real stories instead of loading skeletons (the browser then re-renders the full list from `news.json`)
 - adds an `ItemList` of `NewsArticle` JSON-LD for those headlines
-- writes `sitemap.xml` (with `lastmod` from the news update) and `robots.txt`
+- writes `sitemap.xml` (News, Charts and Play) (with `lastmod` from the news update) and `robots.txt`
 - points canonical and Open Graph URLs at the real Pages address (`SITE_URL`, taken from `actions/configure-pages`)
 
 The pages themselves carry the title and description, canonical URL, Open Graph and Twitter card tags, `WebSite` / `BreadcrumbList` structured data and a web app manifest.

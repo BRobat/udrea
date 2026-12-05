@@ -46,8 +46,9 @@ test('prerenderIndex keeps skeletons when there is no news', () => {
   assert.match(prerenderIndex(tpl, { articles: [] }), /skeleton/);
 });
 
-test('sitemap lists both pages', () => {
+test('sitemap lists every page', () => {
   const xml = sitemap('https://x.test/', '2026-11-09T12:00:00.000Z');
   assert.match(xml, /<loc>https:\/\/x.test\/<\/loc>/);
   assert.match(xml, /<loc>https:\/\/x.test\/charts.html<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/x.test\/play.html<\/loc>/);
 });
