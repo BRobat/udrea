@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="description" content="Copper, Please: run Ea-nasir's copper stall in ancient Ur. Read each buyer, choose which copper to sell, and survive fourteen days of rent, taxes and clay complaint tablets.">
+<link rel="icon" href="../assets/ea-nasir-placeholder.svg" type="image/svg+xml">
 <title>Copper, Please</title>
 <style>html, body { margin: 0; padding: 0; } img { max-width: 100%; } [hidden] { display: none !important; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -663,14 +664,12 @@ function render() {
   booted = true;
 }
 
-/* On a phone the player taps at the bottom of a long screen; the next screen starts at the status bar.
-   Standalone we scroll ourselves; embedded we ask the host page, which owns the scrolling. */
+/* On a phone the player taps at the bottom of a long screen; the next screen starts at the status bar. */
 function revealTop() {
   const top = document.querySelector('.top');
-  if (!top) return;
+  if (!top || top.getBoundingClientRect().top >= 0) return;
   const y = top.getBoundingClientRect().top + window.scrollY;
-  if (window.parent !== window) window.parent.postMessage({ type: 'copper-please:reveal', top: y }, '*');
-  else if (top.getBoundingClientRect().top < 0) window.scrollTo({ top: Math.max(0, y - 8), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  window.scrollTo({ top: Math.max(0, y - 8), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
 
 el.addEventListener('click', (e) => {
@@ -825,17 +824,8 @@ function initScene() {
   drawScene(document.getElementById('banner'), 7);
 }
 
-/* When embedded, tell the host page how tall the game is so the iframe can fit it without scrolling */
-function reportHeight() {
-  if (window.parent === window) return;
-  const h = Math.ceil(document.querySelector('.wrap').getBoundingClientRect().height);
-  window.parent.postMessage({ type: 'copper-please:height', height: h }, '*');
-}
-
 initScene();
 render();
-if ('ResizeObserver' in window) new ResizeObserver(reportHeight).observe(document.querySelector('.wrap'));
-else window.addEventListener('load', reportHeight);
 </script>
 
 </body>

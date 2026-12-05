@@ -50,5 +50,5 @@ test('sitemap lists every page', () => {
   const xml = sitemap('https://x.test/', '2026-11-09T12:00:00.000Z');
   assert.match(xml, /<loc>https:\/\/x.test\/<\/loc>/);
   assert.match(xml, /<loc>https:\/\/x.test\/charts.html<\/loc>/);
-  assert.match(xml, /<loc>https:\/\/x.test\/play.html<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/x.test\/game\/copper-please.html<\/loc>/);
 });

@@ -97,7 +97,7 @@
       <nav class="topnav" aria-label="Sections">
         <a class="nav-btn" href="./" aria-current="page">News</a>
         <a class="nav-btn nav-charts" href="charts.html">Charts</a>
-        <a class="nav-btn" href="play.html">Play</a>
+        <a class="nav-btn" href="game/copper-please.html" target="_blank" rel="noopener" aria-label="Play Copper, Please (opens in a new tab)">Play <span class="nav-ext" aria-hidden="true">↗</span></a>
       </nav>
 
       <div class="ticker" id="ticker" aria-live="polite">
@@ -132,6 +132,16 @@
       <cite>Nanni to Ea-nasir, Ur, c.&nbsp;1750&nbsp;BC. The world's oldest customer complaint.</cite>
     </blockquote>
     <button class="dismiss" id="dismiss-banner" aria-label="Dismiss banner">×</button>
+  </section>
+
+  <section class="game-banner" id="game-banner" aria-label="Copper, Please, a game">
+    <a class="game-banner-link" href="game/copper-please.html" target="_blank" rel="noopener">
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/copper-please-banner-mobile.png" width="780" height="260">
+        <img src="assets/copper-please-banner.png" width="2304" height="384" decoding="async" alt="Copper, Please: run Ea-nasir's copper stall in Ur, 1750 BC. Play the game (opens in a new tab).">
+      </picture>
+    </a>
+    <button class="dismiss game-dismiss" id="dismiss-game" aria-label="Dismiss game banner">×</button>
   </section>
 
   <main class="container" id="main">

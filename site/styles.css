@@ -232,6 +232,32 @@ a { color: inherit; }
 }
 .dismiss:hover { background: rgba(61, 34, 12, .22); }
 
+/* ---------- Game banner: a pixel-art picture that opens Copper, Please in a new tab ---------- */
+.game-banner {
+  position: relative;
+  max-width: 1200px;
+  width: calc(100% - 32px);
+  margin: 12px auto 0;
+  border: 2px solid var(--copper);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #101827;
+  box-shadow: var(--shadow);
+}
+.game-banner-link { display: block; }
+.game-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  transition: filter .15s ease;
+}
+.game-banner-link:hover img { filter: brightness(1.1) saturate(1.05); }
+.game-banner-link:focus-visible { outline: 3px solid var(--copper-light); outline-offset: -5px; }
+.game-dismiss { background: rgba(16, 24, 39, .55); color: #f0e6d2; }
+.game-dismiss:hover { background: rgba(16, 24, 39, .8); }
+@media (prefers-reduced-motion: reduce) { .game-banner img { transition: none; } }
+
 /* ---------- Main ---------- */
 .container { max-width: 1200px; margin: 0 auto; padding: 20px 16px 40px; }
 .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -484,7 +510,7 @@ body::before {
     z-index: 0;
     pointer-events: none;
   }
-  .container, .tablet-banner, .footer { position: relative; z-index: 1; }
+  .container, .tablet-banner, .game-banner, .footer { position: relative; z-index: 1; }
 }
 .side {
   position: absolute;
@@ -729,24 +755,4 @@ body::before {
   .chart-grid { grid-template-columns: 1fr; }
 }
 
-/* ---------- Game: Copper, Please (embedded) ---------- */
-.game-frame {
-  margin-top: 4px;
-  border: 3px solid var(--copper);
-  border-radius: 12px;
-  overflow: hidden;
-  background: #101827;
-  box-shadow: var(--shadow);
-}
-.game-frame iframe {
-  display: block;
-  width: 100%;
-  height: 900px; /* until the game reports its real height */
-  border: 0;
-}
-#main.game-page { max-width: 900px; }
-.game-page .meta-line a { color: var(--copper); }
-/* On phones the game runs edge to edge; it has its own side padding. */
-@media (max-width: 640px) {
-  .game-frame { margin-inline: -16px; border-radius: 0; border-left: 0; border-right: 0; }
-}
+.nav-ext { margin-left: 4px; font-size: .8em; opacity: .8; }
