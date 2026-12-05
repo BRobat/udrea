@@ -149,3 +149,13 @@
 
   loadNews();
 })();
+
+// The embedded game (game/copper-please.html) posts its content height so the iframe fits without its own scrollbar.
+window.addEventListener('message', (e) => {
+  const frame = document.getElementById('game-iframe');
+  if (!frame || e.source !== frame.contentWindow) return;
+  const d = e.data;
+  if (d && d.type === 'copper-please:height' && Number.isFinite(d.height)) {
+    frame.style.height = Math.max(320, Math.min(4000, Math.round(d.height))) + 'px';
+  }
+});
