@@ -747,3 +747,7 @@ body::before {
   border: 0;
 }
 .game-section .meta-line a { color: var(--copper); }
+/* On phones the game runs edge to edge; it has its own side padding. */
+@media (max-width: 640px) {
+  .game-frame { margin-inline: -16px; border-radius: 0; border-left: 0; border-right: 0; }
+}

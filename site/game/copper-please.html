@@ -231,6 +231,62 @@ h1, h2, h3, .choice strong { font-weight: 500; }
 .tablet { box-shadow: inset 0 0 0 2px rgba(60, 40, 10, .22), inset 0 -14px 24px rgba(80, 55, 20, .25); }
 
 @media (prefers-reduced-motion: reduce) { .choice { transition: none; } .choice:hover { transform: none; } }
+
+/* ---------- Phones: one-thumb layout ----------
+   Shorter screens so the three choices sit close to the clues, full-width buttons, and labels moved off the small banner. */
+.choice .gain .short { display: none; }
+@media (max-width: 560px) { .choice .gain .short { display: inline; } }
+button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+@media (hover: none) { .choice:hover, .choice:active { transform: none; } }
+@media (max-width: 560px) {
+  :root { --fs-xs: 15px; --fs-sm: 18px; --fs-md: 21px; --fs-lg: 28px; --fs-xl: 34px; }
+  .wrap { padding-block: .6rem 1.5rem; padding-left: max(10px, env(safe-area-inset-left, 0px)); padding-right: max(10px, env(safe-area-inset-right, 0px)); }
+
+  /* banner: a strip of sky, with its two labels underneath instead of on top */
+  .scene { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px; margin-bottom: .6rem; }
+  .scene canvas { grid-column: 1 / -1; aspect-ratio: 4 / 1; object-fit: cover; }
+  .tag { position: static; max-width: none; padding: .2rem .5rem; white-space: nowrap; text-overflow: ellipsis; }
+  .tag .cune { font-size: .9rem; }
+  .tag.right { justify-content: flex-end; }
+
+  /* status bar: title on one line, then Day / Shekels / Seals, then your name */
+  .top { padding: .6rem .75rem; gap: .4rem; }
+  .brand small { display: inline; margin: 0 0 0 .5rem; }
+  .stats { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .1rem .8rem; }
+  .stats .stat:nth-child(3) { order: 4; grid-column: 1 / -1; display: flex; gap: .6rem; align-items: baseline; }
+  .stats .stat:nth-child(4) { order: 3; }
+  .pips { height: 1.3rem; }
+
+  .stage { margin-top: .8rem; gap: .7rem; }
+  .panel { padding: .85rem .9rem; }
+  .rumor { padding: .45rem .7rem; font-size: var(--fs-sm); }
+
+  /* clues: label above value, so values get the full width */
+  .clues { grid-template-columns: 1fr; gap: 0; margin: .7rem 0 .6rem; }
+  .clues dt { padding-top: .45rem; font-size: 14px; }
+  .clues dd { line-height: 1.1; }
+  .order { padding-top: .55rem; }
+
+  /* choices: slim full-width bars, gain on the right */
+  .choices { gap: .5rem; }
+  .choice kbd { display: none; }
+  .choice:nth-child(n) { --crack: none; }
+  .choice { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: .7rem; row-gap: 0; min-height: 0; padding: .55rem .8rem; }
+  .choice svg { grid-row: span 2; width: 2.6rem; height: 1.7rem; }
+  .choice strong { grid-column: 2; }
+  .choice .sub { grid-column: 2; font-size: 16px; }
+  .choice .gain .long { display: none; }
+  .choice .gain { grid-column: 3; grid-row: 1 / span 2; text-align: right; font-size: var(--fs-md); line-height: 1; }
+
+  .verdict { gap: .7rem; }
+  .verdict svg { width: 2.8rem; height: 1.8rem; }
+  .btn { width: 100%; min-height: 52px; }
+  .tablet { padding: 1rem 1rem .9rem; }
+  .tablet blockquote { line-height: 1.35; margin: .6rem 0 .8rem; }
+  .ledger { margin: .6rem 0 .9rem; }
+  .ending .sum { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wall { margin-top: 1.1rem; }
+}
 </style>
 
 </head>
@@ -507,7 +563,7 @@ function viewMarket() {
   const rumor = S.rumor ? `<p class="rumor"><b>Market rumor, could be wrong</b>${S.rumor.text}</p>` : '';
   const opt = (k, label, sub) => {
     const cost = b.qty * COST[k], keep = b.qty * PRICE - cost;
-    return `<button class="choice ${k}" data-act="sell" data-c="${k}">${ingot(k)}<strong>${label}<kbd>${{ good: 1, mix: 2, bad: 3 }[k]}</kbd></strong><span class="sub">${sub} · costs you ${cost}</span><span class="gain">You keep ${keep}</span></button>`;
+    return `<button class="choice ${k}" data-act="sell" data-c="${k}">${ingot(k)}<strong>${label}<kbd>${{ good: 1, mix: 2, bad: 3 }[k]}</kbd></strong><span class="sub">${sub} · costs you ${cost}</span><span class="gain"><span class="long">You keep </span><span class="short">+</span>${keep}</span></button>`;
   };
   return `${rumor}
   <article class="panel">
@@ -603,7 +659,18 @@ function render() {
   el.innerHTML = `<div class="lit">${topbar()}<section class="stage">${stage()}</section></div>` + viewWall();
   const f = booted && el.querySelector('[data-focus]');
   if (f) f.focus({ preventScroll: true });
+  if (booted) revealTop();
   booted = true;
+}
+
+/* On a phone the player taps at the bottom of a long screen; the next screen starts at the status bar.
+   Standalone we scroll ourselves; embedded we ask the host page, which owns the scrolling. */
+function revealTop() {
+  const top = document.querySelector('.top');
+  if (!top) return;
+  const y = top.getBoundingClientRect().top + window.scrollY;
+  if (window.parent !== window) window.parent.postMessage({ type: 'copper-please:reveal', top: y }, '*');
+  else if (top.getBoundingClientRect().top < 0) window.scrollTo({ top: Math.max(0, y - 8), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
 
 el.addEventListener('click', (e) => {
