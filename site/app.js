@@ -20,6 +20,17 @@
     try { localStorage.setItem(BANNER_KEY, '1'); } catch { /* ignore */ }
   });
 
+  // ---------- Game banner (Copper, Please) ----------
+  const gameBanner = $('game-banner');
+  const GAME_KEY = 'gazette.gameBannerDismissed';
+  try {
+    if (localStorage.getItem(GAME_KEY) === '1') gameBanner.hidden = true;
+  } catch { /* storage unavailable */ }
+  $('dismiss-game').addEventListener('click', () => {
+    gameBanner.hidden = true;
+    try { localStorage.setItem(GAME_KEY, '1'); } catch { /* ignore */ }
+  });
+
   // ---------- News ----------
   const CHIP_LIMIT = 8;
 

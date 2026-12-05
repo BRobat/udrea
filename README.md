@@ -25,7 +25,7 @@ The repository ships with **sample** JSON so the layout can be previewed. Real d
 
 - **News** (`site/index.html`, `site/app.js`): the aggregated headlines.
 - **Charts** (`site/charts.html`, `site/charts.js`): copper in USD/kg and the copper miners, KGHM first. There is a 1M–5Y range picker, a hover or keyboard crosshair, and a table view. To add or reorder companies, edit `scripts/companies.json`, using Yahoo Finance symbols.
-- **Play** (`site/game/copper-please.html`): *Copper, Please*, a small self-contained game where you run Ea-nasir's stall. The **Play** button in the top bar opens it in a new tab. Below 560px it switches to a phone layout.
+- **Play** (`site/game/copper-please.html`): *Copper, Please*, a small self-contained game where you run Ea-nasir's stall. It opens in a new tab from the **Play** button in the top bar, and from a dismissible pixel-art banner on the News page (`assets/copper-please-banner.png`, plus `-mobile.png` for narrow screens, rendered from the game's own scene). Below 560px the game switches to a phone layout.
 
 `site/common.js` holds what both pages share: the top-bar price ticker, the logo and the helpers. `site/card.js` renders a news card. It is used both in the browser and at deploy time.
 
