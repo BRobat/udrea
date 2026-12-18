@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-18T15:07:32.343Z",
+  "generatedAt": "2026-12-18T20:37:23.707Z",
   "stale": false,
   "comex": {
     "symbol": "HG=F",
     "name": "COMEX Copper Futures",
     "currency": "USD",
     "unit": "lb",
-    "price": 5.436,
+    "price": 5.46,
     "previousClose": 5.235,
-    "change": 0.201,
-    "changePct": 3.84,
-    "marketTime": "2026-12-18T14:57:28.000Z"
+    "change": 0.225,
+    "changePct": 4.3,
+    "marketTime": "2026-12-18T20:27:06.000Z"
   },
   "conversions": {
-    "usdPerTonne": 11984,
-    "eurPerTonne": 11189,
+    "usdPerTonne": 12037,
+    "eurPerTonne": 11238,
     "eurPerUsd": 0.93362
   }
 }
