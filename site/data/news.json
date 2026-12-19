@@ -1,45 +1,44 @@
 {
-  "generatedAt": "2026-12-19T14:20:33.303Z",
+  "generatedAt": "2026-12-19T19:53:32.723Z",
   "count": 60,
   "sources": [
     "24/7 Wall St.",
-    "AAstocks",
     "Aktualita.co",
     "BNamericas",
     "Barchart.com",
-    "Bloomberg",
+    "BigGo Finance",
+    "Bloomberg.com",
     "Briefs Finance",
     "Britannica",
     "Business Insider",
-    "Business Recorder",
     "CNBC",
     "CNBC Africa",
     "CNBC TV18",
-    "Daily Excelsior",
     "Databoks",
     "Engineer Live",
     "FXEmpire",
     "Fastmarkets",
     "Finimize",
     "FlipItMoney",
-    "Global Mining Review",
+    "France 24",
     "Howl.link",
     "IndexBox",
     "Investing News Network",
+    "MLQ.ai",
     "Mining Magazine",
     "Mining.com.au",
     "MiningMX",
     "Moneycontrol.com",
     "NAI500",
     "NewsDrum",
+    "Pluang",
     "Quantisnow",
+    "Reuters",
     "Robinhood",
     "Seeking Alpha",
     "Shale24",
     "Shanghai Metals Market",
     "Simply Wall St",
-    "Startup Fortune",
-    "Streetwise Reports",
     "Superpower Daily",
     "The Financial Express",
     "The Northern Miner",
@@ -47,6 +46,7 @@
     "TradingView",
     "Univest",
     "Yahoo Finance",
+    "Yahoo Finance UK",
     "Yahoo! Finance Canada",
     "kalkine.ca",
     "kalkine.co.uk",
@@ -54,6 +54,42 @@
     "the deep dive"
   ],
   "articles": [
+    {
+      "title": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill",
+      "link": "https://finance.biggo.com/news/25f32970-4ace-4273-b9fe-d3e63e4271cd",
+      "source": "BigGo Finance",
+      "published": "2026-12-19T19:05:00.000Z",
+      "summary": "",
+      "image": "https://img.biggo.com/KMvtQEw0aRB_nVEM0nOaAMOjU2-8pu64aFTuNrhJPao/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzI1ZjMyOTcwLTRhY2UtNDI3My1iOWZlLWQzZTYzZTQyNzFjZF8xNzk3NzA3MzEyX2RlZmF1bHQuanBn.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XR2ZrNUltZVhBNlBkM2FrTkRlWWF2Vk5VQXdfWldDbWFOTFNCdTBaUktHem9PcU14N0xHSEF5NDlMZnd1bHQyYkFEQWdZbnV3VDR5aGJ0cEE4cFZBTHZvNTNsc281N0tlTHFhWFh3SS1KbUdwZkE?oc=5"
+    },
+    {
+      "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry",
+      "link": "https://www.france24.com/en/live-news/20261219-operations-at-anglo-american-copper-mine-in-chile-suspended-after-spill-ministry",
+      "source": "France 24",
+      "published": "2026-12-19T17:47:34.000Z",
+      "summary": "",
+      "image": "https://s.france24.com/media/display/45284d54-fbd4-11f1-80ed-c96e65c7c051/w:1280/p:16x9/ba6dcb5a1a85edba4273b8416de85fa38c98aabb.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWN6dkZtYjRheTl4U251QWp4cHQ1M3V2M2pTMUctYVRKbGVJdjFpSlhySW5fQkpTaVh1NlFjdFJPYWxhUFZEX2sycEFoX2xKbjQ5YUVWYTdvQjBySHpMWjFwaWtELWxNTDZ1dXVIdzc3alAteFZkVHpiX3pjZThhd0M4alFOaU1QMlFxNHVPdnhOUlNOTVh4RVN3cDQyOUFjTHpYSWlrNVFDS2Q4OGtTbVlzMVJVOWRLNUJZR3U2UXc5T1FLWGc?oc=5"
+    },
+    {
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+      "link": "https://www.reuters.com/business/environment/chile-orders-suspension-anglo-americans-los-bronces-copper-mine-over-2026-12-19/",
+      "source": "Reuters",
+      "published": "2026-12-19T17:43:43.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5"
+    },
+    {
+      "title": "Chile halts Anglo American's Los Bronces copper mine for 10 days",
+      "link": "https://mlq.ai/news/chile-halts-anglo-americans-los-bronces-copper-mine-for-10-days/",
+      "source": "MLQ.ai",
+      "published": "2026-12-19T17:18:50.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDhkVWF0UHZjUTlia19DaElDZjZqQWliakRtWjJ0eUpKb3QyTkpzOHpMUUFyQkJEVEFDaFB3SHNKUGJZSUpMdG96VW40d01uRWd0a05ra0hjMXludm9DdlJQanFSeGM0bmVzcGdBTmstRW1nVHFTbWpwTTg5UGhSLVN5b0JvTTlYUVlwVg?oc=5"
+    },
     {
       "title": "What Does Ivanhoe Mines (TSX:IVN) Need To Fix At Kamoa Kakula?",
       "link": "https://simplywall.st/stocks/ca/materials/tsx-ivn/ivanhoe-mines-shares/news/what-does-ivanhoe-mines-tsxivn-need-to-fix-at-kamoa-kakula",
@@ -80,15 +116,6 @@
       "summary": "",
       "image": "https://robinhood.com/api/public/og/event?id=53d238a1-3b59-4436-b817-9c6596cd1f3c",
       "googleLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5"
-    },
-    {
-      "title": "european copper supply shortage 2027 forecast",
-      "link": "https://startupfortune.com/tag/european-copper-supply-shortage-2027-forecast/",
-      "source": "Startup Fortune",
-      "published": "2026-12-19T07:19:03.000Z",
-      "summary": "",
-      "image": "https://startupfortune.com/wp-content/uploads/2026/10/startup_fortune.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakMzRGVjTWVySkY3Z0E4dllFbEh5d2FEWDFzOEczWDZfendJQjhDUEptb0tJV1hhRHhGY3V6dWpmRmhkYU9VejFSbm10RVh5WlZKV2t3STJDUlpVd19MbUUwOVdLeHZKcFMwOHlfRkRzT3Y3VVQ3Q0t1alRHSUlENUQwdw?oc=5"
     },
     {
       "title": "Freeport Indonesia’s Grasberg Mine Recovery: What to Expect in 2027",
@@ -261,11 +288,29 @@
     {
       "title": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking",
       "link": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-18T19:09:37.000Z",
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5"
+    },
+    {
+      "title": "Freeport-McMoRan Inc. (FCX) stock price, news, quote and history",
+      "link": "https://uk.finance.yahoo.com/quote/FCX/latest-news/",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-18T19:00:18.000Z",
+      "summary": "",
+      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82d0IweFplcTJrUlNsREUtMkxodmZnTXZ6bDU1SFE1Y05EODQzc25DOG81cFVUaXZxd1lOMEJpdVhQczNvc09hSVZMaVpRYjhXYURpQWtKQTNqa1Mzclh2cg?oc=5"
+    },
+    {
+      "title": "Copper is on track for a weekly gain as an AI-s...",
+      "link": "https://pluang.com/en/news-feed/harga-tembaga-ditopang-prospek-permintaan-ai",
+      "source": "Pluang",
+      "published": "2026-12-18T17:42:50.000Z",
+      "summary": "",
+      "image": "https://image-cdn.pluang.com/web/news-cards/v2/IDSS/373a03d0c886912314501dc885098e75f28c4af71cccb08d29a43163bf981fa5-en.webp",
+      "googleLink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnJLUEhMSmRFT2Z2Ty1hU0tKQXBqV2lSbnpCSUxjaTBLZlZ1TGcySXZmZ0pLZnBDd3RpUFVlOUgtQUw3LUZ6clVfcDEtN3lCSUloSjhoeXd0aWU2UWFQbFVnaUJrd2laYWRlYWtURk5TMHFvZUNra1lDbm5CVlZFdldR?oc=5"
     },
     {
       "title": "From a One-Year Low to a Bounce, Copper Puts Freeport-McMoRan (NYSE:FCX) and Southern Copper (NYSE:SCCO) in Focus",
@@ -421,6 +466,15 @@
       "googleLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ3VySTBkUGh1WXVsTFMzZXRaUTlqak0tYUozYXQ4cE50Q042ZlFRQkM2NlpLX29JbkZfcmVvVU11ZDhibkppbGt0X3V3dUt3VjlObnNOSG5VQ1FENURrd2RQX1o2WlNTSU4zT0hiampFcFowUWpXaGt5UHYwYWs3dTJNa0dqWmdEVnU1eVk4VFppX2FvN0E4VjNPb0Rsdw?oc=5"
     },
     {
+      "title": "Copper Outlook 2027: Data Centres, Electrification and Mine Supply Shape the Market",
+      "link": "https://kalkine.co.uk/news/general-news/copper-outlook-2027-data-centres-electrification-and-mine-supply-shape-the-market",
+      "source": "kalkine.co.uk",
+      "published": "2026-12-18T13:05:00.000Z",
+      "summary": "",
+      "image": "https://kalkine.co.uk/featured_image/gallery/xlarge/F9(4)_12_18_2026_13_29_20_961234.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnhmcWtNMTZ3TEdJdEUtNWNUYmFjcDFsWUVJUFZKMUQwRzI2X3dSSWFQU0VVUE9JNl9vejJLRDROZUx6Y0cxLTRCVkJuNUJJaUpQcHNaelA2T0NXakQ0dWgtSUJSQUh6YmYycHNqWmRDZDBhNi1MM0tNblJTYzZTczZwb0pYcERoTmY0amZFandBaUs2Y0RoNWMwOElrTGxBZlJSZDFybkZRdGFyR1Y1RTV3MERRRDcwYlBwQW1B?oc=5"
+    },
+    {
       "title": "JP Morgan upgrades Southern Copper to Neutral from Underweight, sets price target at $151",
       "link": "https://www.tradingview.com/news/tradingview:a7e8a3509ae16:0-jp-morgan-upgrades-southern-copper-to-neutral-from-underweight-sets-price-target-at-151/",
       "source": "TradingView",
@@ -492,24 +546,6 @@
       "googleLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vY1VCTGdJOFBGNUJNaXk1eUQ4Nkl5M09panQ4WF9jN0wzMlF1Y3ZWQlgxM2VoNEp6YkRUVGNOcFIyekQ0V0NkcU5pcTlBRUFhclZjOUdn?oc=5"
     },
     {
-      "title": "Smelters Now Pay Miners for Copper as Montana Hunt Heats Up",
-      "link": "https://www.streetwisereports.com/article/2026/12/17/smelters-now-pay-miners-for-copper-as-montana-hunt-heats-up.html",
-      "source": "Streetwise Reports",
-      "published": "2026-12-18T09:40:29.000Z",
-      "summary": "",
-      "image": "https://www.streetwisereports.com/images/smelters-now-pay-miners-for-copper-as-montana-hunt-heats-up.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEFpaWpRWS1lMWNsdUtDdVVWYi0tMTRBdFJ4dHJhemxEc0x4ZVN3YzZYelJNdHRpODkwQ1pWeHFKaDN0Mm41aTdOcWZNZTFiNVZaMDZleGpDeGtJaHhCVjBEbnlRMjZvX3N0dWJBLUM2cHZkVXUxbElZTlloYUcxLV9XZVh2UE9IWkE4Wk4xWE1SMGtMRmFNenZJejlKVnRhOUFvZDFTN0ljNEw2c2JHdlBicjRtdUpI?oc=5"
-    },
-    {
-      "title": "Ankh Resources identifies five potential copper-gold targets beneath cover at Wadi Dara",
-      "link": "https://www.globalminingreview.com/mining/18122026/ankh-resources-identifies-five-potential-copper-gold-targets-beneath-cover-at-wadi-dara/",
-      "source": "Global Mining Review",
-      "published": "2026-12-18T09:09:59.000Z",
-      "summary": "",
-      "image": "https://cdn.prod-pacms.com/global-mining-review/news/1797583534620-AdobeStock_505687440-cropped.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa2oxMVRvR2pFV1lkSHktaHFObU1GSzJYdUpqODRjaGFxZWQ5QktPMUxaRHI5b0Yza2Iza1U2VEx6TVFVYnEtNVZtT2tVN1g5ZnV5c2thVXUySl9UMHFmUndqZjA0MllNTGZrTjNlNWJaa1RrVktGU1JiQ3ZnT1d5bkRVeUtSTTM4TTVtTldHWHZIMjhSNXVFUlpiN0JHMzA3cjN6MjJyZVlOaFlWUHA0NDRDS2tUSGFkOUhnV1ZuMmQzTVdWeVAwTmFfTFJ4VkdidTJ1TEh3?oc=5"
-    },
-    {
       "title": "Atalaya Mining's Copper Test: Can Record EBITDA Outweigh Production Hurdles?",
       "link": "https://kalkine.co.uk/news/mining/atalaya-minings-copper-test-can-record-ebitda-outweigh-production-hurdles",
       "source": "kalkine.co.uk",
@@ -553,42 +589,6 @@
       "summary": "",
       "image": "https://images.cnbctv18.com/uploads/2026/09/1790147565_o1GTvBXC1I-Copperjpg-5NL8tVdwu0.jpg?im=FitAndFill,width=1200,height=675",
       "googleLink": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekdlaUl0WGFHTFB0VTZ5M0RVZDhRUGxoUzJ6eVpyTW53Ty1RbUdZbUtYc2taMTE5dG1xenk3eHhwRFNxT2dkQ1BhaUJjOVJnYXprdnA0SURKSjlvS2xtZ0NQNmlPMmUwLTQxbnNjWV9udXc2YUVGa2s0QzVQVjd1T1Nla2lKSV9jSXZiSThnSUhPVHFwT3FHZnlLNU4wUGppVXpLNDFDN3hEN0NCZjUwdjBzOXhkTzDSAbwBQVVfeXFMT0RNeFIzTlRwUFFtSDRXbTUxVWVYUm9TLWxOSFRreHVEcE1jWDZ3WGt3dF9xbFpqYmZ2V05lYjAyR1gtQ2VqWlNpUE0yNGdDOXloaGpzZmFfZGRZeFZvZWFKYzNvYk5USzJpQ3JGSXowdHJNdl96VzNfWnU5VFBlX1hfUlNxYWExRjVlMGlySzN5SmhBcVQ5VHp0Vi1RV0FsVVo4Y29PeEx6cVo2RU1XU293Yy1sSFpOUWctUmU?oc=5"
-    },
-    {
-      "title": "Copper futures fall on muted demand",
-      "link": "https://www.dailyexcelsior.com/copper-futures-fall-on-muted-demand/",
-      "source": "Daily Excelsior",
-      "published": "2026-12-18T06:32:34.000Z",
-      "summary": "",
-      "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWQwMThhMTMwLWZhYWMtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-      "googleLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OODJibGQydU1qckJPOHNfZGhQLURoTko3bzZuUjZsWGQ2MmtsWkIxNThJdXVsRmt0WUk4UmJfMlRkcHdLOVRadVhWQ0ZNa0FiTlRoMnc0aWJ5eWZJdVhBeExZT1VrZnp4ZDdEcmpVZlF3Q1VGQ1HSAXpBVV95cUxPTmZBWnF1QnBBd2wwTVZfb0h5cHR2R29mcUxHSFIwRzNMR0VDbmRDNFFiWHN0dlh0Q2dEbG9LUWNFWUxCRXRla0tPNVhSdFpvZlh6ZlFEU1ZfUHp0dXRkUG5mbWxXZXlvYXB2aU9FSUVGb3dXaDZacklEQQ?oc=5"
-    },
-    {
-      "title": "BOCI Downgrades CN Copper Sector to Neutral; Copper Prices Estimated Declining from Next Yr",
-      "link": "https://www.aastocks.com/en/stocks/news/aafn-news/NOW.1560359/1",
-      "source": "AAstocks",
-      "published": "2026-12-18T06:28:00.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxR0Rrb1Jvd3JzSTgwbnpvRHhMSExMTnp2U1VvTGV1YVlyNndEa0I5cXROOXYydlZKbGtVUWh2MnNjd1hZQmdOZmdSSGNvN2llUGFFelpMODRGS1h2UzZoenlZWEg5aDN6UDk5RTdXYjM?oc=5"
-    },
-    {
-      "title": "Copper drifts lower in London but set to end week flat",
-      "link": "https://www.brecorder.com/news/amp/40454239",
-      "source": "Business Recorder",
-      "published": "2026-12-18T06:15:29.000Z",
-      "summary": "",
-      "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QSUhjRi1NRnhpMmxMdzZjMHJkbWJLbUF5T0hKdlVXTzBCU1pzbmJrSDJwSzFFUUhib2dhT0x2Rk5iMEluX0dsd1JWN28zUjZvLWhGbXFB0gFWQVVfeXFMTlBJSGNGLU1GeGkybEx3NmMwcmRtYkttQXlPSEp2VVdPMEJTWnNuYmtIMnBLMUVRSGJvZ2FPTHZGTmIwSW5fR2x3UlY3bzNSNm8taEZtcUE?oc=5"
-    },
-    {
-      "title": "Copper Ended A Whipsaw Week Nearly Flat",
-      "link": "https://finimize.com/content/copper-ended-a-whipsaw-week-nearly-flat",
-      "source": "Finimize",
-      "published": "2026-12-18T04:33:03.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DMlJ3TDN3VEdSZTFZMWlmb0UwaEVFVHBiVThqQ0ZDNkVjbmNjTFVpRjgtYUJSMlhKcUhHUU51TEFVa2RYSnl2b1pnV1ozbEdkbHdRblBvbm1iYzJZWmwxbFNCSFJoOWNDYkxiaWZKMm8zSnJRdjZr?oc=5"
     }
   ]
 }
