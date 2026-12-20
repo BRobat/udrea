@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:11:27.557Z",
+  "generatedAt": "2026-12-20T05:18:37.969Z",
   "stale": false,
   "comex": {
     "symbol": "HG=F",
@@ -7,9 +7,9 @@
     "currency": "USD",
     "unit": "lb",
     "price": 5.45,
-    "previousClose": 5.235,
-    "change": 0.215,
-    "changePct": 4.11,
+    "previousClose": 5.244,
+    "change": 0.206,
+    "changePct": 3.93,
     "marketTime": "2026-12-18T21:59:45.000Z"
   },
   "conversions": {
