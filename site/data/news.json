@@ -1,67 +1,390 @@
 {
-  "generatedAt": "2026-12-21T05:54:21.590Z",
+  "generatedAt": "2026-12-21T17:59:14.569Z",
   "count": 60,
   "sources": [
-    "Aktualita.co",
     "Al Jazeera",
-    "BBC",
-    "Barchart.com",
+    "Arab News PK",
     "BigGo Finance",
-    "Britannica",
+    "Bloomberg.com",
+    "Business Insider Africa",
     "Business Recorder",
+    "ChemAnalyst",
     "CoinCodex",
     "Coinpaper",
-    "Crude Oil Prices Today | OilPrice.com",
-    "DW.com",
-    "Databoks",
-    "Dosya Haber",
     "Economies.com",
-    "France 24",
-    "GuruFocus",
+    "Electric Vehicles",
+    "Evertiq",
+    "FXEmpire",
+    "Financial Times",
+    "Finimize",
     "IndexBox",
+    "India Today",
+    "Indiablooms",
+    "Investify",
     "Investing News Network",
     "Investing.com India",
     "Kalkine Media",
+    "Kotak Neo",
+    "LatinAmerican Post",
     "London Insider",
     "MINING.COM",
-    "MLQ.ai",
-    "MedyaPress",
+    "Mining News Net",
     "Mining.com.au",
-    "MiningMX",
-    "Moneycontrol.com",
+    "Moneyweb",
     "Morocco News",
     "NewsBytes",
-    "NewsDrum",
+    "Nikkei Asia",
     "Pluang",
-    "PrimeXBT",
-    "Robinhood",
-    "Seeking Alpha",
+    "Proactive",
+    "Securities.io",
     "Semafor",
+    "Shanghai Metals Market",
     "Simply Wall St",
-    "Startup Fortune",
-    "Superpower Daily",
-    "The Edge Malaysia",
+    "Sunsirs",
     "The European Business Review",
     "The Northern Miner",
     "Toronto Star",
-    "Traders Union",
     "TradingView",
-    "Univest",
-    "WorldAtlas",
-    "Yahoo! Finance Canada",
-    "gadget.qoo10.co.id",
+    "VC Magazin",
+    "WSJ",
+    "XTB.com",
+    "Yahoo Finance Singapore",
     "investingLive",
-    "kalkine.ca"
+    "kalkine.ca",
+    "kalkine.co.uk"
   ],
   "articles": [
     {
-      "title": "Copper extends rebound on weaker dollar and supply disruptions",
-      "link": "https://theedgemalaysia.com/node/830495",
-      "source": "The Edge Malaysia",
-      "published": "2026-12-21T05:08:42.000Z",
+      "title": "AI’s Next Bottleneck Could Be Copper, Not Electricity",
+      "link": "https://www.securities.io/ai-copper-demand/",
+      "source": "Securities.io",
+      "published": "2026-12-21T17:44:35.000Z",
       "summary": "",
-      "image": "https://assets.theedgemarkets.com/20260512_copper_20260512135339_Bloomberg_3.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlQzRNOG9FRzkxaXJoRGV5ay1DZXVhUjlSRHFiTzNZR2VybUVjV1BFVTIwOU5mazJRRHBnMHg0LWRKWmlSdHBwMVJSc3RrMV9u?oc=5"
+      "image": "https://www.securities.io/wp-content/uploads/2026/12/5aa8068e-550b-4d0e-9c06-c233b06adfd9.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoVVRoc21uMzNhUW5qX25jWHE2cGxlbEJNc3hjS0xBc3FRTmpUUFpqWWdzSHdfMWNIYlc5RVNHaE1PX2NmN1VlQjZfU3Z5UkRvX0JvbENR?oc=5"
+    },
+    {
+      "title": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago",
+      "link": "https://latinamericanpost.com/business-and-finance/chile-shut-down-a-copper-mine-the-spill-kept-flowing-toward-santiago/",
+      "source": "LatinAmerican Post",
+      "published": "2026-12-21T16:38:27.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFRmMkRzX1FyQnhsNjdFM0ZEc25TS0YyQWZXSGdRYU5HQWw2a1ROQml5ZkdVUVV4S0EwbzFMWnlyQUQxVWx5ZlBIVllfRHVwTEhDU0lvdGVEa3R1WFJ1N1NvbXp0cllmdlYxcVliYkZiY0RYZHRXOUpjZVF6YnlSRUlrbXhadzJoMzdtR3BVMGllRFQwMVB3VE85a1MzVmx6VE5HNURpTG9yYzFBVHh5Zml4dWNJTmU3T1B2Sg?oc=5"
+    },
+    {
+      "title": "Copper prices caught in tug of war between AI jitters and tight supply",
+      "link": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
+      "source": "Nikkei Asia",
+      "published": "2026-12-21T16:24:00.000Z",
+      "summary": "",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F0%2F1%2F5%2F13635101-2-eng-GB%2Fddd21e6ab267-photo_SXM2026121700007111.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+      "googleLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmRaN3RPaFZnb1lRNnRORTV6a3MxZjdIejNOS25fOEx3Mkg2ZHRZYjdLalV3V1k0Nno5X2hjX1M5Y1VGaTlhUVN6LXduOU9rQVpQcTc5WGlJS3ZXQ3ktNFdfZGtTWGRPTDY1MTdsVWl1b3gtb3lMMFo2Nm9vR1AyN2tBaGI3NEhWdkNoNF9qcHY2bDNjQ3M1NGVKQlo5eGhXX3p0M25oY2M0MmRRbjhydDJuZURiYXp2Vy05aDlISFA?oc=5"
+    },
+    {
+      "title": "Jindal Group keen to invest in Afghanistan's copper mines, says Taliban minister",
+      "link": "https://www.indiatoday.in/amp/business/story/jindal-group-afghanistan-copper-mining-investment-kabul-talks-3066198-2026-12-21",
+      "source": "India Today",
+      "published": "2026-12-21T16:23:50.000Z",
+      "summary": "",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/jindal-group-214018216-16x9_0.png?VersionId=r5YMpZG.fwqjp1fA28GwRmzA6PI2Todg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVg4MGw0OWpGdHVHb2MzZndiRUJWQjJIVU4tcVN6N01qM2RGdlNMa1l5SmRqRmdJUEgxUVVuMHdMcVRKLU9qdUtqaVhDb0ZPMV84b0tzN0xjY2hIazdrRGtodGV0SnNUa1Ryd0tiMDVVaEtmUUNJOUQ4Q244X2paODRoRi14Nm9KcGpZbU5hdUVhZk9BeXpJMFJYS2hGNkNWMnpZdXpfWFJZMFFGS1h5QW5nY0dYc0EzVGg1TjZrYmpmRDjSAcMBQVVfeXFMTlFYODBsNDlqRnR1R29jM2Z3YkVCVkIySFVOLXFTejdNajNkRnZTTGtZeUpkakZnSVBIMVFVbjB3THFUSi1PanVLamlYQ29GTzFfOG9LczdMY2NoSGs3a0RraHRldEpzVGtUcndLYjA1VWhLZlFDSTlEOENuOF9qWjg0aEYteDZvSnBqWW1OYXVFYWZPQXl6STBSWEtoRjZDVjJ6WXV6X1hSWTBRRktYeUFuZ2NHWHNBM1RoNU42a2JqZkQ4?oc=5"
+    },
+    {
+      "title": "Stellantis Exits EV Copper Bet, Sells McEwen Stake to Rio Tinto for $228M",
+      "link": "https://eletric-vehicles.com/stellantis/stellantis-exits-ev-copper-bet-sells-mcewen-stake-to-rio-tinto-for-228m/",
+      "source": "Electric Vehicles",
+      "published": "2026-12-21T16:15:00.000Z",
+      "summary": "",
+      "image": "https://eletric-vehicles.com/wp-content/uploads/2026/02/WAPPacifica2_converted.webp",
+      "googleLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMC1uaEdJSEJ4LTZSeXpDaWtJc0U4SEdMOThHTHhsemJmZnFIQXRHT21jZVNXWVc2aXR2TTZaQmtubUhkRWdLNjVWcUtxOHpJVXRnMjJNeGlrSEotWlJaUXNpSy0zejZtM0JXOWsydTVyblhhVHBMc0IzZHgxd0p1dEFDMzVYUXJTdTdaYXN0eDV3TkljTWRfd2NNZ1VpOWFXTFpBd3VLZ254V3o2dGpjc2hB?oc=5"
+    },
+    {
+      "title": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership",
+      "link": "https://www.vc-magazin.de/blog/2026/12/21/nuclidium-and-siemens-healthineers-establish-copper-61-supply-partnership/",
+      "source": "VC Magazin",
+      "published": "2026-12-21T15:38:20.000Z",
+      "summary": "",
+      "image": "https://www.vc-magazin.de/wp-content/uploads/2026/06/L2-Leila-Jaafar-Nuclidium-V2.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM05VRVZfWUt0M1hOeWZ1Vl9haGk0QnFpSmRjbjM1WjBpUGkxQ2tXSEhIUVVpVG9ibzQxSGd1dDh6blNVVlBCamxWdkRtVHdVQkxkNW40MjhhOHFZZlpBLW1zNWJTOFpYMXRpY0VCX0lBQ3FZRUtLb0FjdG10UEwxeVpMbm9wYmtUcWxHanJaSmd0MWExMEpxazBGandscGl6VWZ3c25fMXcyN0xqMHEwLUljQ083clk?oc=5"
+    },
+    {
+      "title": "Chart of the Day: Copper rebounds from a 2026 low (21.12.2026)",
+      "link": "https://www.xtb.com/int/market-analysis/news-and-research/chart-of-the-day-copper-rebounds-from-a-2026-low-21-12-2026",
+      "source": "XTB.com",
+      "published": "2026-12-21T15:24:43.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcXpiYUZQbXU5ZE9tYU1abUVQYUZCbFVfVmxxOEUtSkx6ckhwbS16a0RER291RWJFaTh2TzA1cXU4Sy1PY3FDd2RkZjdMVGN5NXRTU19SYTBLbHM3MGVsZmpoRk4zeHVBalBSQWlLS0NfaFdfbS1JamNiRUFXSDYyaFBLT3RVLV9abGFEdFkzQ2xwS0pYRFZNZmxsX0NTemlqWEJnMXMxRlZxT3FJSEJ4TEJEOGtRcG9u?oc=5"
+    },
+    {
+      "title": "Ero Copper faces extended Brazil mine shutdown",
+      "link": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
+      "source": "The Northern Miner",
+      "published": "2026-12-21T15:15:25.000Z",
+      "summary": "",
+      "image": "https://www.northernminer.com/wp-content/uploads/2026/11/Screenshot-2026-11-27-at-9.56.08-AM.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenM1S2lWQ25tRXM5QWo1SE5LMWJ0bFpmT1F1ejFaWFRfVVo4Y3NTRUdVamxoc2hRMUJxT3FKQ3k0WUM4NEVsRzQ4THJIU002OXY4MW0tY3dMRmFSVmdxb28ydUJPbDU1Yndmbno2MldUWW14bWNZQS1MQnBXT1ZuMEZCNWZFUko0X1FRUHJWb0VoVmxhNFY0aw?oc=5"
+    },
+    {
+      "title": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
+      "link": "https://sg.finance.yahoo.com/news/mcewen-copper-rio-tinto-increases-141200028.html",
+      "source": "Yahoo Finance Singapore",
+      "published": "2026-12-21T14:12:00.000Z",
+      "summary": "",
+      "image": "https://s.yimg.com/lo/mysterio/api/c96a9495457224b580460497b74e4f807e5d4a09aed0257f1b798815e04b50cf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F738de4f5bd06005b299565185ad7de57.jpg_up.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDNoWVRqbU9MZVJVRzROLVhnYVVrak9Wd3JUUm9oWjBVTExfQUI4QklpRzU0V0FUeF9sbDhnbHE4bnVwSmc3YkFuT0Z1QnBRMkw5bUZmRHJnOHZXS19wRjBIOGFTenVvTFlTRjNTZmd6WDI0N3p1SU53cHAtQUFRckl3V2tYZklNUFE?oc=5"
+    },
+    {
+      "title": "Metals Weekly Roundup: Aluminium Slumps on Rising Supply, Copper Rebounds on Export Disruptions; Zinc and Tin Gain",
+      "link": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/metals-weekly-roundup-aluminium-slumps-on-rising-supply-46037",
+      "source": "ChemAnalyst",
+      "published": "2026-12-21T13:17:53.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFZJU1NQeDdqMk5SYU9LcWtRbXd0QTViQVBmV1d6a0ZmNzJyUFFJVW9Gc3FBSFZGbzF1Vjh3N1NONmVIc3k3TEpFcDR3N1c4SjZFSmV3Uk5VMjJxZGszTWpHajliTzBSdld3WGFOOUhJNnh5dW02RzZkUXpWSTVSbVgzMjRzUkpBcldtMVJqNTkwQks0TXNONFJ5ZVE2R0tnQk9ZeGxMMlRxek1FZmxUdTU4ZFo?oc=5"
+    },
+    {
+      "title": "Tintina Mines Surges as Dos Amigos Copper-Gold Project Fuels Investor Optimism",
+      "link": "https://kalkine.ca/news/mining/tintina-mines-surges-as-dos-amigos-copper-gold-project-fuels-investor-optimism",
+      "source": "kalkine.ca",
+      "published": "2026-12-21T12:36:00.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ0xWaWNuR01WUE1ZdVVLQ1cyQU5pVTN1SXBUckhHUGh6ZlpaTnRfNTNlbU5KVEV4NnlDQjFBSWNjMmV2ei04NEpoaXdQd3hkMmpUOE01blNpQ3JOZmducXY2dS1MbnVaV2NHVlY2LXRnRHFNX3pXcGhXd1ZRQk5iU0R1bmQ2blZ6bFdpTXVGaDJqMnB5NVBaTnVxYm85eTZoQllWVDRKVW5CUVRLQ0E?oc=5"
+    },
+    {
+      "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
+      "source": "Bloomberg.com",
+      "published": "2026-12-21T12:35:49.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5"
+    },
+    {
+      "title": "Copper Price Volatility Returns as LME Traders Weigh Inventories, AI Demand and the Dollar",
+      "link": "https://kalkine.co.uk/news/general-news/copper-price-volatility-returns-as-lme-traders-weigh-inventories-ai-demand-and-the-dollar",
+      "source": "kalkine.co.uk",
+      "published": "2026-12-21T11:11:00.000Z",
+      "summary": "",
+      "image": "https://kalkine.co.uk/featured_image/gallery/xlarge/Houseoldincome_12_21_2026_11_17_37_001736.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcWk4dVduZW9DQ05Ic3JITWw2eG93SFRxRUtIcEZ2dnlPb0p1emJmX3RhVWRhSXhVRFAyQ0xway1QLWMxeUZFVUJlNnkxWnpSaHh3ZDdQWDRIUV9Rb2JaYThQcnBOM1RzYUlVemgtNGtEYkYxU1NSbjZrSlV2YlZ0VERxeFIwU2JRamNsOXh5Njg2Q1Y4MU5Cbm1IRXUwNkJIckU4VFMtM0VqQzNTeUZJdG9ZdjZZVmRPcks2dzliWXFnb202VERuUQ?oc=5"
+    },
+    {
+      "title": "Copper Climbed After Chile Shut A Key Mine",
+      "link": "https://finimize.com/content/copper-climbed-after-chile-shut-a-key-mine",
+      "source": "Finimize",
+      "published": "2026-12-21T11:10:27.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KaE00M1FOa0tkM2R5R0laNTRTSWx5QU43dDZrRzVmRGxLeFNaZUhWekRveGV3MUlGRGtuT3FadGVsMV9rQWcxTDhoWVJGMDdrQnRqY3RlbVMtNlpXQnlJMkIzSGdEckRXa0JHSGdDcEwwTVk2dVBIUXpPRQ?oc=5"
+    },
+    {
+      "title": "Copper drifts higher on suspension of Chilean mine and weaker dollar",
+      "link": "https://www.brecorder.com/news/amp/40454624",
+      "source": "Business Recorder",
+      "published": "2026-12-21T11:01:59.000Z",
+      "summary": "",
+      "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEdmE3bi1rbHFLVVBpRVV3YzhqaDI3T29pdFlvbDYweWZzYmMzUDZrT09zXzU1bzRBV29LLU9jY25iZGJrTDJ4M2VBczk2cnMyVzlMVm1R0gFWQVVfeXFMUER2YTduLWtscUtVUGlFVXdjOGpoMjdPb2l0WW9sNjB5ZnNiYzNQNmtPT3NfNTVvNEFXb0stT2NjbmJkYmtMMngzZUFzOTZyczJXOUxWbVE?oc=5"
+    },
+    {
+      "title": "Canadian giant Barrick declares force majeure at Reko Diq copper-gold mine in Pakistan",
+      "link": "https://www.arabnews.pk/pakistan/canadian-giant-barrick-declares-force-majeure-at-reko-diq-copper-gold-mine-in-pakistan-3010643",
+      "source": "Arab News PK",
+      "published": "2026-12-21T10:50:21.000Z",
+      "summary": "",
+      "image": "https://assets.maestronewsroom.com/media/5dd7c4a4-a961-498c-8029-59f9255b4c95/proxies/4d4449e0-1230-4ec0-8d91-9fedd5f54ea1.webp",
+      "googleLink": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUdnYTZKZkVvdnNkT0ZqYzlkVTEwUFU5al9STnFYQXhiYWRYcHg1ZEVyb3JtcWFTQkFobkFpSXZxQnZyVEJUSXJyNy1idVNtT2JyWDdJMDFrNURoQjh2dkJBbVZFZTAyVF80eTdISHlIamRUbHphelVmSGpFVWFNREUwVFVFM3c4MURSQkZKU2xqdm5tQW9xYTd0UXJJYl9PYy1sQlJELWx3b3ZxYlF1SFNZN0dfUGtMVi12T2hmMEd5cU1nOXc?oc=5"
+    },
+    {
+      "title": "Anglo slumps after Chile copper mine ordered to shut over spill",
+      "link": "https://www.moneyweb.co.za/mineweb/anglo-slumps-after-chile-copper-mine-ordered-to-shut-over-spill/",
+      "source": "Moneyweb",
+      "published": "2026-12-21T10:46:09.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0trWUh4NDlGUFNEeDU2NWdTTm9JZ1Jyekk0ZHA3ZjlGNVliSWZ0N2FFNmlsU28xelA1TE5kdTUxWDdtSkh1MHVzaWI3dzgyenQ3bXJ2eGZwdFU3elpKOGtqekxqNnN1T3VXTENiS1A0YzcwcFJlQXJJbksybUU1QndzYjhMTGZLdWhiY3JHUTlBekQxTDFwcjhvYUF3LUNM?oc=5"
+    },
+    {
+      "title": "Luca Mining Corp. (TSXV:LUCA) Withdraws Cozamin Copper-Silver Forecasts After BCSC Review, Targets Technical Report by March 2027",
+      "link": "https://kalkine.ca/news/mining/luca-mining-corp-tsxvluca-withdraws-cozamin-copper-silver-forecasts-after-bcsc-review-targets-technical-report-by-march-2027",
+      "source": "kalkine.ca",
+      "published": "2026-12-21T10:33:00.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaTR0azdyRlhDUkhKY0pZQXhMcE4xVDF6WGVmVmZ1RlRrYktJVjNfSUZkUkNXZGl2d2tiOWtyRTlXZy1NNVludlZLOGFhTllFeXNzSGRYbGRnd0Y4YS1lNU4wcmFnRkdNbmZBWXhKM1FBZTFwVWdPSTRJREdYQ3VhZGt1Zk9HaEpUZ0RmeE5saW9vaGFWN2w3OWVTRWxNX0I1OWtvdE9ZNktVQ21MeFdseVhJX0VUbGRXRjNtVk4zcWU3aFc1VWtMT1NhQUw2U2ZjSFpmbWttcjBwVDNnMkgwb1JUdlFFOC1LWHNN?oc=5"
+    },
+    {
+      "title": "Copper Road Resources Announces Changes to Its Board of Directors",
+      "link": "https://investingnews.com/copper-road-resources-announces-changes-to-its-board-of-directors/",
+      "source": "Investing News Network",
+      "published": "2026-12-21T10:00:00.000Z",
+      "summary": "Copper Road Resources Inc. (TSX-V: CRD) (\"Copper Road\" or the \"Company\") announces the retirement of Mr. Eric Szustak, CPA, from its Board of Directors, effective December 19, 2026, and is pleased to announce the appointment of Ms. Ashley Nadon, CPA, as a…",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTg5OTY3NyM4MDI2Mzk4IzIwOTM4OTE="
+    },
+    {
+      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published": "2026-12-21T09:23:21.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFoTVBXSVhpc0ZQRkdkZUpsMWNNSFhvMzR0NnBNaWpieVNETE1qX0pqRlU2M0pGNHpfZkQtNEplWVl6WWVIbnhVU2c1WEN1T3hIQkJFcE9YWWtjTE9KT1FGWkc3SVRwTS1mTWo5cXp1Y2RDTkJtOHRrSG5VdXM4emwtQXc?oc=5"
+    },
+    {
+      "title": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold",
+      "link": "https://africa.businessinsider.com/local/markets/as-us-weighs-military-action-against-chinas-ally-cuba-it-receives-12000-tonnes-of/3nc6dyf",
+      "source": "Business Insider Africa",
+      "published": "2026-12-21T09:19:52.000Z",
+      "summary": "",
+      "image": "https://ocdn.eu/pulscms-transforms/1/FMEktkpTURBXy81NDdjZjkwNTUzZmRiZTk4NTUzYjU3ODkyYTZhMDhhZC5qcGeSlQMAH80MwM0HLJMFzQSwzQJ2",
+      "googleLink": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODQydlFHY19neHJQdTE1R0dFSUIxQTNpZVFZMjBYa1N2Smh1LUVZWjNmRDd4TDZhVndzRWJkSVJQc2pfOFBYRG5iRFRXUmVqTTRzaThGYVFNRWpZSmVRSkhsVVFFYTFXQ2habmxfNkpZQnBJYW5EenY1MFQwVlo0RkRGQzYzTHUwV3FxWkl6amh3MDhId0JxSjhhc1Rqc016cFdtSEZkSWEzUF9OcVRMYmZyamhheXg5QVhGUUl6eHA3WjdNNTdYNVZyNlQtWGtEU0ZVZA?oc=5"
+    },
+    {
+      "title": "Copper-Zinc Reforming Catalysts Market Demand Rises Toward 2035 as Hydrogen Output Expands",
+      "link": "https://www.indexbox.io/blog/copper-zinc-reforming-catalysts-market-demand-rises-toward-2035-as-hydrogen-output-expands/",
+      "source": "IndexBox",
+      "published": "2026-12-21T09:16:14.000Z",
+      "summary": "",
+      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-copper-zinc-reforming-catalysts-market-analysis-forecast-size-trends-and-insights-1797844663.webp",
+      "googleLink": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjM4UkM4X2VpT0J5Y0p4NHpVeEZ3M3ZwZllsY2VCdHptbXd2YXlYRlNFOFVhcS13V1o2QlNNRlRPNlBGRS1YYTFLT2dpZHVrRWZIUi1HaFZma29qNjYwNV9PajY3VERsdU5KeDBEMGFyQ0JGaUIwb2U2YVRFYkVTa09INFowMGxSVE43SFRYV3lRNlJ6XzBMa1lGMXZoREZTRHhTOEJkSmJJV21SMUF5aVl5OFdvbVE3RjBzYQ?oc=5"
+    },
+    {
+      "title": "Glencore: Copper Ambitions Meet AI Demand — Is a New Growth Cycle Taking Shape?",
+      "link": "https://kalkine.co.uk/report/glencore-copper-ambitions-meet-ai-demand-is-a-new-growth-cycle-taking-shape/",
+      "source": "kalkine.co.uk",
+      "published": "2026-12-21T09:15:00.000Z",
+      "summary": "",
+      "image": "https://kalkine.co.uk/static/assets/img/default-reports/kalin.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXZZdl9fODI5T1F2bExrYUlWYmgwV1djR0VDSVU5Wl9iYklBNk82VlhOeFVNM0RnTWo2Y0VTUTE1anNyR09tOEpzUGJJelNVTjhYelJxdVBpcFdERXFlNjV0OFA3Y2Jab2haVUFQaDdyWVNFM1pjUmlTUUVMVnFDSWhQUlhFOUJNMF9STzBtd2tnc2hBR3BudkdJU2h1aVlNTm9wV093dDY?oc=5"
+    },
+    {
+      "title": "Copper Demand: Electrification and Data Centres Meet Cyclical Industrial Risks",
+      "link": "https://kalkine.co.uk/news/economic-news/copper-demand-electrification-and-data-centres-meet-cyclical-industrial-risks",
+      "source": "kalkine.co.uk",
+      "published": "2026-12-21T09:03:00.000Z",
+      "summary": "",
+      "image": "https://kalkine.co.uk/featured_image/gallery/xlarge/shutterstock_1350943811_12_21_2026_09_07_50_313870.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzJsUXhaWjBETjhLTy1CeTJBV3BKYzhPQmV6bWktX1BLQzFaTUpNQkhnUXZkV09oOTJsSXNoNUhkLUFFbmoyVWFKcWM3Rk5VZ1BQTUpDSU5pQTRsNjNpQkZyTEN0MXpkMENEU0ZVVzREVGRFTGxHTUl4eTJNOF82TFBjaDl6ajFtRUNNY2ZZcW1LZ0x3YjdPa180bUZLM2pIa1FKbjZId1BFZk5WRi1hd2xJclVlejBrd2c?oc=5"
+    },
+    {
+      "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+      "link": "https://coincodex.com/commodity/copper/price-prediction/",
+      "source": "CoinCodex",
+      "published": "2026-12-21T08:43:51.000Z",
+      "summary": "",
+      "image": "https://imagecodex.com/v1/media/417bb76f-e4ee-401d-9344-6da32767d18c.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5"
+    },
+    {
+      "title": "Adani's big Chile push: Kutch Copper signs strategic deal with Codelco for major mining project",
+      "link": "https://www.indiablooms.com/finance/adanis-big-chile-push-kutch-copper-signs-strategic-deal-with-codelco-for-major-mining-project/details",
+      "source": "Indiablooms",
+      "published": "2026-12-21T08:17:05.000Z",
+      "summary": "",
+      "image": "https://www.indiablooms.com/storage/assets/n/2026/17978410251050912673.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTNSSWk5clJfSFdfMGVCeTVuU2UzNmVoTThWZVZheGhxR2ZfMXpMeVNZajJoWElfR2lrTVZuMGEzQktIV2ZvQl9JVUZtUlBqYTJiX3EtZUcxTVNta3FnY3drbUR3UXNqTFplb0xaRUtTbnhuY2d4TlgxaE16T0xxdThDMV93T1ppdFVtTC10OG14cTkwV2swdDdBMUpxSFRiYTNyakZUR1VLVXdrUDh0dEgwVElSelo0cHNFbzREQ1U2TUZtZmczay14U0Z1QTI2LVpz?oc=5"
+    },
+    {
+      "title": "Copper prices rise above USD 12,000 amid supply concerns in Chile",
+      "link": "https://evertiq.com/design/2026-12-21-copper-prices-rise-above-usd-12000-amid-supply-concerns-in-chile",
+      "source": "Evertiq",
+      "published": "2026-12-21T08:15:00.000Z",
+      "summary": "",
+      "image": "https://evertiq.com/nimg/Text_Images/Evertiq_Copper-cropped.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVlFTUZVRzNmTFAyQno1WWdyTU9SRG9FWUN2Q2RvWFczNlVkbl8xblBoTGNub1ZKR0FnX0Q1em04RHI0S1dKZllUenZOemJRQ1RSMjFMYmszZ2hhZFZhRl9tMlppeEszNWtPRGk3MGhHYmFjMHNGMW1EaXB0Q3EwQm9GSlNBaUpCWEw2Qlp6U2xtYzY0bjd1aVNEYlNGN3lPcEpKUg?oc=5"
+    },
+    {
+      "title": "LG Electronics India Share Price Falls Nearly 8% as Copper Prices Rise; Biggest Intraday Fall Since Listing",
+      "link": "https://www.kotakneo.com/news/stocks/lg-electronics-india-share-price-falls-nearly-8-percent-as-copper-prices-rise-biggest-intraday-fall-since-listing/",
+      "source": "Kotak Neo",
+      "published": "2026-12-21T08:04:45.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkVySHZUSWZTWGZua3RHWTVCZVM5UFFFZmxEMU9FS05sNDUxU2o5QlpadDFQTmRIcGdnNjBUNFY0TzZSdHI1S0JURUFGMFR1SUtNRDE4cUh4cXpLNE8yVGFVbUxMbVp1dzBpVDRSMVppT2tNNkVZYnB5V3VTNk1WZnZoYWtUbDRRMjdXcHdWZkVCazdxZHpuMkN3SEpzX3ZsSE5VRktRTEZsWEFzbk1iQWxnbXZYUG05YVJtOV85d1RvWVU3LTZEd1NDd1lYY1NBd3Y1WkxvN2ktNDdmTHJyNEpVSE9qQQ?oc=5"
+    },
+    {
+      "title": "Anglo American suspends Chilean copper mine after further river discharge",
+      "link": "https://www.proactiveinvestors.com/companies/news/1103880/anglo-american-suspends-chilean-copper-mine-after-further-river-discharge-1103880.html",
+      "source": "Proactive",
+      "published": "2026-12-21T07:55:00.000Z",
+      "summary": "",
+      "image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC8yMDIyLTA1LTIwLTEwLTI1LTExLTU2Nzg3ZDM5YmFhZTBiNTAxYmMwZjllODM2YTBjOTQ2XzZiMjhkYzg4MWE5MDIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwLCJoZWlnaHQiOjYzMCwiZml0IjoiY292ZXIifX19",
+      "googleLink": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdVBCVGYzNkpqc25zZ0RlWFIwU0xHczVsRDdJbGxCcHAwM3dzQW1qRGhTTkZBWmh2Rm5QS0ZTb1pUc3lSZ3d2dlNfbEJTXzZ1Zlg3VlQ0c1NzcmVSODh0Nk5WOVhXUHhubF8walVPVkNOM1hjQjYxWlN2NjN3NzdSYmJCY0gwMTY5bkh3LU52MS1Yb01IdmE1ZzBON3ZvXzlNSlVod29CVGRTY0JmR2phQm9BMEFqTExVT2lYVWRKdWFLNzVKLTNWcjNuTWtqN3JpaVJJX3c0WXlTcHpD?oc=5"
+    },
+    {
+      "title": "AI Boom Fades, Weighing on Copper Prices; Goldman Sachs Says Gold Outlook Hinges on Fed Rate-Hike Pace",
+      "link": "https://finance.biggo.com/news/7bb04d0a-58cd-4c5d-ac13-5d2e1a70290b",
+      "source": "BigGo Finance",
+      "published": "2026-12-21T07:55:00.000Z",
+      "summary": "",
+      "image": "https://img.biggo.com/f9YuQtJdUdtTBfOonqA2D9P8jFBaVTF7cSYfaJUC-78/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzdiYjA0ZDBhLTU4Y2QtNGM1ZC1hYzEzLTVkMmUxYTcwMjkwYl8xNzk3ODQwMTk5X2RlZmF1bHQuanBn.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UUWRrcjJ5WFVCLV9aVUxMdHotWUVSd1RDdjRiUU9nU29yMUlOeFJodFcyRm91dVAtbnRlYU45NDE4bGtTY2dCcGQzYUhQaHExSF8wclJiamI4Y19UQ1BJNzltOFJWRDZJVEo4VGJGWXZ4M1RVeXc?oc=5"
+    },
+    {
+      "title": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill",
+      "link": "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab",
+      "source": "WSJ",
+      "published": "2026-12-21T07:49:00.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMkZTaXhlTTN4ald6WGF4b2liOWxGT2Rubjhoa1RjaTlHTVJqaHAwaWZ0dlRLTjFOZ0hqaU1zSG5ZcVp2Z3FvUDJfQmNsbGVqMENwZEw4WGlRMzMyWjcxckd4S3Y3SFBKaGphajBYMzFwZ1hEdGpaN3E0cFN4aTRDN3lSQ3k0c1hTSkY0cXBFRTg3WUo5R2c0eDZvTnZmVE1HcVJnVVNrRkZFUHlTYzhZSDM1Z2cyblZ0Yk5N?oc=5"
+    },
+    {
+      "title": "Low Inventories and Production Cuts Provided a Support, Fueling a Rebound in Copper Prices",
+      "link": "https://www.sunsirs.com/uk/detail_news-38624.html",
+      "source": "Sunsirs",
+      "published": "2026-12-21T07:42:28.000Z",
+      "summary": "",
+      "image": "https://img.100ppi.com/sunsirs_news/2026/12/21/262be7179ac967ca16e0b4005978aa69.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rQVM5eUI0clU2aEo2WGZsQjZxemM5TW1oaTNIWWtfb25hYWxZZDFTemVya1piZzhobjl6S2xPTUUxazNZa1hlZk1tck9KSHhiSl9yZC1TcDdkLTNBOWc?oc=5"
+    },
+    {
+      "title": "Copper’s Outlook Hinges on Electrification, China and Mine Supply",
+      "link": "https://kalkine.co.uk/news/general-news/coppers-outlook-hinges-on-electrification-china-and-mine-supply",
+      "source": "kalkine.co.uk",
+      "published": "2026-12-21T07:41:00.000Z",
+      "summary": "",
+      "image": "https://kalkine.co.uk/featured_image/gallery/xlarge/shutterstock_2301357241_12_21_2026_07_44_25_984099.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVk9tYzZGMlZJNy1tVk40RHRaUW1xMGRMVE1VRWVXa05JRGZEUWhkYmVBazR1Nlo5QzdUTDlHekZYQnJXU0drTy0xd1dNTmxQTS1XQkNaRzZHS2lDVFhLNHEyRmFfdllJbDNVWnU3Q3N5bnBDaFV3TWNHbGFXaldIQTZWdmJhaU82SHFiWndxeXVITzlhT29oZi1naUZiRVpMM05Wdkpn?oc=5"
+    },
+    {
+      "title": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound",
+      "link": "https://www.fxempire.com/forecasts/article/copper-price-forecast-trump-tariff-uncertainty-tests-the-rebound-1653861",
+      "source": "FXEmpire",
+      "published": "2026-12-21T07:39:33.000Z",
+      "summary": "",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/09/copper-cables-metal-commodity.jpg?width=1201",
+      "googleLink": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5"
+    },
+    {
+      "title": "Copper climbs above $12,000 as Chile orders halt at Los Bronces mine",
+      "link": "https://www.investify.pk/news/100000166037/copper-climbs-above-12-000-as-chile-orders-halt-at-los-bronces-mine",
+      "source": "Investify",
+      "published": "2026-12-21T07:19:17.000Z",
+      "summary": "",
+      "image": "https://i.brecorder.com/large/2024/10/670eeaea512cc.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3V0anhPV190NVRTbXpBNTdSbVBZSi02Q09ZQng4TXBhVXJ0Q0R4VHJUbmFVSDA3QW42Q1BZbnVoN1A5a09fMXZxS1ZhZlJUdVBmZThMa0Q3cEVkWC1UQXdVSkRtR1l1SXIxQlJWeWh5QmxZYkVtcmRsTmtDWnhNWGMxOVNDcFBVaGhNSHloWVB6SGx3c2gxcGpZbTgxcWZvQ3R0SDZXZ0FNX1NoSXBV?oc=5"
+    },
+    {
+      "title": "Sharp inventory drawdowns in two east China regions tighten available supplies, pushing spot premiums higher [SMM SHFE Copper Spot]",
+      "link": "https://news.metal.com/newscontent/V67MG5XKMZQDRB2WGCZ7JRQ7NOCMXXJWGMFFKVI-sharp-inventory-drawdowns-in-two-east-china-regions-tighten-available-supplies-pushing-spot-premiums-higher-smm-shfe-copper-spot",
+      "source": "Shanghai Metals Market",
+      "published": "2026-12-21T05:57:00.000Z",
+      "summary": "",
+      "image": "https://static.metal.com/common.metal.com/images/og-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPQ2pXSC1YMXQyTU1UeW03M1RXNE1aTnlfUW53TVFfZTJEZ25MblJGWXlyUDBJM3ZmU0MwZ2xSWjlNeFZHOGdKS0U4VTVGQUU5VTl4TE44MnlvQTdzbXBkdWQyRlQ3c0tiQURIbDRBRWFlbzdwSng1Q0pXR24wVm05VFE4Rl95OTNjc0xZWmh5VVdpd3U5SHk2QWdPSk1vQVN1RWJETV9QQVpPZG5way02cS1wbC1XREVrckY2ekdoU3R6aGNmalBZak5laEo1Q3dGVUxCMFZMWjlSNHJKX2hrd2NLOHhZRElfV293b3RhTXpOenhQLWJfWnlJeEJzdVNvM2MzdXhVeERmWnBfRU9zMFNoMkxWTVZEbXlOQVNzdHpHTGNscWdwUFFmNA?oc=5"
+    },
+    {
+      "title": "Copper price gains positive momentum – Forecast today – 21-12-2026",
+      "link": "https://www.economies.com/commodities/copper-analysis/copper-price-gains-positive-momentum-forecast-today-21-12-2026-136488",
+      "source": "Economies.com",
+      "published": "2026-12-21T05:52:38.000Z",
+      "summary": "",
+      "image": "https://dylta6p24nxqg.cloudfront.net/images/1797826425.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFnRHNMODBrMGdkeEdJMmh1bk5zTkxnY0tldlZhR01Fcm9qWWc0TDVMajVDNFhRQlFwdmpCeW04MGcwRkl6QWRua0dHR2NYT0otcFU2Z3BxRk5CZlZEbXZsX2NFUG9UZmp1N0JKX2kzZ3Juc3dkWGdXSW53WmRVbFRlQmtLSzVGZ3dRaFhTeV9HNHZvaWljeHRYd2gwNEdsUkdzbVVvRDZuZHpFZzVLV2x2RzJ2NVB3YllrcG9OQTA?oc=5"
     },
     {
       "title": "Copper’s AI Premium Meets a Reality Check",
@@ -71,6 +394,24 @@
       "summary": "",
       "image": "https://www.europeanbusinessreview.com/wp-content/uploads/2026/12/iStock-1144419374-1.jpg",
       "googleLink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT09ZZnM4b0Z4UjBMdEl6VE53a09FWDNNTXhlZzBvcDB4WDlQa0s1YlhlVUwxOTNQNXNaZXZJN2hGcDdoZFI4RWlXUXZGMTZuYmlyd1Jla2VZT19mMVJNZ2RZZkdDSkdFN0NtX0YtRFA3WWlqM3ZndmNsZmR2Y3hidHhYZUk2eVE?oc=5"
+    },
+    {
+      "title": "Supply expectations lean tight, imported copper premiums rise [SMM Yangshan spot copper]",
+      "link": "https://news.metal.com/newscontent/KUQJIEOY7UROIDAMZMMZOM7OOGCHOPI2XC5QFHQ-supply-expectations-lean-tight-imported-copper-premiums-rise-smm-yangshan-spot-copper",
+      "source": "Shanghai Metals Market",
+      "published": "2026-12-21T05:05:00.000Z",
+      "summary": "",
+      "image": "https://static.metal.com/common.metal.com/images/og-logo.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc3JWQnVJZVUwa1V5NDJDaTVzMnpUVHFpMnp0QThxXzlnc0I4ZUxRbjMzSVBuSHIwX1dPT2tNNTlac0t0SkdjTVNqWGNKV0hCdmY3NDIzemZmdEJpbnlxOHk0OGdNRS1DalNKY0MzSGJ2dE5LanpTaGc2akxYbnltSEdmTjI1U2d3ek9YM2FhRzd6TmQ0UkZ3RW4zV09kRnZfQU1OV1liVFZqVzlWOUw3RHZDQm44N1NHZ0F3QWE0RV9wZVB0YTVfMEttdFdUeFBlZ1lzdFduLWIzWXV3MEJ5QVRzempINkI0ZnJrZlpkYnBvdw?oc=5"
+    },
+    {
+      "title": "Weekly Recap: Rio Tinto announces $12B initiatives and forecasts 2027 copper growth",
+      "link": "https://www.tradingview.com/news/tradingview:ca6ce4bf9514d:0-weekly-recap-rio-tinto-announces-12b-initiatives-and-forecasts-2027-copper-growth/",
+      "source": "TradingView",
+      "published": "2026-12-21T05:00:00.000Z",
+      "summary": "",
+      "image": "https://static.tradingview.com/static/images/logo-preview.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWnNNQ2kwZl92WDhFd3hIWUk1c0lOSTRyQlJNdHlGQTZHbHNSbktfMFpwaXlnXzRDQ2ZZaDNHQ3Q1Qk9DWTVwQURFempiekNQbGdpTGJJOXRJZTVhZkNTSVFmRVo4YTdpQ0dnaFlmVDIwT2k5UU9QdzJFNVEzUkZsMnRpbDVpXzROS1Rvb2pxU1JUSXRQRlRWWkZ6anlaWXgwWnQ4X0tDTGtLUlBIQzUzYnA2NFpRajRvLU1wUnQ4NWR3THRpOVJGT2dVckpOdjJSOHNFc1ZSeERLVVU?oc=5"
     },
     {
       "title": "Copper Slips As Hawkish Fed And Slower AI Infrastructure Demand Weigh On Outlook By Kedia Advisory",
@@ -85,19 +426,37 @@
       "title": "Inside the core shed at Alma’s Briggs copper project",
       "link": "https://mining.com.au/inside-the-core-shed-at-almas-briggs-copper-project/",
       "source": "Mining.com.au",
-      "published": "2026-12-21T04:41:15.000Z",
+      "published": "2026-12-21T04:44:49.000Z",
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53RWhoR2ZRNnEzQkR0YVNqLXBBRE9iQkhxSWtteGxtZk5rMFdBelB4cy0yYm5aejNmNWhLRzdNMHF5RUtsOTBYTVBxSENuaEdSU0xXUmktMVhXQk9sOXFEcE5ZQWlSM0tQYThWN0hkRGlLOFNJTjZxTElncmk5cHM?oc=5"
     },
     {
-      "title": "Copper price gains positive momentum – Forecast today – 21--12-2026",
-      "link": "https://www.economies.com/commodities/copper-analysis/copper-price-gains-positive-momentum-%E2%80%93-forecast-today-%E2%80%93-21--12-2026-136488",
-      "source": "Economies.com",
-      "published": "2026-12-21T04:13:45.000Z",
+      "title": "Jacaranda identifies ‘high-grade’ copper at White Cockatoo",
+      "link": "https://mining.com.au/jacaranda-identifies-high-grade-copper-at-white-cockatoo/",
+      "source": "Mining.com.au",
+      "published": "2026-12-21T04:44:49.000Z",
       "summary": "",
-      "image": "https://dylta6p24nxqg.cloudfront.net/images/1797826425.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZW9XNVNydGFOS2NzNFVtWWpqRUx4Z010TzF6WldrYkdJUFZEaFVMWTBEMVFUS1pSbUU1NkJMSGhiUlQtbUVkXzlMMEk0ZFotR3hab0pVZ3JMZ24wMi1lY1AtbmJNV0NPb0VVZmhjX0wwb1NWenJtODBBR3F1UENneFhCc3Bqb3NlQ1pqUEVJWXVMRkdsa2o0akVsa0JoR1BzT2UyRVRBTVdiZDVUNVNCN09uS19qdVNyZjc4RUNPR0V2VEFtWlZsSnlvNmVGUXJYeXFZaGUwaGJvZFhk?oc=5"
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmQwcWpBeEtNdVBYTjFvblpKNHlTbmNKUS1CQ2FmWVBkZXM1bnVCMFdfTjRmV1ZxS01XNkpvcVRnMkRsSnpwT1V5TVJOemk0RVRUXzMwd1BTUlJmRWJJeDdfTjhYZVhXb2tTUFh1WjF1czVmZVNveU9aRG5xNTFLck5sRUVVQQ?oc=5"
+    },
+    {
+      "title": "LME copper may rise into $12,369-$12,563 range",
+      "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W06T:0-lme-copper-may-rise-into-12-369-12-563-range/",
+      "source": "TradingView",
+      "published": "2026-12-21T04:36:00.000Z",
+      "summary": "",
+      "image": "https://static.tradingview.com/static/images/logo-preview.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1fd0Z4QzQyeWNmNWxYel96TUdNMkVheXE5OVRmZDRCNU51Z0t3T1VzMzVLeVI4M0tlU0hQdEVUTlYwajI5eDg5Mm1OV3htNS1hYzdKXzY1bHc3aDFSTmZjYUhtM2R1bkxaT2ROcDdfcC1jeTZOMVZBR0FMOXN3aWZGQkZFNEdENFpfWkp1bWNQTjB5WHRjWVEwVFNVeDEyTnhySUNCeGxwbFVCR0xZY2xCUW8?oc=5"
+    },
+    {
+      "title": "LME Lens: Copper imports into China expected",
+      "link": "https://www.miningnews.net/data/news-articles/4541054/lme-lens-copper-imports-china-expected",
+      "source": "Mining News Net",
+      "published": "2026-12-21T03:46:58.000Z",
+      "summary": "",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/74290bb/a043e183-77eb-41fc-aa53-7985956d4672/9/The-Ring-LME-WEB-34-600x315.jpg",
+      "googleLink": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY3FGdWduQWVxOWRqM0h4ME9XYnp5aFpXSXFEX1Zpdmh6QVAzd2tjUkc4dW5PTVVDQWZiZGFRdFFiNEQ5Qy1ucFUtUzZGaUw1V1hlaXBocFBCSG9zWnFpTlNrOUxCUy1hMzNBMHZYa29qak5tRnNDOHo4MjBjUUdkNGl0WDdBQ0pFZVd4anFSMXU1ejVhSkFR?oc=5"
     },
     {
       "title": "UBS sees copper at $15,500 by end-2027 as grid and AI demand outpace supply",
@@ -134,15 +493,6 @@
       "summary": "",
       "image": "https://image-cdn.pluang.com/web/news-cards/v2/IDSS/ba4e29294db3b098f73a7e5f5afef571108de251407c083ea4a2b5225fc1a521-en.webp",
       "googleLink": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazdhTUx0bHBqWnBEYW1ZQVRkbnBtaHVqQmhXNEduUF8yN2JzckhaTm5RMHRVdjRCd3pUNDBsYjFjM0dNSFRNaVk5ZTN2OE5HTUlsVG9TTE1ER0huNlFEVHk1dzEtNkRLSlBJS3B1WTlrWk1KM1dqaThtWjJsT05nUGFTUmxXLWVQVnRxTXZ3?oc=5"
-    },
-    {
-      "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
-      "link": "https://coincodex.com/commodity/copper/price-prediction/",
-      "source": "CoinCodex",
-      "published": "2026-12-21T01:03:22.000Z",
-      "summary": "",
-      "image": "https://imagecodex.com/v1/media/417bb76f-e4ee-401d-9344-6da32767d18c.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5"
     },
     {
       "title": "BHP (ASX:BHP) Shares: What Lies Ahead After A Copper-Led Shift?",
@@ -226,12 +576,13 @@
       "googleLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUdYUTZXd0FHTlpjZXB1Mm8wOEFmOW5MUFpvTUpJcndDR0lLUWpSa0ZWbHdwRzBBdlBZa1JjanlvV011MnkwNk9iRGpyU1p4SjdKVmxvRG5BQTVBVThCUjNaZjRvbWhOR3BDRmJ3N0VMdGhKSU03SURoUVRBTTZRendXSTZqVFJLdUhJSVBiSHRoc3BfYW93Nk92SEVmQVl0S1pZ?oc=5"
     },
     {
-      "title": "Chile orders suspension of Anglo American’s Los Bronces copper mine over environmental damage",
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
       "link": "https://www.mining.com/web/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine-over-environmental-damage/",
       "source": "MINING.COM",
-      "published": "2026-12-20T17:38:31.000Z",
-      "summary": "Anglo American said the 10-day suspension wouldn’t directly resolve the incident, but that it would comply with the order.",
-      "image": "https://www.mining.com/wp-content/uploads/2023/08/Part-of-Los-Bronces-operation.jpeg"
+      "published": "2026-12-20T17:40:49.000Z",
+      "summary": "",
+      "image": "https://www.mining.com/wp-content/uploads/2023/08/Part-of-Los-Bronces-operation.jpeg",
+      "googleLink": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXU0ZUpsOXluc09yc0dSUmd6amJJVWU2VEF2MmUzR05GUVV5TWVQUFJhUm9ycXFxNkVmdklScVlzTDhlYmtDbFd3SE56dXp5OURGbEtJS0c0dWVlbWRfWUYtU2ZOY00yVFFkOGpwei1vTm5sUGh4UVVDdi15azgwenlnSFIwdHFJeVVsbldWNHB5aFpjc0phMThPR1dwNmxSMmdLU212UFdGNmF4RTdNMnU1QnFEODB5aklrTQ?oc=5"
     },
     {
       "title": "Glencore (LSE: GLEN) Draws Near-Unanimous Broker Buy Ratings As Copper Demand Thesis Builds For 2027",
@@ -241,354 +592,6 @@
       "summary": "",
       "image": "https://londoninsider.co.uk/wp-content/uploads/2024/02/glencore.jpeg",
       "googleLink": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTXNqSWFOWFAtWkpDTGZaVEh0QnFabW5ES1RaM3VmN1B1dV95eVE4d2p5eW53cmtJeW1rSmZ3VERXeUZrWE5PSXhVSXFlZXFkdHNNdVFaQ3dSTGhVZ2NZcVJkcmRIUjNxbl9VWnM1MWVLUlExS3F5T21wUE1RV0ZhZ3E4a253VDdnSDM2aXFTMElWam16UW0yNHJ1NVpWY2pybjRoY0VoVnYxV2RDY2x2d1ZCemlFdUxoSmRycVVkQVBOdFJr?oc=5"
-    },
-    {
-      "title": "Anglo ordered to suspend Chile copper mine for 10 days",
-      "link": "https://miningmx.com/2026-12-20-anglo-ordered-to-suspend-chile-copper-mine-for-10-days/",
-      "source": "MiningMX",
-      "published": "2026-12-20T16:27:23.000Z",
-      "summary": "",
-      "image": "https://images.newsteam.io/image/400/GbSdY1y2zcp7Ne3itu7HaqbGomb37qMRjjc3eoUxwJ4ALpvVWyh9zKq9GF1xnYEk27XFyCBSnT5KbQgWYqYSZMTmKFZuGeB7weP8ULNqnwT1FEoutU2LKYEJVAfeW5LbwgJAh6v5vibCzg2SnD6s5",
-      "googleLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGFfendZdGVSTFBhSDRCX3JqQ3JfZFhUdkJQR2pmUTIxY01oN2FicmltOHJ3LWtlZTAzYUI5NlNpUmV1eG9kYzFBUWxfSzZrSDhSXy0zenFwNm9fdEVRUmZpQ2hoWGsxdXFNc2JwbTVZaU9xZ1J5UmNZdldReFJFN3BiTEVSYWROU256b3I2OUQ?oc=5"
-    },
-    {
-      "title": "Chile suspends Los Bronces copper mine for 10 days",
-      "link": "https://medya.press/en/chile-suspends-los-bronces-copper-mine-for-10-days/",
-      "source": "MedyaPress",
-      "published": "2026-12-20T15:52:17.000Z",
-      "summary": "",
-      "image": "https://medya.press/wp-content/uploads/2026/12/silide-los-bronces-bakir-madeni-10-gun-durduruldu.webp",
-      "googleLink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04NHBvcnM2VFdDLVlwVGkxZHhmampiczkwWVFTZnR2V3lCWVB6d3NVOGJwU2xqZHlfOUJDZWNvVW51ay1zdG55dW1hNUY2RDB3VDkySVdCUnBIbWM4ellibGJpT1N1VXJWWVo0SlVYdE1HQzZqQ1l1cHdiZjQyRm8?oc=5"
-    },
-    {
-      "title": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
-      "link": "https://www.worldatlas.com/transportation/how-long-it-takes-copper-to-get-from-an-arizona-mine-to-a-wire.html",
-      "source": "WorldAtlas",
-      "published": "2026-12-20T14:45:00.000Z",
-      "summary": "",
-      "image": "https://www.worldatlas.com/r/w1200-q80/upload/6c/e4/90/shutterstock-2694199287-s3cdn.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0lSTnVsTXVNUzk1LVJCZFZkenllNWYwRWZmbXlBaV9mM0VuMUg0OE9RVVJZbWJ0Tm1VOUJMNzFrd2lRZ09KVEVYTF92akdZUXQ4bzhSWmR1azVJNlN2R2NuOFdfNVEzbkx1TF9zWEkxSllxUnVIdXJydEZQUFY5QnR6dU1TTlU0cWdxLTlBX2ctRTZlVFU4VDA0eGlBQlRaZnRMbzY4X2lWVHU1ZHc?oc=5"
-    },
-    {
-      "title": "Copper Price Prediction for Monday: Key Levels for 21 Dec 2026",
-      "link": "https://univest.in/blogs/copper-price-prediction-for-monday-21-december-2026",
-      "source": "Univest",
-      "published": "2026-12-20T10:09:35.000Z",
-      "summary": "",
-      "image": "https://i0.wp.com/univest.in/blogs-2/wp-content/uploads/2026/12/copper-price-prediction-for-monday-21-dec-2026-copper-holds-near-rs-1-140-5-per.webp",
-      "googleLink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTVjNG9rN1BCa00zUC04WFNxZUxYd1FSbEl3ZmFRS19XYzYzUEprZkhtbkhudnEwUVZyNEplRE0yM1M4UkNKTzE1SlU2VF9XMnVnRG43RXI2aWJIMFk0UFZBcUxXcXdWMlZMUVBKVXhMRUl0ZHM1THN2VWFhQ2VxS2Jn?oc=5"
-    },
-    {
-      "title": "AI infrastructure demand driving copper price volatility",
-      "link": "https://startupfortune.com/tag/ai-infrastructure-demand-driving-copper-price-volatility/",
-      "source": "Startup Fortune",
-      "published": "2026-12-20T08:44:42.000Z",
-      "summary": "",
-      "image": "https://startupfortune.com/wp-content/uploads/2026/10/startup_fortune.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5RVnFkLWxpaEhsUlZtdTVONmV3Rl9KN2ZGZS02TlduWjdmVTZTSW82blNZcW9Salo1U1FQQWdUeHlVVkNaN01JcjZjcm4yTjJIYWttdUZUMFYtT0lOaHBUMlhUaXZ5MXhadVI2dURXSWFKd1dPdnBNTGYxUlBTeFFDZXNwM24tZ3RqUHMwdmlvdw?oc=5"
-    },
-    {
-      "title": "Latin America’s Copper Race Intensifies as AI Data Centers Expand",
-      "link": "https://gadget.qoo10.co.id/en/business/latin-america-copper-race-ai-data-centers/",
-      "source": "gadget.qoo10.co.id",
-      "published": "2026-12-20T03:38:15.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUdMeVV2amVGeEFZSlByWGtVSnBDTTJuSnpzZVlSRXhOZXRRLS1CWjJCeUJOTVNVV1hnMzBNek5MS24xc3hJVnE1M0ZHVTFGWlBwWFdBdGxCSjkwR21YdEl2XzBkejUzbGxmSkI5REhFYzJMMm9jZV9ETkJoLUJmTDZtUzc0c01v?oc=5"
-    },
-    {
-      "title": "China's Northern Copper subsidiary to sign three-year copper concentrate purchase agreement, locking in raw material supply for 2027-2029",
-      "link": "https://finance.biggo.com/news/4dd7f30e-9a4c-4f08-9ca3-fa35598fcded",
-      "source": "BigGo Finance",
-      "published": "2026-12-20T01:59:31.000Z",
-      "summary": "",
-      "image": "https://img.biggo.com/506TrjSP0g_MaVLRxvqm4_2jNaVUAatPkIkMOdu1neA/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzRkZDdmMzBlLTlhNGMtNGYwOC05Y2EzLWZhMzU1OThmY2RlZF8xNzk3NDcyMTg2X2RlZmF1bHQuanBn.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fcVA4S3M0V2JabmEwaFdBUFhiVERHLWRBcDMzdGM1R3dGVGcxTy0temJvc3hRTlViMURpWUJOWHlEbVlpMVR1SXFVQmxUSFRuOGNJU20tMWFibF9jWkRnSXVsUVlQVk9veWNUaUd1b19kYldBQlE?oc=5"
-    },
-    {
-      "title": "AI Data Centers Drive New Copper Rush Across Latin America",
-      "link": "https://dosyahaber.com/post/ai-data-centers-drive-new-copper-rush-across-latin-america-17537384615230",
-      "source": "Dosya Haber",
-      "published": "2026-12-19T22:23:16.000Z",
-      "summary": "",
-      "image": "https://media1.dosyahaber.com/images/2026/11/1200/de-black-friday-rabatte-auf-microsoft-d-72f3a5.webp",
-      "googleLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFZwU0MxT0lDOVpLcnpOLTdHYVY5S05QT2RlS1I0QWMyYXVNU3RfTG1MNUxJMTU3Q0FUMWZlUy1NZGNva2RTazBDOGZNTktHUEM2NTRXSENFTkU4d0ZoVmU2bUdXV3RmaWZoU1o1S3VydkNLcmJOVGwxanA2amN2TGxyUWdGaW1vTzBMZGhsRE4yUFU1TWFSSmNjMDk5VThYRjJF?oc=5"
-    },
-    {
-      "title": "AI Data Centre Demand Fuels Copper Rush in Latin America as IEA Flags 25% Supply Gap",
-      "link": "https://primexbt.com/news/ai-data-centre-demand-fuels-copper-rush-in-latin-america-as-iea-flags-25-supply/",
-      "source": "PrimeXBT",
-      "published": "2026-12-19T22:01:59.000Z",
-      "summary": "",
-      "image": "https://primexbt.com/media/2026/04/Market-Research_1200x600_14-1.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1ptcUt3bkpSalFwLWwxUFJfVlNKZjlQdDE1YU5oVkpsOFpERTRVTkx4YTZiX3MtTnktNlI4OGVJUEc1ZkxaVHpGR29GLTZvVE5XMXg2eHNsWDFveUdkVE5mT2o0bnF4dklMU0tabDY1dkJWc3hoejR0SkkyUkFCM3pjYTFqUU5xSG9hcTVDV09WVnJ1UHdDSWtwNEd4XzhVMHRmRDBRdjJPZw?oc=5"
-    },
-    {
-      "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
-      "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published": "2026-12-19T22:00:00.000Z",
-      "summary": "",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_vk2pnsdc5h.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdTVWSE9Gc3hFOWl6emZwTmNUM0dLbnlZRUh2TXNMY205cHI0MjVPQ3ZfSEpVMS1saU5XT0pFb0ZrN1FRWTUzWjRRaWZwZzc1QW1vZ0hnZ292Q0MtZzQtRzl2UkdreUlRVDV1RllqdVhpRnByY2JEYUV1WVlXUVg5a1pDemFRNFUzTGhLREEzeFQ5SXNOTUtadlBnQTJ0bTNPbVlWZWF5MTLSAa4BQVVfeXFMT0VsQktEREVadzR6a0tDWnJRbWZZbmpQRzl6ZXV5b3loMGZIaG1DekJRTjFDSUV5bW9NcmtjZ2tTTGVNMjhqQW91cWQ1NWE4TlUweXNncThhalY2TGF0dGlQeXpVOE5yNUl4UHpHUlBUYkpHOTcxSFZuN3hJMnZsRVBPV25SLVgtSG82RnVFZnA4NTFKb2prMHJWdWN3SUV5T3FPZmxfVWQza2JkT0Jn?oc=5"
-    },
-    {
-      "title": "Chile suspends Anglo American's Los Bronces copper mine for 10 days after pollution spills into river",
-      "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091",
-      "source": "DW.com",
-      "published": "2026-12-19T21:38:32.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemd6MjlXV0VKTlpFeFFmNTVxcjBuNkFDRlNBVWl6NDB0dXFpUU9neFctdTlVSWhCejNGd3lmU3FhRW1NRkF3UFJPZkZKYUY0VE5rRnc1blF5STQ4dmNocEpmcHBETE9tTEZGdHNkcXlNeWR1TzVDV3pHa0p5WFpNSjNjSGlMc2dFWGkySURvQXM2Ty1xX3luT3NDZ0bSAZwBQVVfeXFMTTVyNmh1bm0xTklCUUg2V3pJMThqVk1zbUNPMFZmWVFidVlXVzFHenZDdzlmaUZvbHNlUy1hamgzS3dSbWZjeTAzMWZPMklWY0pSanZmdkhNWDZKaUtHaGZMYUJXd2hsNDlxeEduV0RGNVR0RHlndWxlRENLZDdQSF8zTTFVOGtSNUJOanBNQ3VCUkpCTzNHUDhWbElf?oc=5"
-    },
-    {
-      "title": "Copper drifts lower as tech rally fades, set to end week flat",
-      "link": "https://www.brecorder.com/news/40454450/copper-drifts-lower-as-tech-rally-fades-set-to-end-week-flat",
-      "source": "Business Recorder",
-      "published": "2026-12-19T21:19:18.000Z",
-      "summary": "",
-      "image": "https://i.brecorder.com/large/2024/10/670eeaea512cc.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOck1HckI3YWpUNG91ZXpCOFUxalpfSEVOMjJiOVNpOTdUclk5bFZLTWtxOTNwdGl6VHVCdnpMazhRYnoxd0ZaVFlkYUNnNzRRX0VIRjBYT1hGUEhiVy15VTNwN0MzODZRUHYzNXB6ajFjUWFDclV2TjB3OE83bW1iOUQ1QUczZlFQVTk2ckFDUktaaEd6cFQ5OWthdnV5QmZMbWfSAVZBVV95cUxNUWtfa0hSZEJMLUg2cDRGZnBfN2JnN0M1ZnExMDFzSzdtSjBicnhxV25TWTY5V29VN0dmWjAtcFhQSzduaWdzM0w1Njc4X3BFMDZtcGRsdw?oc=5"
-    },
-    {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "link": "https://www.bbc.com/news/articles/cm8686eyen6vo",
-      "source": "BBC",
-      "published": "2026-12-19T19:07:20.000Z",
-      "summary": "",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nZ0hDcW9PUkpSU3pqeHQ3NDF4bmZSeHA1ZkNiT1oyOWhnQmpGNjZiMF9jUVRrVmNrYmFqYnNLY3ZYMXN3cWk4VUM1LVI4Ui1vSkNhcGtTaTR2LWs?oc=5"
-    },
-    {
-      "title": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill",
-      "link": "https://finance.biggo.com/news/25f32970-4ace-4273-b9fe-d3e63e4271cd",
-      "source": "BigGo Finance",
-      "published": "2026-12-19T19:05:00.000Z",
-      "summary": "",
-      "image": "https://img.biggo.com/KMvtQEw0aRB_nVEM0nOaAMOjU2-8pu64aFTuNrhJPao/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzI1ZjMyOTcwLTRhY2UtNDI3My1iOWZlLWQzZTYzZTQyNzFjZF8xNzk3NzA3MzEyX2RlZmF1bHQuanBn.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XR2ZrNUltZVhBNlBkM2FrTkRlWWF2Vk5VQXdfWldDbWFOTFNCdTBaUktHem9PcU14N0xHSEF5NDlMZnd1bHQyYkFEQWdZbnV3VDR5aGJ0cEE4cFZBTHZvNTNsc281N0tlTHFhWFh3SS1KbUdwZkE?oc=5"
-    },
-    {
-      "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry",
-      "link": "https://www.france24.com/en/live-news/20261219-operations-at-anglo-american-copper-mine-in-chile-suspended-after-spill-ministry",
-      "source": "France 24",
-      "published": "2026-12-19T17:47:34.000Z",
-      "summary": "",
-      "image": "https://s.france24.com/media/display/45284d54-fbd4-11f1-80ed-c96e65c7c051/w:1280/p:16x9/ba6dcb5a1a85edba4273b8416de85fa38c98aabb.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWN6dkZtYjRheTl4U251QWp4cHQ1M3V2M2pTMUctYVRKbGVJdjFpSlhySW5fQkpTaVh1NlFjdFJPYWxhUFZEX2sycEFoX2xKbjQ5YUVWYTdvQjBySHpMWjFwaWtELWxNTDZ1dXVIdzc3alAteFZkVHpiX3pjZThhd0M4alFOaU1QMlFxNHVPdnhOUlNOTVh4RVN3cDQyOUFjTHpYSWlrNVFDS2Q4OGtTbVlzMVJVOWRLNUJZR3U2UXc5T1FLWGc?oc=5"
-    },
-    {
-      "title": "Chile halts Anglo American's Los Bronces copper mine for 10 days",
-      "link": "https://mlq.ai/news/chile-halts-anglo-americans-los-bronces-copper-mine-for-10-days/",
-      "source": "MLQ.ai",
-      "published": "2026-12-19T17:23:46.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDhkVWF0UHZjUTlia19DaElDZjZqQWliakRtWjJ0eUpKb3QyTkpzOHpMUUFyQkJEVEFDaFB3SHNKUGJZSUpMdG96VW40d01uRWd0a05ra0hjMXludm9DdlJQanFSeGM0bmVzcGdBTmstRW1nVHFTbWpwTTg5UGhSLVN5b0JvTTlYUVlwVg?oc=5"
-    },
-    {
-      "title": "Anglo American’s Los Bronces Copper Mine Ordered to Halt Operations for 10 Days After Leaks",
-      "link": "https://www.tradingview.com/news/binance_news:549f6a778094b:0-anglo-american-s-los-bronces-copper-mine-ordered-to-halt-operations-for-10-days-after-leaks/",
-      "source": "TradingView",
-      "published": "2026-12-19T16:07:45.000Z",
-      "summary": "",
-      "image": "https://static.tradingview.com/static/images/logo-preview.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNODExLTdPdEpLZW53RFBXdVpMWDFRcm4tbEZXc0ltbGJGTl9aa3MzTDdRVE5xXzNLcy1KRGFDUDFXNS1YNnRGTXJQa3dlTlV4aFdDd3YyMzZ4aU5BT2pRN1g4ajU3WEh2eGtkWWZuaDZOWEItTWdiNTJ0c051S1NFMC1fTWJXX1c1RVpFQnpuVThWOUdfeGk1ZmVUT1o2ZUpYclU4QnN1anNnVkVUMmMydk1CWFBVb3pZU2RQNHg4d2F5R3k4emdjRjBCSFRiVTVoOWhRaFJVaGRKRGM1c3J0c1d5VTVNYzRZZ1E?oc=5"
-    },
-    {
-      "title": "What Does Ivanhoe Mines (TSX:IVN) Need To Fix At Kamoa Kakula?",
-      "link": "https://simplywall.st/stocks/ca/materials/tsx-ivn/ivanhoe-mines-shares/news/what-does-ivanhoe-mines-tsxivn-need-to-fix-at-kamoa-kakula",
-      "source": "Simply Wall St",
-      "published": "2026-12-19T13:09:52.000Z",
-      "summary": "",
-      "image": "https://images.simplywall.st/asset/article-thumbnail/what-does-ivanhoe-mines-tsxivn-need-to-fix-at-kamoa-kakula-situation-16x9-v1/1797685792347",
-      "googleLink": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONmZUN25IamNhQkRYVVRSN1d0M09ITDVHd1F4dnVTMEFxbmpuak96blZhZXFfaFlSSm01c3NFTklrUzdDQ0ctMDhkZzRPcE03SUczZzlKaVp1cTM4cW1EMHV2ZzdNZXFiNm0xMnhVSVd4UmI1SHlwRGs4dEEtMW40dm5XSHRtNGNOSG96WFl3OFdHNXhZVjEzaEFOZ0JBOEZkWTU2LUZzbE1qT1U0cUZiZ05fbzV6NEZYM2lXM1ZYSVMxN0tZc3c4MWM2LWpBalXSAdQBQVVfeXFMTkFTa1A4b3NDR3FGVUpYYm10R2ZNc1ZpQjY3VDVNYlBJTV9kSmpkQXczcW02ajRRaWoya2d3cWhVcWhva18tV2ZXYUczdXB2ODl1ZWRoUE1ISnpGekY5NGNPQkYtWHc1cVlMMldFaE5IWEZJVy1LMEljVXpqMU1TcDlsTVNCa2pWUWVMZDc2OHhMWkdLYzBDRlNzdlViQUFTRWR0N3dGNVhkeWNLMVlpQzg5YzlUYzNWbkI5TWU3STNRZGlDX2VXVXhoOVFGUGlsUEFRZnY?oc=5"
-    },
-    {
-      "title": "Copper up 25%, oil at $75? The commodity bets that could shape India's 2027",
-      "link": "https://www.newsdrum.in/personal-finance/copper-price-upside-crude-oil-india-commodity-outlook-2027-12928092",
-      "source": "NewsDrum",
-      "published": "2026-12-19T10:15:31.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUVlbUhlVXBMd2h4OGdoZF9CQUxrMWF0NDVqRGpGOS14c21tbVBFZnNrRlB6ZG1uTk1tajBQY2JZTTY3N2tNcGZ2VFFuSW1SVXBFeXNxX0k5ZWlIYnl3eHpzUGVZZ2xaTkdMV1MzTjVZRS1jdl9NMWZrZTJTbWZzUVEyUGEwdzFXc25EcTVzV1NmTzdVYXcwSDZUck5wYTMxQ01vWGNLUm5WZFdr0gGsAUFVX3lxTE45RWVtSGVVcEx3aHg4Z2hkX0JBTGsxYXQ0NWpEakY5LXhzbW1tUEVmc2tGUHpkbW5OTW1qMFBjYllNNjc3a01wZnZUUW5JbVJVcEV5c3FfSTllaUhieXd4enNQZVlnbFpOR0xXUzNONVlFLWN2X00xZmtlMlNtZnNRUTJQYTB3MVdzbkRxNXNXU2ZPN1VhdzBINlRyTnBhMzFDTW9YY0tSblZkV2s?oc=5"
-    },
-    {
-      "title": "Copper Price December 21 2026",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-21-2026-dec-21-2026/",
-      "source": "Robinhood",
-      "published": "2026-12-19T08:46:41.000Z",
-      "summary": "",
-      "image": "https://robinhood.com/api/public/og/event?id=53d238a1-3b59-4436-b817-9c6596cd1f3c",
-      "googleLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5"
-    },
-    {
-      "title": "european copper supply shortage 2027 forecast",
-      "link": "https://startupfortune.com/tag/european-copper-supply-shortage-2027-forecast/",
-      "source": "Startup Fortune",
-      "published": "2026-12-19T07:19:03.000Z",
-      "summary": "",
-      "image": "https://startupfortune.com/wp-content/uploads/2026/10/startup_fortune.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakMzRGVjTWVySkY3Z0E4dllFbEh5d2FEWDFzOEczWDZfendJQjhDUEptb0tJV1hhRHhGY3V6dWpmRmhkYU9VejFSbm10RVh5WlZKV2t3STJDUlpVd19MbUUwOVdLeHZKcFMwOHlfRkRzT3Y3VVQ3Q0t1alRHSUlENUQwdw?oc=5"
-    },
-    {
-      "title": "Freeport Indonesia’s Grasberg Mine Recovery: What to Expect in 2027",
-      "link": "https://aktualita.co/en/business/freeport-indonesia-grasberg-mine-recovery-2027",
-      "source": "Aktualita.co",
-      "published": "2026-12-19T06:12:23.000Z",
-      "summary": "",
-      "image": "https://aktualita.co/storage/previews/aktualita-v1/ab/ab69ca030d7c5b07a1659710cf6029950e9cb0d0927df9d9cfa04cbed9dba4ff.jpg",
-      "googleLink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQlhydG9kT0pIeGVXNm1PSDB5dUxJV01Relh4alhla2lGejA3Z1RmUUxJeGxWbHZ3d0NPWU9fWGVVX0d3ZWV2SDljV2x2MFZNREswWlBzT1Q3bUhRWk14WEdENWc2ZGN1N3BJMzBfa2hxbWNWVHNiR1lVZkgxa01XX2ZNazMxdw?oc=5"
-    },
-    {
-      "title": "LME Copper Day-13 Dec '26 Futures Price History",
-      "link": "https://www.barchart.com/futures/quotes/LCCZ26/price-history/historical",
-      "source": "Barchart.com",
-      "published": "2026-12-19T06:07:54.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBobTlVdzBacEF2ZFRGd1lleEtlZzNYcklEU1I3MUxybllsLUFTRWxhQm9jN1VnejBxdVpNcjBVT2lkbW1sOVdvTnFMZmxQN1I4VjhWelZQY0h4T21xejVOWlpKTWxrNXppMUtHOWg3VS04RWNKSTdmRXJvZw?oc=5"
-    },
-    {
-      "title": "Global X Copper Miners ETF (COPX) Stock Price, Holdings, Dividend Yield",
-      "link": "https://www.gurufocus.com/etf/COPX/summary",
-      "source": "GuruFocus",
-      "published": "2026-12-19T00:43:00.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rc1JzNGtWU0RUQzJlOG82cENudlFsUFBfc25FcTU0NUFMam9QazFTcHQ3RFJPOTg0dzhPMFhhSXFBU3JBNUpUTkx5VG9SbVZHMFdZcg?oc=5"
-    },
-    {
-      "title": "Morning Copper Price Traded at US$5.47 /Pound (Friday, 18 December 2026)",
-      "link": "https://databoks.katadata.co.id/en/market/statistics/fb73cc493c80e11/morning-copper-price-traded-at-us547-pound-friday-18-december-2026",
-      "source": "Databoks",
-      "published": "2026-12-19T00:18:05.000Z",
-      "summary": "",
-      "image": "https://cdn1.katadata.co.id/media/chart_thumbnail/182916-morning-copper-price-traded-at-us547-pound-friday-18-december-2026.png?v=1797689587",
-      "googleLink": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeG9yMmJRdVlwXzU5cm5jcmEwQUFKa2tkRGNXdWxnZmc2WGt4eG5yckJjNHctWjV5SGZxQkZ2RXBYVEpDQTQ2U25xQU96eXRCUzFFdXhUelR6Tlg4aDhJM29zdnZDWjZ3NWFSU0VBazlaeFhVaEZhVmdCYXVpYjVLcWxMSnJ1UmhQd3Y0d3pmbU1FLVlMU0FEbGIzaFZhSXl0Nk9GTmFsZHRpNXdSbEphZk44MGFoQjBOVnJ4ekFwbUxNNGdpNENhWk1mclltLXB6?oc=5"
-    },
-    {
-      "title": "Copper price set for uncertain 2027 after AI-fuelled round trip",
-      "link": "https://mining.com.au/copper-price-set-for-uncertain-2027-after-ai-fuelled-round-trip/",
-      "source": "Mining.com.au",
-      "published": "2026-12-18T23:05:45.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5"
-    },
-    {
-      "title": "Copper price slump – TACO the key reason?",
-      "link": "https://www.moneycontrol.com/rubique/application-/news/opinion/copper-price-slump-taco-the-key-reason-14086999.html",
-      "source": "Moneycontrol.com",
-      "published": "2026-12-18T21:45:23.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnN3WW53VHk4NGRjeWVJRHZpeWZKeHdLVVo2c1Zvd1pGQjdFN2ExVFJKakVFUlpZWmNBWWJUWnAtbFhpbTY3bE1TVHlGNDZIQmozaDAzckxxZm90bHp2dEZ5aDBFdEd4aUgtQmhTTFRHUE43YnZJVElqQmdZTko4Vzg0aG1RSms0UndJQnFmYmtfaFNtUkk0VlBQMDc5QVJnRnpNdnBKSGZmSEUySTBnSG5RNE40QQ?oc=5"
-    },
-    {
-      "title": "ICOP: A Volatile Copper Mining ETF That Subscribes To A Three-Tiered Construction Policy",
-      "link": "https://seekingalpha.com/article/4979088-icop-volatile-copper-mining-etf-that-subscribes-to-three-tiered-construction-policy",
-      "source": "Seeking Alpha",
-      "published": "2026-12-18T21:43:50.000Z",
-      "summary": "",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2284391989/image_2284391989.jpg?io=getty-c-og",
-      "googleLink": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3RkTVRxVlNrbWQ5bkNIQzlhMlI2RjJSaTdBZF84Z0xZN1dNSXZRek1WdTFHOTg2QWFUblkyeDZSMTdJQXR3YUhyNFFxek1SVnJUeXY0RmRqeGpseXZlYy1ZMzJBbHZwNFdGVzR3ejdLYi0xdVFhVmI3dFlGck1MOEt2cDhvSUR2cUtfbWEwZ0RLTWwydE5SS29YRFZiYWpXWDl0WW14Z1U5UXpwRnJNWGdhaVRmMmhrR0VsbFlrQ3B0Zw?oc=5"
-    },
-    {
-      "title": "American Pacific Mining's Madison Copper-Gold Project Featured on Full Measure with Sharyl Attkisson",
-      "link": "https://kalkine.ca/news/announcements/american-pacific-minings-madison-copper-gold-project-featured-on-full-measure-with-sharyl-attkisson",
-      "source": "kalkine.ca",
-      "published": "2026-12-18T21:30:00.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUkIwcDZoeFZRLVFCdkdObndZN2tJZXRkeU95S0dpMHNzMEpDZ1NacDVETENWd0VzU1kyXzNjam9QWHFXS294YXZLc3FLamR2TWlFTUtRWmhVelFIZTV4TklJR0xZZWVJUUxVU1Bfb1Y2c2tHbGFrUlFCM0VSdE9OQ21Bc2tKTW9zVnhjU1BUa19YTWNjam5ZbFBZRVhRUXRCb1JHS0VUeGpGbVZqVHBWeVotTWxqN0ZwTEEwTEIxZkRWcE5COG0tOUFJbzJXSUc2TVJZ?oc=5"
-    },
-    {
-      "title": "Why is Grant County important to copper mining in New Mexico?",
-      "link": "https://www.britannica.com/place/Why-is-Grant-County-important-to-copper-mining-in-New-Mexico",
-      "source": "Britannica",
-      "published": "2026-12-18T21:16:51.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzhITlR3ZWxVYWtBR2RVSk1CdUlsQjhJbHdlSnBGRmwzNkszVG5LWklaVmd4MWR6QmE4OXp6UWJFZDd1TjZkVWVZMEhXNWthOG5ES0p5Y3YySzBMRFVNdWtyVnZwRzRfY1lCc1RoSGUyODRfSmtNcFo5UWVQNThlaFVwc1VRbGZpdWFLMk9RN3lMTmRETlpwbg?oc=5"
-    },
-    {
-      "title": "Selkirk Copper Mines Inc. (SCMI.V) Stock Price, News, Quote & History",
-      "link": "https://ca.finance.yahoo.com/quote/SCMI.V/",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-18T20:59:59.000Z",
-      "summary": "",
-      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByVkN5QWhPZl9JRjQyR2hwcEtXTVhYODBtNE1GZEktdDJmVXRhaXgyRHRmN25scXZ6NXIxeWZBclM5Wm51cHVuY0NURTY3ZjkzZHZ6NA?oc=5"
-    },
-    {
-      "title": "Copper Giant Resources Corp. (CGNT.V) Stock Price, News, Quote & History",
-      "link": "https://ca.finance.yahoo.com/quote/CGNT.V/",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-18T20:59:59.000Z",
-      "summary": "",
-      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LWVVuU0lYOWlXY1NtU3pUQmM5ajJVbnExM3FDNDNNMExkYndNVWI3WHNFZDBoaktzeE4tdXVQcGFTWWpBY2QtcktEU1lFYUxJS2lMVw?oc=5"
-    },
-    {
-      "title": "Osiris Copper Announces Share Consolidation",
-      "link": "https://investingnews.com/osiris-copper-announces-share-consolidation/",
-      "source": "Investing News Network",
-      "published": "2026-12-18T20:35:00.000Z",
-      "summary": "Osiris Copper Corp. (TSXV: OSM) (\"Osiris\" or the \"Company\") announces its board of directors has approved a consolidation of the Company's issued and outstanding common share capital on the basis of one (1) new common share (each a \"Post Consolidation Share\")…",
-      "image": "https://investingnews.com/media-library/image.jpg?id=68963829&width=200"
-    },
-    {
-      "title": "Copper Fox puts $913M value on Arizona project",
-      "link": "https://www.northernminer.com/news/copper-fox-puts-913m-value-on-arizona-project/1003903681/",
-      "source": "The Northern Miner",
-      "published": "2026-12-18T20:15:04.000Z",
-      "summary": "Copper Fox Metals (TSXV: CUU; US-OTC: CPFXF) has outlined a $478-million (C$689-million) development plan for its Van Dyke copper project in Arizona that would recover... The post Copper Fox puts $913M value on Arizona project appeared first on The Northern…",
-      "image": "https://www.northernminer.com/wp-content/uploads/2023/03/TNM-Logo-3x-300x38.png"
-    },
-    {
-      "title": "Copper futures trade under pressure amid heightened risk signals and downside protection demand",
-      "link": "https://tradersunion.com/news/commodities/show/4779392-copper-futures-rise-with-sector/",
-      "source": "Traders Union",
-      "published": "2026-12-18T20:02:44.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0hVWEE3NDBWeEQ4aUMyMFNIa0Y5c3NFVUJQbVh4NXNvMGREZFlZbzB3SHhNb0F4TU1xcGtycGVWYWY0V1JhRDhPeU5yaFJjeXVlSDV6SVJqN3pfVWVBUkphZDg1MXl1MjF3RzVVSjdmQ2llWlkzSzNBcXNERkVjVnZ1aS1zeVRFYmV1b1VGQm8?oc=5"
-    },
-    {
-      "title": "Komavli Files Early Warning Report For Cascade Copper Corp.",
-      "link": "https://investingnews.com/komavli-files-early-warning-report-for-cascade-copper-corp/",
-      "source": "Investing News Network",
-      "published": "2026-12-18T20:00:00.000Z",
-      "summary": "(TheNewswire) Vancouver, British Columbia December 18, 2026 TheNewswire - Cascade Copper Corp. (CSE: \"CASC\"; FRA: \"91O\") (\"Cascade\" or the \"Company\") announces that Noah J. Komavli, Corporate Advisor and non-executive of the Company, has filed an updated…",
-      "image": "https://investingnews.com/media-library/image.gif?id=68963451&width=1"
-    },
-    {
-      "title": "Visionary Copper and Gold Mines Inc. (VCG.V) Stock Price, News, Quote & History",
-      "link": "https://ca.finance.yahoo.com/quote/VCG.V/",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-18T19:57:32.000Z",
-      "summary": "",
-      "image": "https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9odF80TzFSOC1HeE9BOXZ3cno0T2NKNXlQWHh2d1VPRURLdWVqV0xEUDgzUHNDbjlDanAyQkNCQW5pQkpFNHhrMU84NWdpTzdfMXBZ?oc=5"
-    },
-    {
-      "title": "How did the discovery of copper at Indio Muerto lead to the creation of the El Salvador mining complex?",
-      "link": "https://www.britannica.com/place/How-did-the-discovery-of-copper-at-Indio-Muerto-lead-to-the-creation-of-the-El-Salvador-mining-complex",
-      "source": "Britannica",
-      "published": "2026-12-18T19:47:48.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTjlJaWZrR3lJdkhBSHRPa2Z6UXNWdlpaMkRXbmZRcldlWExncnZvdDk2U0Rmd3hrNHV2Tnp1SklJb2RUTFRuaUtkcEZvLVRieE1uWDhSOXBJdjJyaTY5VnJnUlZfZlNiZ2d1LS1pNzk4ek5DZE16dVJNbWlyVjZudmZKZ2ROZl9Eelo3UzRBQVNNYU1iaFNubHNtR0gyNENZd2VpTGZSWkQ5Q29DZjVNOHBETUlfWDJneTVRdVVoeHhETjhlWG1ScF9jYkhJdHV3?oc=5"
-    },
-    {
-      "title": "Morgan Stanley forecasts a modest copper rebound in 2027, below 2026 highs",
-      "link": "https://superpowerdaily.com/posts/morgan-stanley-forecasts-a-modest-copper-rebound-in-2027-below-2026-highs",
-      "source": "Superpower Daily",
-      "published": "2026-12-18T19:10:59.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmllQXRxQzhzVTJWS3VyNmJiUDJDZURFbWRSVnIyVjE5TjZOY2ZwTFpwNFhJdG56c3AxRmR2ZnZ2eEp5ZWhBSDc4Z3M1bGU2aTl4OU1rcklONmJOdWFaQm9kanpkZ015QTE5b1RyQnJrM2tmTGRjNFpIbFgyd0RWaFRpVGEwUGJiajJEY0NWTVZILTJkLUlyQlFxWC1IcVVQbVRRN190Qjg2S1E?oc=5"
     }
   ]
 }
