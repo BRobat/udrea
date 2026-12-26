@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-26T14:58:38.175Z",
+  "generatedAt": "2026-12-26T20:12:02.509Z",
   "count": 60,
   "sources": [
     "Anadolu Ajansı",
     "AzerNews",
     "Barchart.com",
     "BigGo Finance",
+    "BigMint",
     "Bloomberg.com",
     "Business Recorder",
     "BusinessLine",
@@ -21,13 +22,13 @@
     "MarketScreener",
     "Mining.com.au",
     "NAI500",
-    "News24",
     "Robinhood",
     "Sahi",
     "Shanghai Metals Market",
     "Simply Wall St",
     "Sri Lanka Guardian",
     "Startup Fortune",
+    "StockInvest.us",
     "Streetwise Reports",
     "TMX Newsfile",
     "TRT Afrika",
@@ -43,7 +44,6 @@
     "Yahoo Finance",
     "Yahoo Finance UK",
     "Yahoo! Finance Canada",
-    "energynews.pro",
     "kalkine.ca",
     "富途牛牛"
   ],
@@ -56,6 +56,15 @@
       "summary": "",
       "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/26/1798261263353_filters-quality75-formatwebp-jpg.webp",
       "googleLink": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjV1ZERIcTRERHpqZGRNTzBIR2ZmVWRacXJELU1MUlNxb3RTTFhKTGFaRzRaZ1BkZ3Rfa25kVVgwUGgzRlpabzB5S1pYLWdsemVuZ3RqRHh5YmF4Z0FSMWRlUUVvRFM4UTM0Ull0RXQybl9rdjZwOTRibzNxYnF3TW1teGZJY2NJYnhMV0Rn?oc=5"
+    },
+    {
+      "title": "India: Copper prices recover as global supply concerns support market; domestic trading remains subdued",
+      "link": "https://www.bigmint.co/insights/detail/india-copper-prices-recover-as-global-supply-concerns-support-market-domestic-trading-remains-subdued-821763",
+      "source": "BigMint",
+      "published": "2026-12-26T06:24:15.000Z",
+      "summary": "",
+      "image": null,
+      "googleLink": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWmJHR09SSjJjYUJoeE0wMHRCV3ZXWHVlQjBQLVA4Z2F0bzF2R1F5YnJzYmhuQVIwd2VMWXNYSi1HOUx2NVNuMWt2cjBOYW1iSl9zWVRxNHdiRmluLUlZZkJYc1NjZ2pPWWhKNldRUnd1TUlWanltamZFRHQ1aXVBYmFhRUpSZ3B1QTZkdWg5X3dBZGg5UGNkRDZjejBRYWsteHFHUXk4cDNMSmNsQVpIMEpJNE95UmdjZ0I2MHV1N2R4TjFzUm5oZS1jRXJva2JzZGxFc0Rsa1lBcTlNd2dKVw?oc=5"
     },
     {
       "title": "Stronger than steel, faster than copper: Graphene’s critical breakthrough",
@@ -74,15 +83,6 @@
       "summary": "",
       "image": "https://s.yimg.com/lo/mysterio/api/6e8dbdc94b6a12ff31bfa6a9feca23a7679fac958ef0fa8242ef3d064bfa4b37/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F702014c6d4bd0c4094c1cba42a413423.jpg",
       "googleLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVJleEROTS1UTVJuLTFIMWtiOTdsV0dfUnRlb0Z2UXpUWjkwTzNTVkVUX29kRmd3Q09sTU9iQ3lRVlpaOGNHQnhBeTFwelQ4alQyLVNMS2V3N3gtWkg3YldEREY4WDR0SXBIaERnejN2ZER6TXRvbm94UTBjNGRXbklfUC1BaFZ3am1RTTQxUWVLX0NVQ0pBZGo3aw?oc=5"
-    },
-    {
-      "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
-      "link": "https://coincodex.com/commodity/copper/price-prediction/",
-      "source": "CoinCodex",
-      "published": "2026-12-25T23:46:05.000Z",
-      "summary": "",
-      "image": "https://imagecodex.com/v1/media/417bb76f-e4ee-401d-9344-6da32767d18c.png",
-      "googleLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5"
     },
     {
       "title": "Freeport McMoRan (FCX) Stock Fair Value Edges Lower As Analysts Trim Multiples",
@@ -155,15 +155,6 @@
       "summary": "",
       "image": "https://static.metal.com/common.metal.com/images/og-logo.png",
       "googleLink": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZEl1QWpuNGd2RFZCWlVDb3c1M1ZxQ1hwbjhteVFsOUU3NU1wOVpkeWpiWnVYM1p4TkVDNTdTV1BoVkFXM0g3SEdkX1R5UlpBNldKd3R3VDQ5cWNNVC1fVzl6RWx0ajFPRE13bGRPNGpiWXpwVEpWLXc0QndpMG9ORjkxbGlxaXZLdnhqN0ZRd2hoRW5QbEFBd0lNelZrSHVlRXhseV93VjZvTHdGTlZvelR4bFl1WUw5ellyREdCdWd1a3JfYk5MX3gzSXNGc2VWTHdLempwdVVuMTRCbk9SMXE2NHJEQTJYdkZXaEV1dWJrbkdUT05mNFZQLWl6VGpRdEdMSUg4VQ?oc=5"
-    },
-    {
-      "title": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender",
-      "link": "https://energynews.pro/drc-regulator-asks-kamoa-copper-to-cancel-open-pit-mining-tender",
-      "source": "energynews.pro",
-      "published": "2026-12-25T09:19:47.000Z",
-      "summary": "",
-      "image": null,
-      "googleLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NUNlVUUVRlZzAya0llNWFxVHVnenBCMjFzTUlPNVlXOHdBdTB3NUZOaWtJNzQ5MGhKYkJ6TmwxeWhJYkYwOVRqeG9laE04QkozamRHbVZNb1pxMXVRMTdXX1RmRV90LWNvT2RlTk1STFVHUnN4aFMxSm9yb2VMUTFUQjJiMUk0clVVRlF2cm0?oc=5"
     },
     {
       "title": "Copper faces $332B mining investment gap as prices retreat from record highs",
@@ -373,6 +364,15 @@
       "googleLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yeVgtR3NHNjBzaWNxRFVwR0ZwSXJqSmRrUWVrRW5oX2RnTS14amtLVGxnTkxvNmE4Mm5pRFNwekp4OFBLRl9CaUg0NzRxclozRkRVaUdrTTl0Qk9EQkFj?oc=5"
     },
     {
+      "title": "Freeport-mcmoran Stock Price Forecast. Should You Buy FCX?",
+      "link": "https://stockinvest.us/stock/FCX",
+      "source": "StockInvest.us",
+      "published": "2026-12-24T22:42:45.000Z",
+      "summary": "",
+      "image": "https://stockinvest.us/storage/chart/FCX/main/3.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GSmpCQjFQWHpmN0gzeDl6RjEzRW5VM0lXdTlXQnltWUpVcWx3ZU5WT2NVS0pNTGdaRlR2LS1oaHlzM3MtTGM0?oc=5"
+    },
+    {
       "title": "Copper futures edge lower as Chilean mine shutdown and tight Chinese inventories add supply risk while US rate pressure curbs demand",
       "link": "https://tradersunion.com/news/commodities/show/4860454-copper-futures-face-supply-risk/",
       "source": "Traders Union",
@@ -380,6 +380,15 @@
       "summary": "",
       "image": null,
       "googleLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUpmWHZ6WUV5QzFBdnFOeGxnSTlhamdmMlJkeWhJSkhSOVNKU281VjYxZDlLNGt5dk9zT1Z2cURZR2tkQllrdDZvRDhRc3FhbWZsZXRKSnIwS0QwU0dianBvb3BlYm1yWkNRSXZhekNXbHYzY2FmSHhlNEdKTGdwNm5mQ2w4QTJqN0JfNUo2dnk?oc=5"
+    },
+    {
+      "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+      "link": "https://coincodex.com/commodity/copper/price-prediction/",
+      "source": "CoinCodex",
+      "published": "2026-12-24T21:03:00.000Z",
+      "summary": "",
+      "image": "https://imagecodex.com/v1/media/417bb76f-e4ee-401d-9344-6da32767d18c.png",
+      "googleLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5"
     },
     {
       "title": "Copper Price December 28 2026",
@@ -578,15 +587,6 @@
       "summary": "",
       "image": "https://www.sahi.com/assets/uploads/137_PE_1_CORPORATE_24_12_2026_16x9_bca855d55a.jpg",
       "googleLink": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV29CTzVMbW9yOWhkVUhCTjkyLU82OXQwTHNkTjhGQnFJbWRqeWxHX2F5OUl1TkFqUzZGMkQtUWU1NHUyajRMVHJTalNTa2RhOFJXTjQzLXZHNHB1dmc4R1pVd3pkMGtUMXF1eG5nRzlfNnZheGkwSXFrcnhhdkwyYUlNUzZNdTcxMzJUUnp4QnRjTnljcTZWbmhrdExjQmVyUEo0N1ZVM0ZpOU04eE43b2hoTHd3bHRXMFhBNmlQcTBWQQ?oc=5"
-    },
-    {
-      "title": "Anglo American says Chile copper mine will be halted for 15 more days",
-      "link": "https://www.news24.com/business/companies/asapanglo-american-says-chile-copper-mine-will-be-halted-for-15-more-days-20261224/",
-      "source": "News24",
-      "published": "2026-12-24T10:19:24.000Z",
-      "summary": "",
-      "image": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/MGYQ5DYZCVNJRLXESY4XVTQY6U.jpg?smart=true&auth=22e033ae6faf8a63fd5190cadb0a3a4affe3b8bc82c802aebb08720d397a86a6&width=1200&height=630",
-      "googleLink": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUxRU21mN25ja3R0M3hsUFRpTW1ycC1fYVIxSFB0WjF3bEY1YTRCQlI4S1h1N181U3FNRGo1N256UmhOYzlLTWtJZ3QzcG5jOEhYYTZJbXdBM1RzOW9idlRpMkJaeXZIdXBpTndjR3VlTC1EU0l2Z3lCWU9oYWstSDVWUGlkenItd3JwaFZpZnI5NmpRUG5HMjJRakxoMTJ3Z2pLd2VVMmJlTkpkLVQ3dDI5Znp3M2NmV1R2WVk3SDlCcTA?oc=5"
     }
   ]
 }
