@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-25T21:22:52.131Z",
-  "stale": false,
+  "stale": true,
   "comex": {
     "symbol": "HG=F",
     "name": "COMEX Copper Futures",
